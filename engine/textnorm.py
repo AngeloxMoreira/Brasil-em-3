@@ -43,6 +43,8 @@ def plain(s):
 
 def words_for_check(s):
     """converte números da transcrição em palavras e normaliza, para comparar com o esperado"""
+    for k, v in PRON.items():
+        s = re.sub(k, v, s, flags=re.I)
     s = re.sub(r"(\d+)º", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR"), s)
     s = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", s)
     s = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, s)

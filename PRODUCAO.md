@@ -71,7 +71,7 @@ A chamada final (logo + SEGUIR / INSCREVER-SE) é acrescentada sozinha. Cores: `
 | `big_fact` | fato em destaque (bom para tragédias e anúncios) | `title, big_text, sub_text, color, icon, cue` |
 | `icons` | explicar o assunto com até 4 ícones | `card_text, items[{icon,label,color,cue}], merge_text` |
 | `quiz` | "chuta aí" com 3 opções, cronômetro e revelação | `title, options[3], correct, reveal_stamp, countdown` + `voice` (pergunta) e `voice2` (resposta) |
-| `line_chart` | evolução no tempo | `header, points[{x,v,label}], ymin, ymax, decimals, threshold{v,label,cue}, stamp{text,cue}, ball` |
+| `line_chart` | evolução no tempo | `header, points[{x,v,label}], ymin, ymax, yticks[], decimals, threshold{v,label,cue}, stamp{text,cue}, ball, color` |
 | `bars` | comparar até 5 valores | `header, items[{label,value,display,color,cue}], max, decimals` |
 | `versus` | dois lados (política, disputa) | `header, left{label,lines[],color,icon,cue}, right{...}, vs_text` |
 | `drop_bar` | queda / contraponto | `stamp, from_v, to_v, min, max, decimals, badge, icons[3], crack_cue, prefix, suffix` |

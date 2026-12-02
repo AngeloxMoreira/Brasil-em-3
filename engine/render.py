@@ -9,7 +9,40 @@ from functools import lru_cache
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(__file__))
-from textnorm import plain
+from textnorm import plain, spoken, words_for_check
+import difflib
+
+def align(text, wwords):
+    """palavras do ROTEIRO (como escritas) com os tempos da transcrição"""
+    sw = text.split()
+    exp, own = [], []
+    for i, w in enumerate(sw):
+        for t in words_for_check(spoken(w)) or [plain(w).strip() or w]:
+            exp.append(t); own.append(i)
+    hrd, ht = [], []
+    for w, s0, e0 in wwords:
+        toks = words_for_check(w) or [plain(w).strip()]
+        n = max(1, len(toks))
+        for k, t in enumerate(toks):
+            hrd.append(t); ht.append((s0 + (e0 - s0) * k / n, s0 + (e0 - s0) * (k + 1) / n))
+    m = {}
+    for blk in difflib.SequenceMatcher(None, exp, hrd, autojunk=False).get_matching_blocks():
+        for k in range(blk.size): m[blk.a + k] = blk.b + k
+    times = [None] * len(sw)
+    for ei, wi in enumerate(own):
+        if ei in m:
+            s0, e0 = ht[m[ei]]
+            if times[wi] is None: times[wi] = [s0, e0]
+            else: times[wi][1] = max(times[wi][1], e0)
+    t0 = wwords[0][1] if wwords else 0.0; t1 = wwords[-1][2] if wwords else 1.0
+    known = [i for i, t in enumerate(times) if t]
+    for i in range(len(sw)):
+        if times[i] is None:
+            prev = max([k for k in known if k < i], default=None); nxt = min([k for k in known if k > i], default=None)
+            a_ = times[prev][1] if prev is not None else t0; b_ = times[nxt][0] if nxt is not None else t1
+            lo = prev if prev is not None else -1; hi = nxt if nxt is not None else len(sw)
+            frac = (i - lo) / (hi - lo); st = a_ + (b_ - a_) * frac; times[i] = [st, st + max(0.12, (b_ - a_) / (hi - lo))]
+    return [(w, t[0], t[1]) for w, t in zip(sw, times)]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 30
@@ -225,9 +258,14 @@ class Scene:
                 self.off2 = LEAD + d1 + 0.25; self.dur = max(self.dur, self.off2 + self.v2["dur"] + TAIL)
         self.dur = round(self.dur * FPS) / FPS
         self.words = []
-        if self.v1: self.words += [(w, s + self.off1, e + self.off1) for w, s, e in self.v1["words"]]
-        if self.v2: self.words += [(w, s + self.off2, e + self.off2) for w, s, e in self.v2["words"]]
+        if self.v1: self.words += [(w, s + self.off1, e + self.off1) for w, s, e in align(self.v1.get("text", ""), self.v1["words"])] if self.v1.get("text") else [(w, s + self.off1, e + self.off1) for w, s, e in self.v1["words"]]
+        if self.v2: self.words += [(w, s + self.off2, e + self.off2) for w, s, e in align(self.v2.get("text", ""), self.v2["words"])] if self.v2.get("text") else [(w, s + self.off2, e + self.off2) for w, s, e in self.v2["words"]]
         self.voice_end = max([e for _, _, e in self.words], default=LEAD)
+        if self.type == "icons" and self.P.get("merge_text"):
+            items = self.P.get("items", [])[:4]
+            last = max([self.cue(it.get("cue"), 1.0 + i * 0.6) for i, it in enumerate(items)] + [1.0])
+            tm = max(last + 0.9, self.voice_end - 0.6)
+            self.dur = round(max(self.dur, tm + 1.6) * FPS) / FPS
     def cue(self, word, default=None):
         if word is None: return default
         key = plain(str(word)).replace(" ", "")
@@ -240,7 +278,7 @@ class Timeline:
         self.spec = spec; self.version = version
         self.scenes = [Scene(i, sc, voz) for i, sc in enumerate(spec["scenes"])]
         cta_key = "cta_" + version; vc = voz.get(cta_key)
-        self.cta_off = 0.3; self.cta_words = [(w, s + self.cta_off, e + self.cta_off) for w, s, e in vc["words"]] if vc else []
+        self.cta_off = 0.3; self.cta_words = [(w, s + self.cta_off, e + self.cta_off) for w, s, e in (align(vc["text"], vc["words"]) if vc.get("text") else vc["words"])] if vc else []
         self.cta_dur = max(3.8, self.cta_off + (vc["dur"] if vc else 0) + 0.5)
         t = 0.0; self.start = []
         for sc in self.scenes: self.start.append(t); t += sc.dur
@@ -466,8 +504,8 @@ def line_chart(c, t, S):
     ly = lambda v: Y1 - (v - ymin) / (ymax - ymin) * (Y1 - Y0)
     n = len(pts); xs = [X0 + 80 + i * (X1 - X0 - 160) / max(1, n - 1) for i in range(n)]
     L = layer(); d = ImageDraw.Draw(L)
-    for j in range(4):
-        v = ymin + (ymax - ymin) * j / 3; y = ly(v)
+    for v in P.get("yticks") or [ymin + (ymax - ymin) * j / 3 for j in range(4)]:
+        y = ly(v)
         d.line((X0, y, X1, y), fill=(255, 255, 255, 28), width=2); place(L, txt(fmt(v, dec), F_BOLD, 28, SOFT), X0 - 12, y, anchor="r")
     d.line((X0, Y1, X1, Y1), fill=(255, 255, 255, 120), width=3)
     for i, p in enumerate(pts): place(L, fit_txt(str(p["x"]), F_BOLD, 34, SOFT, (X1 - X0) / max(n, 2)), xs[i], Y1 + 45)
@@ -506,7 +544,7 @@ def line_chart(c, t, S):
                 else: bk = ease_out(prog(t, hit, .5)); by = lerp(ly(th["v"]) + 30, y2 - 70, bk); bx = x2 + 40 * bk
                 place(c, BALL, bx, by - 6, alpha=f * clamp(prog(t, ts - .6, .2)), rot=-(t * 400) % 360)
         nk = back_out(prog(t, ts, .35))
-        if nk > 0: place(c, stamp(st["text"], 60, YEL, NAVY_D), 560, 600, alpha=f * clamp(nk * 2), scale=max(.05, nk), rot=4)
+        if nk > 0: place(c, stamp(st["text"], 60, YEL, NAVY_D), W / 2, 1150, alpha=f * clamp(nk * 2), scale=max(.05, nk), rot=3)
 def line_chart_sfx(S):
     n = len(S.P["points"]); ev = [(0, "whoosh")]
     for i in range(n): ev.append((0.5 + i * max(.5, (min(S.voice_end, S.dur - 1.5) - 1.0) / max(1, n)), "pop"))

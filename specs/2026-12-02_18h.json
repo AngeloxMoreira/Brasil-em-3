@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-02_18h",
+ "assunto": 3,
+ "fonte": "IBGE · Contas Nacionais Trimestrais, 3º tri 2026",
+ "keywords": [
+  "economia",
+  "encolheu",
+  "IBGE",
+  "PIB",
+  "serviços",
+  "queda",
+  "porém",
+  "juros",
+  "Selic",
+  "vilão",
+  "vermelho",
+  "comenta",
+  "chuta"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "A economia brasileira encolheu pela primeira vez em cinco anos!",
+   "params": {
+    "top_text": "A ECONOMIA ENCOLHEU",
+    "big_text": "−0,4%",
+    "bottom_text": "1ª QUEDA EM 5 ANOS",
+    "color": "red",
+    "icon": "chart_down",
+    "icon_color": "red"
+   }
+  },
+  {
+   "type": "icons",
+   "voice": "O IBGE divulgou o PIB: tudo que o país produz no campo, na indústria e nos serviços.",
+   "params": {
+    "card_text": "PIB · IBGE",
+    "merge_text": "PIB",
+    "items": [
+     {
+      "icon": "leaf",
+      "label": "Campo",
+      "color": "green",
+      "cue": "campo"
+     },
+     {
+      "icon": "factory",
+      "label": "Indústria",
+      "color": "yellow",
+      "cue": "indústria"
+     },
+     {
+      "icon": "cart",
+      "label": "Serviços",
+      "color": "blue",
+      "cue": "serviços"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "voice": "Chuta aí: qual setor puxou a queda?",
+   "voice2": "Os serviços, que caíram 0,4%.",
+   "params": {
+    "title": "QUEM PUXOU A QUEDA?",
+    "options": [
+     "AGRO",
+     "INDÚSTRIA",
+     "SERVIÇOS"
+    ],
+    "correct": 2,
+    "reveal_stamp": "SERVIÇOS −0,4%"
+   }
+  },
+  {
+   "type": "line_chart",
+   "voice": "O ano começou com alta de 1%. Depois, 0,3%. E agora, queda de 0,4%.",
+   "params": {
+    "header": "PIB TRIMESTRE A TRIMESTRE",
+    "points": [
+     {
+      "x": "1º TRI",
+      "v": 1.0,
+      "label": "+1,0%"
+     },
+     {
+      "x": "2º TRI",
+      "v": 0.3,
+      "label": "+0,3%"
+     },
+     {
+      "x": "3º TRI",
+      "v": -0.4,
+      "label": "−0,4%"
+     }
+    ],
+    "ymin": -0.8,
+    "ymax": 1.4,
+    "decimals": 1,
+    "color": "yellow",
+    "threshold": {
+     "v": 0.0,
+     "label": "ZERO",
+     "cue": "agora"
+    },
+    "stamp": {
+     "text": "NO VERMELHO",
+     "cue": "queda"
+    },
+    "yticks": [
+     -0.5,
+     0.0,
+     0.5,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Mas tem um porém: comparado ao mesmo período de 2025, ainda há alta de 1,1%.",
+   "params": {
+    "title": "MAS TEM UM PORÉM",
+    "big_text": "+1,1%",
+    "sub_text": "CONTRA O 3º TRI DE 2025",
+    "color": "green",
+    "icon": "chart_up",
+    "icon_color": "green",
+    "cue": "alta"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Pra analistas, o vilão são os juros: a Selic tá em 13,75% ao ano.",
+   "params": {
+    "title": "O VILÃO, DIZEM ANALISTAS",
+    "big_text": "13,75%",
+    "sub_text": "SELIC AO ANO",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "yellow",
+    "cue": "selic"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Resumindo: PIB em queda, serviços no vermelho e juros lá em cima.",
+   "params": {
+    "title": "EM 3 PONTOS",
+    "cards": [
+     {
+      "big": "−0,4%",
+      "small": "PIB no trimestre",
+      "color": "red",
+      "cue": "pib"
+     },
+     {
+      "big": "SERVIÇOS",
+      "small": "puxaram",
+      "color": "yellow",
+      "cue": "serviços"
+     },
+     {
+      "big": "13,75%",
+      "small": "Selic",
+      "color": "blue",
+      "cue": "juros"
+     }
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "E você, sente a economia mais fraca? Comenta aí!",
+   "params": {
+    "line1": "VOCÊ SENTE A",
+    "line2": "ECONOMIA MAIS FRACA?",
+    "comment_cue": "comenta"
+   }
+  }
+ ],
+ "cta_ig": "Segue o Brasil em 3 pros três assuntos do dia!",
+ "cta_yt": "Se inscreve no Brasil em três... e ativa o sininho!",
+ "post": {
+  "instagram": "A economia brasileira encolheu pela primeira vez em cinco anos 📉 O PIB caiu 0,4% no 3º trimestre, puxado pelos serviços, segundo o IBGE. Comparado ao mesmo período de 2025, ainda há alta de 1,1%. Para analistas, os juros altos (Selic em 13,75%) pesam.\n\nVocê sente a economia mais fraca? Comenta aqui 👇\n\nFonte: IBGE\n\n#brasilem3 #noticias #pib #economia #ibge #juros",
+  "tiktok_title": "PIB cai 0,4%: 1ª queda em 5 anos 📉",
+  "tiktok": "A economia encolheu 0,4% no 3º trimestre, puxada pelos serviços. Contra 2025, ainda há alta de 1,1%. Você sente? Fonte: IBGE #brasilem3 #noticias #pib #economia",
+  "youtube_title": "PIB do Brasil cai 0,4%: primeira queda em 5 anos #shorts",
+  "youtube_desc": "O PIB brasileiro recuou 0,4% no 3º trimestre de 2026 frente ao 2º trimestre, a primeira queda desde 2021, puxada pelos serviços (−0,4%). Agropecuária (+0,6%) e indústria (+1,0%) cresceram. Na comparação com o 3º trimestre de 2025, a alta foi de 1,1%. Fonte: IBGE.\n\nSe inscreva para receber os 3 assuntos mais falados do Brasil todo dia.",
+  "youtube_tags": [
+   "brasil em 3",
+   "notícias",
+   "PIB",
+   "economia",
+   "IBGE",
+   "Selic",
+   "juros"
+  ]
+ }
+}

@@ -50,7 +50,7 @@ def main(spec_path):
             print(f"{key} seed={seed} ratio={ratio:.2f} dur={dur:.2f}s | {' '.join(w[0] for w in words)}", flush=True)
             if best is None or score > best[0]:
                 best = (score, a, words, ratio)
-            if ratio >= 0.86 and plausible:
+            if ratio >= 0.84 and plausible:
                 break
         score, a, words, ratio = best
         sf.write(os.path.join(out_dir, f"{key}.wav"), a, tts.sr)
