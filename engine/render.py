@@ -163,6 +163,18 @@ def icon_img(kind, s, color):
         d.ellipse((c - s, c - s, c + s, c + s), fill=C); d.line((c - s * .4, c - s * .4, c + s * .4, c + s * .4), fill=B, width=lw * 2); d.line((c - s * .4, c + s * .4, c + s * .4, c - s * .4), fill=B, width=lw * 2)
     elif kind == "clock":
         d.ellipse((c - s, c - s, c + s, c + s), fill=C); d.line((c, c, c, c - s * .6), fill=B, width=lw); d.line((c, c, c + s * .45, c + s * .2), fill=B, width=lw)
+    elif kind == "leaf":
+        d.line((c - s * .7, c + s * .9, c + s * .2, c - s * .1), fill=C, width=lw)
+        d.pieslice((c - s * .6, c - s * 1.0, c + s * 1.0, c + s * .6), 135, 315, fill=C); d.pieslice((c - s * .2, c - s * 1.4, c + s * 1.4, c + s * .2), 315, 135, fill=C)
+    elif kind == "factory":
+        d.rectangle((c - s, c - s * .1, c + s, c + s * .85), fill=C)
+        d.polygon([(c - s, c - s * .1), (c - s * .35, c - s * .55), (c - s * .35, c - s * .1)], fill=C); d.polygon([(c - s * .35, c - s * .1), (c + s * .3, c - s * .55), (c + s * .3, c - s * .1)], fill=C)
+        d.rectangle((c + s * .5, c - s * 1.0, c + s * .8, c - s * .1), fill=C)
+        for i in range(3): d.rectangle((c - s * .75 + i * s * .6, c + s * .25, c - s * .45 + i * s * .6, c + s * .55), fill=B)
+    elif kind == "cart":
+        d.polygon([(c - s * .9, c - s * .55), (c + s, c - s * .55), (c + s * .7, c + s * .3), (c - s * .6, c + s * .3)], fill=C)
+        d.line((c - s * 1.2, c - s * .85, c - s * .9, c - s * .55), fill=C, width=lw)
+        r = s * .18; d.ellipse((c - s * .5 - r, c + s * .65 - r, c - s * .5 + r, c + s * .65 + r), fill=C); d.ellipse((c + s * .5 - r, c + s * .65 - r, c + s * .5 + r, c + s * .65 + r), fill=C)
     else:
         d.ellipse((c - s, c - s, c + s, c + s), fill=C)
     return L

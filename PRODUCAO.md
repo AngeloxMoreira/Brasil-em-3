@@ -15,6 +15,7 @@ O selo do vídeo mostra "ASSUNTO 1 DE 3", "2 DE 3" ou "3 DE 3" conforme o horár
 
 ## Passo a passo de cada sessão
 
+0. **Evitar duplicidade:** com `getScheduledPosts` (blogId `8518264`), veja se já existe post da marca no horário deste slot (±30 min) hoje, ou se `historico.json` já registra este slot de hoje. Se existir, não produza nada e encerre avisando "já estava agendado".
 1. **Preparar:** `git clone` do repositório, `cd` nele, `./setup.sh`. Ler `historico.json` (assuntos já publicados) para **não repetir** assunto dos últimos 2 dias, a não ser que haja fato novo relevante (aí o vídeo é sobre o fato novo).
 2. **Pesquisar (WebSearch/WebFetch):** os assuntos mais falados das **últimas 24 horas** nos principais portais do Brasil (g1, Folha, UOL, Estadão, CNN Brasil, Metrópoles, Poder360, Agência Brasil etc.) e do mundo (Reuters, AP, BBC, El País). Mais falado = aparece em destaque em vários portais ao mesmo tempo. Notícias internacionais só entram se tiverem repercussão no Brasil.
    - Vídeo 1: obrigatoriamente **política** (Brasil; internacional só se afetar o Brasil diretamente).
@@ -61,7 +62,7 @@ Se algo travar (Metricool recusar o vídeo, falha de instalação etc.), tentar 
 }
 ```
 
-A chamada final (logo + SEGUIR / INSCREVER-SE) é acrescentada sozinha. Cores: `green`, `yellow`, `red`, `blue`, `white`, `gold`, `grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock`. `cue` = palavra da fala em que o elemento aparece (sincroniza com a voz).
+A chamada final (logo + SEGUIR / INSCREVER-SE) é acrescentada sozinha. Cores: `green`, `yellow`, `red`, `blue`, `white`, `gold`, `grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock leaf factory cart`. `cue` = palavra da fala em que o elemento aparece (sincroniza com a voz).
 
 | Tipo | Para quê | params |
 | --- | --- | --- |
