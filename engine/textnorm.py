@@ -1,0 +1,51 @@
+"""Normalização de texto para a voz e para a conferência por transcrição."""
+import re, unicodedata
+from num2words import num2words
+
+# siglas e palavras que a voz erra -> como escrever para soar certo
+PRON = {
+    r"\bONU\b": "ônu", r"\bIDH\b": "i dê agá", r"\bSTF\b": "ésse tê éfe", r"\bSTJ\b": "ésse tê jóta",
+    r"\bTSE\b": "tê ésse é", r"\bPF\b": "pê éfe", r"\bPEC\b": "péqui", r"\bCPI\b": "cê pê í",
+    r"\bINSS\b": "í ene ésse ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
+    r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
+    r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
+    r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três",
+}
+
+def _num_words(m):
+    s = m.group(0)
+    try:
+        if "," in s:
+            a, b = s.split(",", 1)
+            a = a.replace(".", "")
+            lead = len(b) - len(b.lstrip("0"))
+            return f"{num2words(int(a), lang='pt_BR')} vírgula " + ("zero " * lead) + (num2words(int(b), lang='pt_BR') if b.strip("0") else "")
+        return num2words(int(s.replace(".", "")), lang="pt_BR")
+    except Exception:
+        return s
+
+def spoken(text):
+    """texto que vai para a voz: siglas e números por extenso"""
+    t = text
+    for k, v in PRON.items():
+        t = re.sub(k, v, t)
+    t = re.sub(r"R\$\s?(\d[\d\.]*(?:,\d+)?)\s?(mil|milhões|milhão|bilhões|bilhão|trilhões|trilhão)?",
+               lambda m: f"{m.group(1)} {m.group(2) or ''} de reais".replace("  ", " "), t)
+    t = re.sub(r"(\d+)º", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR"), t)
+    t = re.sub(r"(\d+)ª", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR")[:-1] + "a", t)
+    t = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", t)
+    t = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, t)
+    return re.sub(r"\s+", " ", t).strip()
+
+def plain(s):
+    s = unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9 ]", " ", s)
+
+def words_for_check(s):
+    """converte números da transcrição em palavras e normaliza, para comparar com o esperado"""
+    s = re.sub(r"(\d+)º", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR"), s)
+    s = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", s)
+    s = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, s)
+    w = plain(s).split()
+    alias = {"para": "pra", "esta": "ta", "estao": "tao"}
+    return [alias.get(x, x) for x in w]

@@ -1,0 +1,25 @@
+{
+ "id": "exemplo_idh",
+ "assunto": 1,
+ "fonte": "PNUD/ONU · Relatório de Desenvolvimento Humano 2026",
+ "keywords": ["milésimos", "elite", "ranking", "IDH", "saúde", "educação", "renda", "chuta", "trave", "porém", "desigualdade", "recorde", "pesa", "comenta"],
+ "scenes": [
+  {"type": "hook_gauge", "voice": "O Brasil tá a dois milésimos de entrar pra elite do mundo!",
+   "params": {"value": 0.798, "min": 0.700, "max": 0.850, "threshold": 0.800, "threshold_label": "MUITO ALTO", "big_text": "0,002", "decimals": 3}},
+  {"type": "icons", "voice": "A ONU soltou o novo ranking de IDH: saúde, educação e renda.",
+   "params": {"card_text": "RELATÓRIO 2026 · ONU", "merge_text": "IDH", "items": [{"icon": "heart", "label": "Saúde", "cue": "saúde"}, {"icon": "book", "label": "Educação", "cue": "educação"}, {"icon": "coin", "label": "Renda", "cue": "renda"}]}},
+  {"type": "quiz", "voice": "Chuta aí: em que posição o Brasil ficou?", "voice2": "Octogésimo terceiro, empatado com Colômbia e Azerbaijão.",
+   "params": {"title": "CHUTA A POSIÇÃO", "options": ["45º", "83º", "120º"], "correct": 1, "reveal_stamp": "83º DE 193"}},
+  {"type": "line_chart", "voice": "A nota subiu pra 0,798. O muito alto começa em 0,800. Bateu na trave!",
+   "params": {"header": "0,786 → 0,798", "points": [{"x": "2023", "v": 0.786}, {"x": "2025", "v": 0.798}], "ymin": 0.775, "ymax": 0.805, "decimals": 3,
+              "threshold": {"v": 0.800, "label": "MUITO ALTO", "cue": "começa"}, "stamp": {"text": "NA TRAVE!", "cue": "bateu"}, "ball": true}},
+  {"type": "drop_bar", "voice": "Mas tem um porém: descontando a desigualdade, a nota despenca pra 0,642.",
+   "params": {"stamp": "MAS TEM UM PORÉM", "from_v": 0.798, "to_v": 0.642, "min": 0.600, "max": 0.850, "decimals": 3, "badge": "−19,5%", "icons": ["coin", "book", "heart"], "crack_cue": "desigualdade"}},
+  {"type": "cards", "voice": "Resumindo: 83º lugar, nota recorde, mas a desigualdade ainda pesa.",
+   "params": {"title": "EM 3 PONTOS", "cards": [{"big": "83º", "small": "lugar", "color": "green", "cue": "octogésimo"}, {"big": "0,798", "small": "recorde", "color": "yellow", "cue": "nota"}, {"big": "−19,5%", "small": "desigualdade", "color": "red", "cue": "ainda"}]}},
+  {"type": "poll", "voice": "E você, sente essa melhora? Comenta aí!",
+   "params": {"line1": "VOCÊ SENTE", "line2": "ESSA MELHORA?", "comment_cue": "comenta"}}
+ ],
+ "cta_ig": "Segue o Brasil em 3 pros três assuntos do dia!",
+ "cta_yt": "Se inscreve no Brasil em três... e ativa o sininho!"
+}

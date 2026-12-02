@@ -1,0 +1,63 @@
+"""Gera a narração de cada cena com Chatterbox (voz feminina pt-BR), confere pela transcrição
+(faster-whisper) e salva o tempo de cada palavra.
+
+uso: python engine/voice.py specs/<id>.json
+"""
+import sys, os, json, difflib
+import numpy as np, soundfile as sf, librosa, torch
+sys.path.insert(0, os.path.dirname(__file__))
+from textnorm import spoken, words_for_check, plain
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REF = os.path.join(ROOT, "assets", "voz_referencia.wav")
+
+def lines_of(spec):
+    out = []
+    for i, sc in enumerate(spec["scenes"]):
+        if sc.get("voice"): out.append((f"s{i}", sc["voice"]))
+        if sc.get("voice2"): out.append((f"s{i}b", sc["voice2"]))
+    out.append(("cta_ig", spec.get("cta_ig", "Segue o Brasil em três pros três assuntos do dia!")))
+    out.append(("cta_yt", spec.get("cta_yt", "Se inscreve no Brasil em três... e ativa o sininho!")))
+    return out
+
+def main(spec_path):
+    spec = json.load(open(spec_path))
+    out_dir = os.path.join(ROOT, "out", spec["id"], "voz"); os.makedirs(out_dir, exist_ok=True)
+    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+    from faster_whisper import WhisperModel
+    tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    asr = WhisperModel("small", device="cpu", compute_type="int8")
+    report = {}
+    for key, text in lines_of(spec):
+        say = spoken(text)
+        expected = words_for_check(say)
+        best = None
+        for attempt, seed in enumerate([3, 7, 13, 21, 42]):
+            torch.manual_seed(seed)
+            wav = tts.generate(say, language_id="pt", audio_prompt_path=REF, exaggeration=0.55, cfg_weight=0.5, temperature=0.7)
+            a = wav.squeeze().cpu().numpy()
+            thr = 0.02 * np.abs(a).max(); idx = np.where(np.abs(a) > thr)[0]
+            a = a[max(0, idx[0] - 480): idx[-1] + 2400]
+            segs, _ = asr.transcribe(librosa.resample(a.astype(np.float32), orig_sr=tts.sr, target_sr=16000), language="pt", word_timestamps=True)
+            words = [(w.word.strip(), round(w.start, 3), round(w.end, 3)) for s in segs for w in s.words]
+            heard = words_for_check(" ".join(w[0] for w in words))
+            ratio = difflib.SequenceMatcher(None, expected, heard).ratio()
+            dur = len(a) / tts.sr
+            # duração plausível: ~2,2 a 4,2 palavras por segundo
+            nw = max(1, len(say.split()))
+            plausible = 0.18 <= dur / nw <= 0.55
+            score = ratio - (0 if plausible else 0.3)
+            print(f"{key} seed={seed} ratio={ratio:.2f} dur={dur:.2f}s | {' '.join(w[0] for w in words)}", flush=True)
+            if best is None or score > best[0]:
+                best = (score, a, words, ratio)
+            if ratio >= 0.86 and plausible:
+                break
+        score, a, words, ratio = best
+        sf.write(os.path.join(out_dir, f"{key}.wav"), a, tts.sr)
+        report[key] = {"text": text, "spoken": say, "dur": len(a) / tts.sr, "ratio": round(ratio, 3), "words": words}
+    json.dump(report, open(os.path.join(out_dir, "voz.json"), "w"), ensure_ascii=False, indent=1)
+    bad = {k: v["ratio"] for k, v in report.items() if v["ratio"] < 0.8}
+    print("VOZ OK" if not bad else f"ATENCAO, falas com conferencia baixa: {bad}")
+
+if __name__ == "__main__":
+    main(sys.argv[1])
