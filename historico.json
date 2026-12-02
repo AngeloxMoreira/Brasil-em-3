@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "data": "2026-12-02",
+  "horario": "18h",
+  "assunto_n": 3,
+  "area": "economia",
+  "assunto": "PIB cai 0,4% no 3º trimestre, 1ª queda desde 2021 (IBGE)",
+  "spec": "specs/2026-12-02_18h.json",
+  "metricool": {
+   "instagram_tiktok": 451261668,
+   "youtube": 451261710
+  }
+ }
+]
