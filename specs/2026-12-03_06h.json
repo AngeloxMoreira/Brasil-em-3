@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-03_06h",
+ "assunto": 1,
+ "fonte": "Estadão · O Globo · Senado (2/12/2026)",
+ "keywords": ["STF", "2027", "Barroso", "aposentou", "chuta", "dias", "Messias", "rejeitou", "contra", "Alcolumbre", "tempo", "Lula", "porém", "terços", "Senado", "renovado", "comenta"],
+ "scenes": [
+  {"type": "hook_number", "voice": "A indicação de Lula pro STF ficou só pra 2027!",
+   "params": {"top_text": "VAGA NO STF", "big_text": "2027", "bottom_text": "INDICAÇÃO ADIADA", "color": "yellow", "icon": "building", "icon_color": "white"}},
+  {"type": "icons", "voice": "A vaga é de Barroso, que se aposentou em outubro de 2025. Hoje, o Supremo tem dez ministros.",
+   "params": {"card_text": "SUPREMO TRIBUNAL FEDERAL", "merge_text": "1 VAGA", "items": [
+     {"icon": "clock", "label": "Out/2025", "color": "yellow", "cue": "outubro"},
+     {"icon": "people", "label": "10 ministros", "color": "blue", "cue": "dez"},
+     {"icon": "building", "label": "STF", "color": "white", "cue": "supremo"}]}},
+  {"type": "quiz", "voice": "Chuta aí: há quantos dias essa vaga tá aberta?", "voice2": "Mais de 400 dias.",
+   "params": {"title": "VAGA ABERTA HÁ...", "options": ["100 DIAS", "250 DIAS", "+400 DIAS"], "correct": 2, "reveal_stamp": "+400 DIAS"}},
+  {"type": "bars", "voice": "Em abril, o Senado rejeitou Jorge Messias: 34 votos a favor, 42 contra. Precisava de 41.",
+   "params": {"header": "MESSIAS NO SENADO", "max": 50, "items": [
+     {"label": "A FAVOR", "value": 34, "color": "green", "cue": "favor"},
+     {"label": "CONTRA", "value": 42, "color": "red", "cue": "contra"},
+     {"label": "MÍNIMO", "value": 41, "color": "grey", "cue": "precisava"}]}},
+  {"type": "versus", "voice": "Alcolumbre diz que falta tempo, com Orçamento e PECs na fila. Segundo jornais, Lula ainda prefere Messias.",
+   "params": {"header": "POR QUE ADIOU?", "vs_text": "X",
+     "left": {"label": "ALCOLUMBRE", "lines": ["FALTA TEMPO", "ORÇAMENTO", "E PECS"], "color": "blue", "icon": "clock", "cue": "alcolumbre"},
+     "right": {"label": "LULA", "lines": ["PREFERE MESSIAS", "SEM NOME OFICIAL", "(SEGUNDO JORNAIS)"], "color": "green", "icon": "ballot", "cue": "lula"}}},
+  {"type": "big_fact", "voice": "Mas tem um porém: em 2027, dois terços do Senado vão ser novos senadores.",
+   "params": {"title": "MAS TEM UM PORÉM", "big_text": "2/3", "sub_text": "DO SENADO RENOVADO", "color": "yellow", "icon": "people", "icon_color": "yellow", "cue": "terços"}},
+  {"type": "cards", "voice": "Resumindo: escolha em 2027, mais de 400 dias de vaga e um Senado renovado.",
+   "params": {"title": "EM 3 PONTOS", "cards": [
+     {"big": "2027", "small": "indicação", "color": "yellow", "cue": "escolha"},
+     {"big": "+400", "small": "dias de vaga", "color": "red", "cue": "mais"},
+     {"big": "2/3", "small": "Senado novo", "color": "blue", "cue": "senado"}]}},
+  {"type": "poll", "voice": "E você, acha certo esperar o novo Senado? Comenta aí!",
+   "params": {"line1": "ESPERAR O", "line2": "NOVO SENADO?", "comment_cue": "comenta"}}
+ ],
+ "cta_ig": "Segue o Brasil em 3 pros três assuntos do dia!",
+ "cta_yt": "Se inscreve no Brasil em três... e ativa o sininho!",
+ "post": {
+  "instagram": "A indicação de Lula para o STF ficou para 2027 🏛️ Após reunião com Lula nesta quarta (2), o presidente do Senado, Davi Alcolumbre, disse que não há tempo hábil para votar o nome neste ano, com Orçamento e PECs na pauta. A vaga de Luís Roberto Barroso está aberta desde outubro de 2025, há mais de 400 dias. Em abril, o Senado rejeitou Jorge Messias por 42 votos a 34.\n\nVocê acha certo esperar o novo Senado? Comenta aqui 👇\n\nFonte: Estadão, O Globo\n\n#brasilem3 #noticias #stf #senado #lula #politica",
+  "tiktok_title": "Indicação de Lula ao STF fica para 2027 🏛️",
+  "tiktok": "Alcolumbre diz que não há tempo hábil em 2026. Vaga de Barroso aberta há mais de 400 dias. Em abril, Messias foi rejeitado por 42 a 34. Fonte: Estadão, O Globo #brasilem3 #noticias #stf #senado",
+  "youtube_title": "Indicação de Lula ao STF fica para 2027 #shorts",
+  "youtube_desc": "Lula e o presidente do Senado, Davi Alcolumbre, acertaram nesta quarta-feira (2/12/2026) que a indicação para a vaga de Luís Roberto Barroso no STF fica para 2027. Alcolumbre disse que não há tempo hábil neste ano, com Orçamento de 2027 e PECs na pauta. A vaga está aberta desde outubro de 2025, há mais de 400 dias, e o STF tem hoje dez ministros na ativa. Em abril de 2026, o Senado rejeitou Jorge Messias por 42 votos contra 34 (eram necessários 41). Segundo O Globo, Messias segue como preferido de Lula; não há nome oficial. Em 2027, dois terços do Senado serão renovados. Fontes: Estadão, O Globo.\n\nSe inscreva para receber os 3 assuntos mais falados do Brasil todo dia.",
+  "youtube_tags": ["brasil em 3", "notícias", "STF", "Senado", "Lula", "Alcolumbre", "Messias", "política"]
+ }
+}

@@ -5,7 +5,7 @@ from num2words import num2words
 # siglas e palavras que a voz erra -> como escrever para soar certo
 PRON = {
     r"\bONU\b": "ônu", r"\bIDH\b": "i dê agá", r"\bSTF\b": "ésse tê éfe", r"\bSTJ\b": "ésse tê jóta",
-    r"\bTSE\b": "tê ésse é", r"\bPF\b": "pê éfe", r"\bPEC\b": "péqui", r"\bCPI\b": "cê pê í",
+    r"\bTSE\b": "tê ésse é", r"\bPF\b": "pê éfe", r"\bPECs\b": "péquis", r"\bPEC\b": "péqui", r"\bCPI\b": "cê pê í",
     r"\bINSS\b": "í ene ésse ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
