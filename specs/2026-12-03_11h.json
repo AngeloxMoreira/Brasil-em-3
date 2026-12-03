@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-03_11h",
+ "assunto": 2,
+ "fonte": "Agência Brasil · Tribuna de Minas (2/12/2026)",
+ "keywords": ["gigantes", "Série", "Botafogo", "Internacional", "Remo", "Chapecoense", "chuta", "ponto", "Grêmio", "Santos", "Cruzeiro", "porém", "Libertadores", "Flamengo", "rebaixados", "comenta"],
+ "caption_fix": {},
+ "scenes": [
+  {"type": "hook_number", "voice": "Dois gigantes caíram pra Série B na última rodada do Brasileirão!",
+   "params": {"top_text": "BRASILEIRÃO 2026", "big_text": "2 GIGANTES", "bottom_text": "NA SÉRIE B", "color": "red", "icon": "chart_down", "icon_color": "white"}},
+  {"type": "icons", "voice": "Botafogo e Internacional vão fazer companhia a Remo e Chapecoense, que já tinham caído.",
+   "params": {"card_text": "REBAIXADOS", "merge_text": "SÉRIE B 2027", "items": [
+     {"icon": "cross", "label": "Botafogo", "color": "red", "cue": "botafogo"},
+     {"icon": "cross", "label": "Inter", "color": "red", "cue": "internacional"},
+     {"icon": "cross", "label": "Remo", "color": "grey", "cue": "remo"},
+     {"icon": "cross", "label": "Chapecoense", "color": "grey", "cue": "chapecoense"}]}},
+  {"type": "quiz", "voice": "Chuta aí: por quantos pontos o Botafogo caiu?", "voice2": "Um ponto só! Fez 43, e o Grêmio, que escapou, fez 44.",
+   "params": {"title": "CAIU POR QUANTO?", "options": ["1 PONTO", "5 PONTOS", "10 PONTOS"], "correct": 0, "reveal_stamp": "43 x 44"}},
+  {"type": "versus", "voice": "Na noite final, o Grêmio venceu o Mirassol. O Botafogo perdeu de 4 a 0 pro Santos, e o Inter, de 3 a 2 pro Cruzeiro.",
+   "params": {"header": "NOITE FINAL", "vs_text": "X",
+     "left": {"label": "GRÊMIO", "lines": ["1x0 MIRASSOL", "SE SALVOU"], "color": "green", "icon": "check", "cue": "grêmio"},
+     "right": {"label": "BOTA E INTER", "lines": ["0x4 SANTOS", "2x3 CRUZEIRO"], "color": "red", "icon": "cross", "cue": "botafogo"}}},
+  {"type": "big_fact", "voice": "Mas tem um porém: há só dois anos, o Botafogo era campeão da Libertadores e do Brasileiro.",
+   "params": {"title": "MAS TEM UM PORÉM", "big_text": "2024", "sub_text": "BOTAFOGO CAMPEÃO", "color": "gold", "icon": "clock", "icon_color": "gold", "cue": "campeão"}},
+  {"type": "cards", "voice": "Resumindo: Flamengo campeão com 82 pontos, quatro rebaixados e o Grêmio salvo por um ponto.",
+   "params": {"title": "EM 3 PONTOS", "cards": [
+     {"big": "82", "small": "Flamengo campeão", "color": "green", "cue": "flamengo"},
+     {"big": "4", "small": "rebaixados", "color": "red", "cue": "quatro"},
+     {"big": "1", "small": "ponto salvou", "color": "yellow", "cue": "salvo"}]}},
+  {"type": "poll", "voice": "E aí, Botafogo e Inter voltam já em 2028? Comenta aí!",
+   "params": {"line1": "BOTA E INTER", "line2": "VOLTAM EM 2028?", "comment_cue": "comenta"}}
+ ],
+ "cta_ig": "Segue o Brasil em 3 pros três assuntos do dia!",
+ "cta_yt": "Se inscreve no Brasil em três... e ativa o sininho!",
+ "post": {
+  "instagram": "Dois gigantes caíram para a Série B ⚽️ Na última rodada do Brasileirão, nesta quarta (2), o Botafogo perdeu por 4 a 0 para o Santos e o Internacional levou a virada do Cruzeiro, 3 a 2. Os dois se juntam a Remo e Chapecoense na Série B de 2027. O Grêmio venceu o Mirassol por 1 a 0 e escapou com 44 pontos, um a mais que o Botafogo (43). O Flamengo terminou campeão com 82 pontos.\n\nBotafogo e Inter voltam já em 2028? Comenta aqui 👇\n\nFonte: Agência Brasil, Tribuna de Minas\n\n#brasilem3 #noticias #brasileirao #botafogo #internacional #serieb",
+  "tiktok_title": "Botafogo e Inter caem para a Série B ⚽️",
+  "tiktok": "Última rodada: Santos 4x0 Botafogo e Cruzeiro 3x2 Inter. Grêmio venceu e escapou por 1 ponto (44 x 43). Flamengo campeão com 82. Fonte: Agência Brasil, Tribuna de Minas #brasilem3 #noticias #brasileirao #serieb",
+  "youtube_title": "Botafogo e Internacional rebaixados para a Série B #shorts",
+  "youtube_desc": "O Brasileirão 2026 terminou nesta quarta-feira (2/12/2026) com Botafogo e Internacional rebaixados para a Série B de 2027. Na última rodada, o Botafogo perdeu por 4 a 0 para o Santos e o Internacional perdeu de virada para o Cruzeiro, por 3 a 2. Remo e Chapecoense já estavam rebaixados. O Grêmio venceu o Mirassol por 1 a 0 e terminou em 16º com 44 pontos, um a mais que o Botafogo, 17º com 43. O Flamengo foi campeão com 82 pontos, sete à frente do Palmeiras. Em 2024, o Botafogo foi campeão da Libertadores e do Brasileiro. Fontes: Agência Brasil, Tribuna de Minas.\n\nSe inscreva para receber os 3 assuntos mais falados do Brasil todo dia.",
+  "youtube_tags": ["brasil em 3", "notícias", "Brasileirão", "Botafogo", "Internacional", "Série B", "Grêmio", "Flamengo", "futebol"]
+ }
+}
