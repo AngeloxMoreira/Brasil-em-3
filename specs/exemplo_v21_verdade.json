@@ -1,0 +1,71 @@
+{
+ "id": "exemplo_v21_verdade",
+ "formato": "verdade",
+ "fonte": "g1 Fato ou Fake · Folha de Pernambuco · FPA",
+ "keywords": [
+  "errado",
+  "Amazônia",
+  "256",
+  "bilhões",
+  "desmentiu"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O Banco do Brasil emprestou pra 112 fazendas fantasmas? Olha... esse post rodou muito essa semana.",
+   "params": {
+    "lines": [
+     "O *Banco do Brasil*",
+     "emprestou pra 112",
+     "*fazendas fantasmas*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "E tá errado. O banco nem é esse.",
+   "params": {
+    "claim": "Banco do Brasil emprestou a um CPF que não existe, dono de 112 fazendas",
+    "who": "post que viralizou no Instagram e no X",
+    "verdict": "MENTIRA",
+    "cue": "errado"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O caso real é do Banco da Amazônia. Uma fazenda no Pará pegou 4,6 milhões... com um CPF que nem existe.",
+   "params": {
+    "title": "O CASO REAL",
+    "big_text": "BANCO DA AMAZÔNIA",
+    "sub_text": "R$ 4,6 MI · FAZENDA NO PARÁ",
+    "color": "yellow",
+    "cue": "Amazônia",
+    "sub_cue": "fazenda"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "E os 256 bilhões? Aí que tá: é a dívida atrasada de todo o agro, somando todos os bancos.",
+   "params": {
+    "src": "assets/fotos/agro_maquinas.jpg",
+    "credit": "Fernando Frazão/Agência Brasil",
+    "text": "R$ 256 bi = dívida de todo o agro",
+    "cue": "dívida"
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "O Banco do Brasil já desmentiu. Se te mandaram esse post... manda esse vídeo de volta.",
+   "params": {
+    "source": "Folha de Pernambuco",
+    "text": "BB nega envolvimento de empréstimos rurais a 'fazendas fantasmas'",
+    "mark": "nega",
+    "cue": "desmentiu",
+    "color": "blue"
+   }
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais."
+}

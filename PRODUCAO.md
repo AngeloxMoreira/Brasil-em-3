@@ -30,18 +30,51 @@ No primeiro Reel, 78,6% das pessoas pularam o vídeo nos 3 primeiros segundos e 
 6. **Política = neutro:** só fatos, números e o que cada lado diz. Nada de adjetivo opinativo, ironia ou previsão. Mesmo tratamento para qualquer partido.
 7. Tragédias e crimes: tom respeitoso, sem detalhes chocantes, sem expor vítimas, sem quiz e sem enquete.
 
+## Guia de estilo (v2.1 — tirar a cara de "feito por máquina")
+
+Origem: análise do vídeo de 03/12 13h, que tinha roteiro de fórmula, texto em três camadas, cenas iguais e nenhuma prova real.
+
+**1. Escrever para ser falado.** Leia a fala em voz alta antes de aprovar. Gente fala assim:
+- frases de tamanhos diferentes: uma curta, uma média, às vezes uma palavra só ("Errado.");
+- pausas com reticências ("Olha... esse post rodou muito");
+- conectores de conversa: "olha", "aí que tá", "ou seja", "detalhe:", "resumindo:", "na prática";
+- no máximo **uma** exclamação por vídeo.
+
+**Frases proibidas** (são de modelo, servem para qualquer assunto): "Vamos checar!", "Comenta aí!", "Segue a gente!", "E você?", "Fica ligado", "Você sabia?", "Neste vídeo", "Confira", "Não perca", "Isso mesmo!", "Mas não é bem assim", "Bora". Também não repetir a mesma abertura ou o mesmo fecho de um vídeo anterior (veja os specs dos últimos 3 dias).
+
+**2. A Bia tem jeito.** Curiosa, direta, fala como uma amiga bem informada; pode estranhar um boato com leve ironia ("o banco nem é esse"), mas **nunca** ironiza político, partido, vítima ou religião. Em política: neutra, só fatos e o que cada lado diz. A assinatura é só "Eu sou a Bia." no fim, seguida de uma frase própria do assunto ou de "Amanhã tem mais." Nada de "segue a gente" na fala: a tela final já mostra o @.
+
+**3. Uma camada de texto por tela.** Cada momento tem **um** texto principal: ou o elemento da cena (número, cartão, manchete) ou a legenda — não os dois dizendo a mesma coisa. Por isso:
+- `hook_text` e `headline` não levam legenda (o texto da tela já é a fala);
+- em `big_fact`, use título **ou** subtítulo curto, nunca frases longas nos dois;
+- se a cena já escreve a frase da fala, coloque `"legenda": false` nela.
+
+**4. Mostrar provas reais.** Num canal de notícia e checagem, a prova é o que passa confiança. Use em todo vídeo que puder:
+- **manchete real** (cena `headline`): o título exato de uma matéria de veículo conhecido, com o nome do veículo — copie o título como está, sem inventar nem "melhorar";
+- **foto real** (cena `photo`): só da **Agência Brasil**, baixada com `python3 engine/fotos.py <url da matéria> <nome>`. O script recusa fotos de agências parceiras ou de terceiros. Abra a foto com Read antes de usar: **só lugares, objetos e cenas sem pessoa em destaque** (nada de rosto de político ou de pessoa comum). Para achar matérias com foto, WebSearch com `site:agenciabrasil.ebc.com.br <assunto>`.
+- Nunca recriar um post de rede social como se fosse o print verdadeiro: no cartão do `true_false` aparece "O QUE O POST DIZ" e o conteúdo resumido.
+- **Proibido** usar imagem ou vídeo realista gerado por IA (Higgsfield, Midjourney, Sora etc.). Num canal que desmente boato, uma fazenda ou um prédio "falsos" destroem a credibilidade se alguém perceber.
+
+**5. Ritmo e variedade.** Nenhuma cena parada mais de ~5 s: se a fala é longa, divida em duas cenas (o preview avisa "AVISO: cena … tem Xs"). Os fundos já alternam de cor sozinhos (campo `"fundo"`: `navy`, `grafite`, `verde`, `vinho` força uma cor). Não use dois tipos de cena iguais seguidos. Ícone só quando acrescenta algo; nada de ícone genérico de enfeite.
+
+**6. Número sempre traduzido.** Todo número grande vem com "o que é" em palavras simples e, se der, uma comparação. Ruim: "é o crédito com problema de todo o agro". Bom: "é a dívida atrasada de todo o agro, somando todos os bancos".
+
+**7. Fim natural.** Feche com algo útil ligado ao assunto: "se te mandaram esse post... manda esse vídeo de volta", "vale pra quem recebe o benefício: confere o prazo", ou uma pergunta específica ("você trocaria de banco por isso?"). A enquete (`poll`) é opcional, não obrigatória. A tela final é só logo + @brasilem3, sem botão nem cursor.
+
+Exemplo completo no estilo v2.1: `specs/exemplo_v21_verdade.json` (compare com `specs/2026-12-03_13h.json`, o estilo antigo).
+
 ## Formatos (revezar — não repetir o mesmo formato em dois horários seguidos)
 
 O campo `formato` do spec muda o selo do canto superior direito e o tipo de roteiro.
 
 | `formato` | Selo na tela | Estrutura típica de cenas | Melhor para |
 | --- | --- | --- | --- |
-| `entenda` | ENTENDA EM 30s | `hook_text`/`hook_number` → 1 gráfico (`line_chart`, `bars`, `icons`) → `big_fact` (virada / o que muda pra você) → `poll` | política, economia |
-| `numero` | NÚMERO DO DIA | `hook_number` → `big_fact` ou `bars` (o que o número significa) → `big_fact` (comparação) → `poll` | economia, pesquisas, recordes |
-| `ganha_perde` | QUEM GANHA E QUEM PERDE | `hook_text` → `split` → `big_fact` → `poll` | política (os dois lados), decisões |
-| `verdade` | VERDADE OU MENTIRA? | `hook_text` → `true_false` → `big_fact` (o que é verdade) → `big_fact` (detalhe) → `poll` | boatos checados (13h) |
+| `entenda` | ENTENDA EM 30s | gancho → `photo` ou `headline` (a prova) → 1 gráfico (`line_chart`, `bars`, `icons`) → `big_fact` (o que muda pra você) | política, economia |
+| `numero` | NÚMERO DO DIA | `hook_number` → `photo` (onde isso acontece) → `bars`/`big_fact` (o que o número significa) → `headline` | economia, pesquisas, recordes |
+| `ganha_perde` | QUEM GANHA E QUEM PERDE | `hook_text` → `headline` → `split` → `big_fact` | política (os dois lados), decisões |
+| `verdade` | VERDADE OU MENTIRA? | `hook_text` → `true_false` → `big_fact` (o caso real) → `photo` (o número explicado) → `headline` (quem desmentiu) | boatos checados (13h) |
 | `dia_em_3` | O DIA EM 3 | `hook_text` → `recap3` → `poll` | resumo das 21h |
-| `urgente` | ÚLTIMA HORA | `hook_text` → `big_fact` → `big_fact` | fato grande e inesperado |
+| `urgente` | ÚLTIMA HORA | `hook_text` → `photo` → `big_fact` → `headline` | fato grande e inesperado |
 
 Rodízio sugerido: 06h alterna `entenda` e `ganha_perde`; 11h alterna `numero` e `entenda`; 18h usa o que melhor contar a história (pode ser `entenda`, `numero` ou `ganha_perde`); 13h `verdade` (ou `urgente`); 21h `dia_em_3`. Use `quiz` no máximo 1 vez por dia (ele alonga o vídeo).
 
@@ -51,9 +84,10 @@ Rodízio sugerido: 06h alterna `entenda` e `ganha_perde`; 11h alterna `numero` e
 - **0–2 s, gancho:** a primeira cena é sempre `hook_text`, `hook_number` ou `hook_gauge`, e já aparece completa no primeiro quadro. O cabeçalho (logo, barra, selo, fonte) só entra depois de 2 s, sozinho. A primeira fala é o fato mais forte, nunca "olá" nem contexto.
 - Modelos de gancho: "A partir de segunda, você vai pagar mais por…", "Pela primeira vez em 5 anos, o Brasil…", "Isso aconteceu ontem e quase ninguém percebeu", "Verdade ou mentira: …?", número gigante + "o que isso significa pra você?".
 - **Um assunto, uma ideia central, um gráfico.** Texto na tela com no máximo ~4 palavras por bloco.
-- **Virada:** sempre tenha o contraponto ou "o que muda pra você" (cena `big_fact`).
-- **Fim:** pergunta para comentário (`poll`) + chamada final automática (~3 s) com o bordão da Bia.
-- **Persona de voz: Bia.** A voz do canal se chama Bia. O bordão fica na chamada final: `cta_ig` = "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!" / `cta_yt` = "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!". Não criar avatar de pessoa falsa.
+- **Virada:** sempre tenha o contraponto ou "o que muda pra você".
+- **Prova:** pelo menos uma cena `headline` ou `photo` por vídeo, quando existir fonte para isso (guia de estilo, item 4).
+- **Fim:** frase final útil e específica do assunto (guia de estilo, item 7) + tela final automática (~3 s: logo e @brasilem3).
+- **Persona de voz: Bia.** `cta_ig` e `cta_yt` = "Eu sou a Bia." + uma frase curta própria do assunto, ou "Amanhã tem mais." (padrão). Não criar avatar de pessoa falsa.
 - **Abertura humana (opcional):** se existir `assets/aberturas/AAAA-MM-DD_HHh.mp4` (vídeo vertical gravado pelo dono, 5–8 s), coloque `"abertura": "assets/aberturas/AAAA-MM-DD_HHh.mp4"` no spec; o motor encaixa antes do vídeo. Nesse caso, a primeira cena do roteiro não repete o que a pessoa falou.
 
 ## Passo a passo de cada sessão (vídeos)
@@ -120,7 +154,7 @@ Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, c
 }
 ```
 
-`assunto` só nos 3 vídeos principais; `abertura` só se o arquivo existir. Cores: `green yellow red blue white gold grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock leaf factory cart`. `cue` = palavra da fala em que o elemento aparece. Exemplo completo v2: `specs/2026-12-03_13h.json`.
+`assunto` só nos 3 vídeos principais; `abertura` só se o arquivo existir. Em cada cena, opcionalmente: `"legenda": false` (cena sem legenda) e `"fundo": "navy" | "grafite" | "verde" | "vinho"`. Cores: `green yellow red blue white gold grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock leaf factory cart`. `cue` = palavra da fala em que o elemento aparece. Exemplo completo v2: `specs/2026-12-03_13h.json`.
 
 | Tipo | Para quê | params |
 | --- | --- | --- |
@@ -128,6 +162,8 @@ Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, c
 | `hook_number` | **gancho**: número gigante | `top_text, big_text, bottom_text, color, icon, icon_color` |
 | `hook_gauge` | **gancho**: velocímetro com meta | `value, min, max, threshold, threshold_label, big_text, decimals` |
 | `big_fact` | fato/virada em destaque | `title, big_text, sub_text, color, icon, icon_color, cue` |
+| `photo` | **foto real** da Agência Brasil (fundo desfocado + zoom lento) | `src` (assets/fotos/…jpg), `credit` (o crédito impresso pelo fotos.py), `text` (opcional, curto), `cue` |
+| `headline` | **manchete real** de um veículo, com marca-texto amarelo | `source` ("g1", "Folha de Pernambuco"…), `text` (título exato), `date` (opcional), `mark` (palavras a destacar), `cue`, `color`, `note` (opcional) |
 | `icons` | explicar com até 4 ícones | `card_text, items[{icon,label,color,cue}], merge_text` |
 | `line_chart` | evolução no tempo | `header, points[{x,v,label}], ymin, ymax, yticks[], decimals, threshold{v,label,cue}, stamp{text,cue}, ball, color` |
 | `bars` | comparar até 5 valores | `header, items[{label,value,display,color,cue}], max, decimals` |
@@ -145,7 +181,8 @@ Nunca inventar dados para preencher gráfico; opções de quiz são claramente o
 ## Narração
 
 - Fala natural; o motor converte números, valores em reais e siglas (ONU, IDH, STF, PIB, CPF, IBGE, PEC…) para a forma falada (`engine/textnorm.py`, dicionário `PRON` — acrescente siglas novas lá).
-- Frases curtas, tom próximo ("tá", "pra", "você"). Não começar fala com "Mas" sozinho: use "Mas tem um porém:". "três e …" soa como "treze": escreva "três… e".
+- Siga o guia de estilo (escrita falada, frases proibidas). Tom próximo ("tá", "pra", "você"). Não começar fala com "Mas" sozinho (a voz engole). "três e …" soa como "treze": escreva "três… e".
+- Reticências viram pausa na voz: use para dar respiro ("Olha... esse post rodou muito").
 
 ## Padrão visual e de áudio
 

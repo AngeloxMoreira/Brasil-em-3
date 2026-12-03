@@ -66,7 +66,7 @@ FORMATS = {
     "dia_em_3": ("O DIA EM 3", (240, 180, 20)),
     "urgente": ("ÚLTIMA HORA", (255, 84, 74)),
 }
-MINDUR = {"hook_gauge": 3.0, "hook_number": 2.6, "hook_text": 2.6, "icons": 4.0, "line_chart": 5.0, "bars": 4.6, "drop_bar": 5.4,
+MINDUR = {"photo": 3.0, "headline": 3.6, "hook_gauge": 3.0, "hook_number": 2.6, "hook_text": 2.6, "icons": 4.0, "line_chart": 5.0, "bars": 4.6, "drop_bar": 5.4,
           "true_false": 5.0, "split": 4.6, "recap3": 4.0, "versus": 4.6, "cards": 4.0, "poll": 2.4, "big_fact": 3.0}
 
 # ---------------- helpers ----------------
@@ -126,16 +126,29 @@ def stamp(text, size, bg, fg, padx=46, pady=22, maxw=980):
     rr(d, (0, 0, w - 1, h - 1), min(h // 2, 40), fill=bg + (255,)); L.alpha_composite(t, (padx, pady)); return L
 
 # ---------------- assets ----------------
-def make_bg():
+FUNDOS = {"navy": (NAVY_D, NAVY), "grafite": ((12, 14, 20), (36, 40, 52)), "verde": ((4, 26, 22), (10, 56, 46)), "vinho": ((30, 8, 16), (66, 18, 32))}
+FUNDO_ROT = ["navy", "grafite", "verde", "navy", "grafite", "verde"]
+def make_bg(nome="navy", flip=False):
+    c1, c2 = FUNDOS.get(nome, FUNDOS["navy"])
     grad = Image.linear_gradient("L").resize((W, H))
-    bg = Image.composite(Image.new("RGB", (W, H), NAVY_D), Image.new("RGB", (W, H), NAVY), grad).convert("RGBA")
+    bg = Image.composite(Image.new("RGB", (W, H), c1), Image.new("RGB", (W, H), c2), grad).convert("RGBA")
     deco = layer(); d = ImageDraw.Draw(deco)
-    d.arc((-520, 1250, 760, 2530), start=250, end=340, fill=GRN + (60,), width=26)
-    d.arc((560, -260, 1700, 880), start=95, end=165, fill=YEL + (40,), width=22)
+    if flip:
+        d.arc((320, 1300, 1600, 2580), start=200, end=290, fill=YEL + (34,), width=26)
+        d.arc((-620, -300, 520, 840), start=15, end=85, fill=GRN + (50,), width=22)
+    else:
+        d.arc((-520, 1250, 760, 2530), start=250, end=340, fill=GRN + (60,), width=26)
+        d.arc((560, -260, 1700, 880), start=95, end=165, fill=YEL + (40,), width=22)
     for y in range(260, 1500, 60):
         for x in range(60, W, 60): d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=(255, 255, 255, 9))
     bg.alpha_composite(deco); return bg
 BG = make_bg()
+_BGS = {}
+def bg_for(S):
+    nome = S.raw.get("fundo") or FUNDO_ROT[S.i % len(FUNDO_ROT)]
+    key = (nome, S.i % 2 == 1)
+    if key not in _BGS: _BGS[key] = make_bg(*key)
+    return _BGS[key]
 
 def logo_disc(size):
     logo = Image.open(os.path.join(ROOT, "assets", "logo.png")).convert("RGBA").resize((int(size * 0.70),) * 2, Image.LANCZOS)
@@ -249,9 +262,11 @@ def ball_img(r=36):
 BALL = ball_img()
 
 # ---------------- timeline ----------------
+NO_CAP = {"hook_text", "headline"}  # o texto da tela já é a fala: sem legenda por cima
 class Scene:
     def __init__(self, i, spec_scene, voz):
-        self.i = i; self.type = spec_scene["type"]; self.P = spec_scene.get("params", {})
+        self.i = i; self.type = spec_scene["type"]; self.P = spec_scene.get("params", {}); self.raw = spec_scene
+        self.legenda = spec_scene.get("legenda", self.type not in NO_CAP)
         self.v1 = voz.get(f"s{i}"); self.v2 = voz.get(f"s{i}b")
         self.off1 = LEAD; self.off2 = None
         d1 = self.v1["dur"] if self.v1 else 0
@@ -294,7 +309,8 @@ class Timeline:
         self.cta_start = t; self.total = round((t + self.cta_dur) * FPS) / FPS
         kw = set(plain(k).replace(" ", "") for k in spec.get("keywords", []))
         allw = []
-        for st, sc in zip(self.start, self.scenes): allw += [(w, s + st, e + st) for w, s, e in sc.words]
+        for st, sc in zip(self.start, self.scenes):
+            if sc.legenda: allw += [(w, s + st, e + st) for w, s, e in sc.words]
         allw += [(w, s + self.cta_start, e + self.cta_start) for w, s, e in self.cta_words]
         self.captions = self._chunks(allw, kw)
     def _merge(self, words):
@@ -428,8 +444,10 @@ def hook_number_sfx(S): return [(0, "boom")]
 
 # ---- hook_text: frase-gancho gigante, visível desde o 1º quadro. P = lines [até 3, *palavra* em amarelo], icon, icon_color, emoji_free
 def _rich_line(text, size, maxw):
-    parts = [w for w in text.split(" ") if w]
-    ims = [txt(w.replace("*", ""), F_BLACK, size, YEL if w.startswith("*") else WHITE, stroke=8, scol=NAVY_D) for w in parts]
+    parts = [w for w in text.split(" ") if w]; ims = []; on = False
+    for w in parts:  # *uma ou mais palavras* = amarelo
+        st = w.startswith("*"); hl = on or st; on = hl and not w.rstrip("?!.,:;").endswith("*")
+        ims.append(txt(w.replace("*", ""), F_BLACK, size, YEL if hl else WHITE, stroke=8, scol=NAVY_D))
     sp = int(size * 0.25); wt = sum(i.width for i in ims) + sp * (len(ims) - 1); ht = max(i.height for i in ims)
     L = Image.new("RGBA", (wt, ht), (0, 0, 0, 0)); x = 0
     for i in ims: L.alpha_composite(i, (x, ht - i.height)); x += i.width + sp
@@ -454,7 +472,9 @@ def big_fact(c, t, S):
         k = back_out(prog(t, 0.2, 0.45)); place(c, icon_img(P["icon"], 80, col(P.get("icon_color", "white"))), W / 2, 620, alpha=f * clamp(k * 2), scale=max(.05, k))
     p = prog(t, tc, 0.3)
     place(c, stamp(P["big_text"], 110, col(P.get("color", "yellow")), NAVY_D if P.get("color", "yellow") in ("yellow", "gold", "white") else WHITE, padx=50, pady=24), W / 2, 860, alpha=f * clamp(p * 3), scale=1.4 - 0.4 * ease_out(p), rot=-3)
-    if P.get("sub_text"): place(c, fit_txt(P["sub_text"], F_BLACK, 64, WHITE, 960), W / 2, 1060, alpha=f * ease_out(prog(t, tc + 0.4, 0.35)))
+    if P.get("sub_text"):
+        ts = S.cue(P.get("sub_cue"), tc + 0.4); ks = prog(t, ts, 0.35)
+        place(c, fit_txt(P["sub_text"], F_BLACK, 64, WHITE, 960), W / 2, 1060 + 30 * (1 - ease_out(ks)), alpha=f * ease_out(ks))
 def big_fact_sfx(S): return [(0, "whoosh"), (S.cue(S.P.get("cue"), 0.5), "pop_low")]
 
 # ---- icons: P = card_text, items [{icon,label,color,cue}], merge_text
@@ -704,10 +724,9 @@ def poll_sfx(S): return [(0, "whoosh"), (.25, "pop"), (.5, "pop_hi")]
 VERD = {"VERDADE": GRN, "MENTIRA": RED, "ENGANOSO": (255, 140, 30), "FALTA CONTEXTO": YEL}
 def true_false(c, t, S):
     P = S.P; f = fw(t, S.dur)
-    place(c, txt("VERDADE OU MENTIRA?", F_BLACK, 70, WHITE), W / 2, 400, alpha=f * ease_out(prog(t, 0, .3)))
     L = layer(); d = ImageDraw.Draw(L); k = ease_out(prog(t, .1, .4))
     rr(d, (90, 520, 990, 980), 44, fill=(255, 255, 255, 235))
-    place(L, txt("\u201c", F_BLACK, 200, (200, 210, 230)), 170, 590)
+    place(L, txt(P.get("label", "O QUE O POST DIZ"), F_BLACK, 32, (120, 130, 160)), W / 2, 585)
     words = P["claim"].split(); lines = []; cur = ""
     for w in words:
         test = (cur + " " + w).strip()
@@ -760,45 +779,91 @@ def recap3(c, t, S):
         comp(c, L, f)
 def recap3_sfx(S): return [(S.cue(it.get("cue"), .3 + i * (S.dur / 3)), "whoosh_short") for i, it in enumerate(S.P["items"][:3])]
 
-TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "hook_text", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll", "true_false", "split", "recap3"]}
+
+# ---- photo: foto real (Agência Brasil, com crédito). P = src, credit, text, cue
+_IMG = {}
+def _photo_assets(src):
+    if src not in _IMG:
+        im = Image.open(os.path.join(ROOT, src)).convert("RGB")
+        fw_, fh_ = 1000, 720
+        sc = max(fw_ * 1.12 / im.width, fh_ * 1.12 / im.height); big = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+        from PIL import ImageFilter, ImageEnhance
+        bs = max(W / im.width, H / im.height); blur = im.resize((int(im.width * bs), int(im.height * bs)))
+        blur = blur.crop(((blur.width - W) // 2, (blur.height - H) // 2, (blur.width - W) // 2 + W, (blur.height - H) // 2 + H))
+        blur = ImageEnhance.Brightness(blur.filter(ImageFilter.GaussianBlur(40))).enhance(0.35).convert("RGBA")
+        mask = Image.new("L", (fw_, fh_), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, fw_ - 1, fh_ - 1), 36, fill=255)
+        _IMG[src] = (big, blur, mask, fw_, fh_)
+    return _IMG[src]
+def photo(c, t, S):
+    P = S.P; f = fw(t, S.dur, 0.15); big, blur, mask, fw_, fh_ = _photo_assets(P["src"])
+    comp(c, blur, f)
+    k = t / max(S.dur, .1); z = 1.0 + 0.06 * k
+    cw, ch = fw_ / z * (big.width / (fw_ * 1.12)), fh_ / z * (big.height / (fh_ * 1.12))
+    cx = big.width / 2 + (big.width - cw) * 0.25 * (k - .5); cy = big.height / 2
+    crop = big.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((fw_, fh_), Image.LANCZOS).convert("RGBA")
+    crop.putalpha(mask); L = layer(); L.alpha_composite(crop, ((W - fw_) // 2, 300))
+    if P.get("credit"): place(L, txt("Foto: " + P["credit"], F_MED, 24, (235, 235, 235), stroke=3, scol=(0, 0, 0)), (W + fw_) // 2 - 20, 300 + fh_ - 26, anchor="r")
+    comp(c, L, f)
+    if P.get("text"):
+        tc = S.cue(P.get("cue"), .3)
+        place(c, fit_txt(P["text"].upper(), F_BLACK, 64, WHITE, 960, stroke=6, scol=NAVY_D), W / 2, 1130, alpha=f * ease_out(prog(t, tc, .3)))
+def photo_sfx(S): return [(0, "whoosh_short")]
+
+# ---- headline: manchete real de um veículo (texto citado, sem logo). P = source, date, text, mark, cue
+def headline(c, t, S):
+    P = S.P; f = fw(t, S.dur); k = ease_out(prog(t, 0, .35))
+    L = layer(); d = ImageDraw.Draw(L); x0, x1, y0 = 80, 1000, 470
+    fnt = font(F_BOLD, 62); words = P["text"].split(); lines = [[]]
+    for w in words:
+        test = " ".join(lines[-1] + [w])
+        if fnt.getlength(test) > 800 and lines[-1]: lines.append([w])
+        else: lines[-1].append(w)
+    lines = lines[:5]; y1 = y0 + 170 + len(lines) * 84 + 40
+    rr(d, (x0, y0, x1, y1), 30, fill=(250, 250, 247, 255))
+    sc_ = col(P.get("color", "red"))
+    d.rectangle((x0, y0 + 30, x0 + 12, y0 + 110), fill=sc_ + (255,))
+    place(L, fit_txt(P.get("source", ""), F_BLACK, 40, sc_, 600), x0 + 50, y0 + 58, anchor="l")
+    if P.get("date"): place(L, txt(P["date"], F_MED, 30, (120, 124, 135)), x1 - 50, y0 + 58, anchor="r")
+    d.line((x0 + 50, y0 + 115, x1 - 50, y0 + 115), fill=(220, 220, 225, 255), width=2)
+    mark = set(plain(m) for m in P.get("mark", "").split()); tm = S.cue(P.get("cue"), .9); mk = ease_io(prog(t, tm, .5))
+    for li, ln in enumerate(lines):
+        yy = y0 + 190 + li * 84; xx = x0 + 50
+        for w in ln:
+            ww = fnt.getlength(w)
+            if plain(w).strip(".,:;!?\"'") in mark and mk > 0:
+                d.rectangle((xx - 6, yy - 30, xx - 6 + (ww + 12) * mk, yy + 36), fill=YEL + (255,))
+            xx += ww + fnt.getlength(" ")
+        place(L, txt(" ".join(ln), F_BOLD, 62, INK), x0 + 50, yy, anchor="l")
+    comp(c, zoom(L, .94 + .06 * k, 540, (y0 + y1) / 2), f * k)
+    if P.get("note"): place(c, fit_txt(P["note"], F_SEMI, 40, SOFT, 900), W / 2, y1 + 70, alpha=f * ease_out(prog(t, tm + .3, .3)))
+def headline_sfx(S): return [(0, "whoosh"), (S.cue(S.P.get("cue"), .9), "tick")]
+
+TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "hook_text", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll", "true_false", "split", "recap3", "photo", "headline"]}
 
 
 # ---- cta (final, por plataforma)
 def cta(c, t, dur, version):
-    """chamada final curta (~3 s): logo pequena + botão sendo tocado"""
-    f = min(1, ease_out(t / .15)); yt = version == "yt"; tap = 1.0
-    place(c, logo_mid(), W / 2, 640, alpha=f, scale=.9 + .1 * ease_out(prog(t, 0, .3)))
-    press = 1 - .07 * math.sin(math.pi * prog(t, tap, .2)); done = t >= tap + .1
-    L = layer(); d = ImageDraw.Draw(L); bx_, by_ = (470 if yt else 540), 930; bw = 560 if yt else 520
-    rr(d, (bx_ - bw / 2, by_ - 70, bx_ + bw / 2, by_ + 70), 70, fill=(GREY if done else YEL) + (255,))
-    if not done: place(L, txt("INSCREVER-SE" if yt else "SEGUIR", F_BLACK, 62, NAVY_D), bx_, by_)
-    else:
-        lab = txt("INSCRITO" if yt else "SEGUINDO", F_BLACK, 62, WHITE); place(L, lab, bx_ + 30, by_)
-        cx0 = bx_ + 30 - lab.width / 2 - 60; d.line((cx0, by_, cx0 + 18, by_ + 20, cx0 + 50, by_ - 22), fill=WHITE + (255,), width=12, joint="curve")
-    comp(c, zoom(L, press, bx_, by_), f)
-    if yt:
-        sw = 22 * math.sin((t - tap) * 18) * math.exp(-(t - tap) * 1.2) if t > tap + .1 else 0
-        place(c, bell_img(YEL), 860, 930, alpha=f, rot=sw)
-    if t < tap + .6:
-        hk = ease_out(prog(t, .2, .7)); hx = lerp(900, bx_ + 60, hk); hy = lerp(1200, by_ + 70, hk)
-        if tap <= t < tap + .2: hy += 12 * math.sin(math.pi * prog(t, tap, .2))
-        place(c, HAND, hx, hy, alpha=f * (1 - prog(t, tap + .3, .3)))
-    place(c, txt("@brasilem3", F_BOLD, 54, WHITE), W / 2, 1080, alpha=f)
+    """assinatura final (~3 s): logo + @ + uma linha, sem botão nem cursor"""
+    f = min(1, ease_out(t / .2)) * min(1, ease_out((dur - t) / .2) if dur - t < .2 else 1)
+    place(c, logo_mid(), W / 2, 700, alpha=f, scale=.94 + .06 * ease_out(prog(t, 0, .5)))
+    place(c, txt("@brasilem3", F_BLACK, 64, WHITE), W / 2, 930, alpha=f * ease_out(prog(t, .2, .3)))
+    place(c, txt("o que importa, em 30 segundos", F_MED, 40, SOFT), W / 2, 1005, alpha=f * ease_out(prog(t, .35, .3)))
 _LOGO_MID = None
 def logo_mid():
     global _LOGO_MID
     if _LOGO_MID is None: _LOGO_MID = logo_disc(300)
     return _LOGO_MID
-def cta_sfx(): return [(1.0, "click"), (1.1, "ding_soft")]
+def cta_sfx(): return [(0.25, "ding_soft")]
 
 # ======================= frames =======================
 def frame(TL, si, t):
     if si == "cta": T = TL.cta_start + t
     else: T = TL.start[si] + t
-    c = BG.copy(); chrome(c, T, TL)
+    c = (BG if si == "cta" else bg_for(TL.scenes[si])).copy()
     if si == "cta": cta(c, t, TL.cta_dur, TL.version)
     else:
         S = TL.scenes[si]; TYPES[S.type][0](c, t, S)
+    chrome(c, T, TL)
     draw_caption(c, T, TL)
     if si != "cta" and TL.scenes[si].type == "drop_bar" and .08 < t < .5:
         amp = 16 * (1 - prog(t, .08, .42)); c = c.transform(c.size, Image.AFFINE, (1, 0, -amp * math.sin(t * 90), 0, 1, -amp * math.cos(t * 70)), fillcolor=NAVY_D + (255,))
@@ -838,10 +903,13 @@ if __name__ == "__main__":
     spec_path, mode = sys.argv[1], sys.argv[2]
     spec, voz = load(spec_path); TL = Timeline(spec, voz, "ig")
     if mode == "preview":
+        for i, S in enumerate(TL.scenes):
+            if S.dur > 5.5: print(f"AVISO: cena {i} ({S.type}) tem {S.dur:.1f}s — divida a fala em duas cenas (máx. ~5 s parada)")
+        print(f"duração total: {TL.total:.1f}s")
         shots = [(0, 0.0)]  # primeiro quadro: precisa estar cheio e sem cabeçalho
         for i, S in enumerate(TL.scenes):
             shots += [(i, min(S.dur - .3, S.dur * .45)), (i, S.dur - .35)]
-        shots.append(("cta", 3.0))
+        shots.append(("cta", min(2.0, TL.cta_dur - 0.4)))
         ims = [frame(TL, si, t).resize((270, 480)) for si, t in shots]
         cols = 6; rows = math.ceil(len(ims) / cols); sheet = Image.new("RGB", (270 * cols, 480 * rows))
         for k, im in enumerate(ims): sheet.paste(im, ((k % cols) * 270, (k // cols) * 480))

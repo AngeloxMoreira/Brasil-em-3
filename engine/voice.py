@@ -16,8 +16,8 @@ def lines_of(spec):
     for i, sc in enumerate(spec["scenes"]):
         if sc.get("voice"): out.append((f"s{i}", sc["voice"]))
         if sc.get("voice2"): out.append((f"s{i}b", sc["voice2"]))
-    out.append(("cta_ig", spec.get("cta_ig", "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!")))
-    out.append(("cta_yt", spec.get("cta_yt", "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!")))
+    out.append(("cta_ig", spec.get("cta_ig", "Eu sou a Bia. Amanhã tem mais.")))
+    out.append(("cta_yt", spec.get("cta_yt", "Eu sou a Bia. Amanhã tem mais.")))
     return out
 
 def gen_lines(lines, out_dir):
