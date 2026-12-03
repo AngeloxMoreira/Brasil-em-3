@@ -59,5 +59,19 @@
    "instagram_tiktok": 453083691,
    "youtube": 453083713
   }
+ },
+ {
+  "data": "2026-12-03",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "assunto": "O dia em 3: indicação ao STF fica para 2027; Botafogo e Inter na Série B; autorretrato de Michelangelo no Juízo Final",
+  "spec": "specs/2026-12-03_21h.json",
+  "carrossel": "specs/2026-12-03_carrossel.json",
+  "metricool": {
+   "tiktok": 453338725,
+   "instagram_carrossel": 453338753
+  }
  }
 ]
