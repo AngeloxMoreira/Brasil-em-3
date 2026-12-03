@@ -22,5 +22,17 @@
    "instagram_tiktok": 452103702,
    "youtube": 452103722
   }
+ },
+ {
+  "data": "2026-12-03",
+  "horario": "11h",
+  "assunto_n": 2,
+  "area": "esporte",
+  "assunto": "Botafogo e Internacional rebaixados à Série B na última rodada do Brasileirão; Grêmio escapa por 1 ponto, Flamengo campeão com 82",
+  "spec": "specs/2026-12-03_11h.json",
+  "metricool": {
+   "instagram_tiktok": 452470994,
+   "youtube": 452471028
+  }
  }
 ]
