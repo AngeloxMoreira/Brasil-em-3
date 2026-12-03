@@ -46,5 +46,18 @@
   "metricool": {
    "tiktok": 452654511
   }
+ },
+ {
+  "data": "2026-12-03",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "mundo/cultura",
+  "assunto": "Limpeza do Juízo Final (Capela Sistina) deixa nítido autorretrato de Michelangelo que quase ninguém notava e revela pincéis de várias pontas",
+  "spec": "specs/2026-12-03_18h.json",
+  "metricool": {
+   "instagram_tiktok": 453083691,
+   "youtube": 453083713
+  }
  }
 ]
