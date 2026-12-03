@@ -66,7 +66,7 @@ FORMATS = {
     "dia_em_3": ("O DIA EM 3", (240, 180, 20)),
     "urgente": ("ÚLTIMA HORA", (255, 84, 74)),
 }
-MINDUR = {"photo": 3.0, "headline": 3.6, "hook_gauge": 3.0, "hook_number": 2.6, "hook_text": 2.6, "icons": 4.0, "line_chart": 5.0, "bars": 4.6, "drop_bar": 5.4,
+MINDUR = {"repercussao": 4.0, "quote": 3.6, "photo": 3.0, "headline": 3.6, "hook_gauge": 3.0, "hook_number": 2.6, "hook_text": 2.6, "icons": 4.0, "line_chart": 5.0, "bars": 4.6, "drop_bar": 5.4,
           "true_false": 5.0, "split": 4.6, "recap3": 4.0, "versus": 4.6, "cards": 4.0, "poll": 2.4, "big_fact": 3.0}
 
 # ---------------- helpers ----------------
@@ -262,7 +262,7 @@ def ball_img(r=36):
 BALL = ball_img()
 
 # ---------------- timeline ----------------
-NO_CAP = {"hook_text", "headline"}  # o texto da tela já é a fala: sem legenda por cima
+NO_CAP = {"hook_text", "headline", "repercussao", "quote", "true_false"}  # o texto da tela já é a fala: sem legenda por cima
 class Scene:
     def __init__(self, i, spec_scene, voz):
         self.i = i; self.type = spec_scene["type"]; self.P = spec_scene.get("params", {}); self.raw = spec_scene
@@ -279,12 +279,14 @@ class Scene:
         else:
             self.dur = max(LEAD + d1 + TAIL, MINDUR.get(self.type, 3.0))
             if self.v2:
-                self.off2 = LEAD + d1 + 0.25; self.dur = max(self.dur, self.off2 + self.v2["dur"] + TAIL)
+                self.pausa = float(self.P.get("pausa", 0.25))
+                self.off2 = LEAD + d1 + self.pausa; self.dur = max(self.dur, self.off2 + self.v2["dur"] + TAIL)
         self.dur = round(self.dur * FPS) / FPS
         self.words = []
         if self.v1: self.words += [(w, s + self.off1, e + self.off1) for w, s, e in align(self.v1.get("text", ""), self.v1["words"])] if self.v1.get("text") else [(w, s + self.off1, e + self.off1) for w, s, e in self.v1["words"]]
         if self.v2: self.words += [(w, s + self.off2, e + self.off2) for w, s, e in align(self.v2.get("text", ""), self.v2["words"])] if self.v2.get("text") else [(w, s + self.off2, e + self.off2) for w, s, e in self.v2["words"]]
         self.voice_end = max([e for _, _, e in self.words], default=LEAD)
+        self.cap_words = [w for w in self.words if not (self.v2 and self.P.get("text2") and w[1] >= self.off2 - .01)]
         if self.type == "icons" and self.P.get("merge_text"):
             items = self.P.get("items", [])[:4]
             last = max([self.cue(it.get("cue"), 1.0 + i * 0.6) for i, it in enumerate(items)] + [1.0])
@@ -310,7 +312,7 @@ class Timeline:
         kw = set(plain(k).replace(" ", "") for k in spec.get("keywords", []))
         allw = []
         for st, sc in zip(self.start, self.scenes):
-            if sc.legenda: allw += [(w, s + st, e + st) for w, s, e in sc.words]
+            if sc.legenda: allw += [(w, s + st, e + st) for w, s, e in sc.cap_words]
         allw += [(w, s + self.cta_start, e + self.cta_start) for w, s, e in self.cta_words]
         self.captions = self._chunks(allw, kw)
     def _merge(self, words):
@@ -458,14 +460,23 @@ def hook_text(c, t, S):
     if P.get("icon"):
         place(c, icon_img(P["icon"], 80, col(P.get("icon_color", "yellow"))), W / 2, 520, alpha=f, scale=1 + 0.06 * math.sin(t * 5))
     y0 = 860 - (len(lines) - 1) * 70
+    if not hasattr(S, "_hk"):
+        raw = [_rich_line(ln, 108, 10 ** 5) for ln in lines]; sc_ = min(1.0, 900 / max(r.width for r in raw))
+        S._hk = [r.resize((int(r.width * sc_), int(r.height * sc_)), Image.LANCZOS) if sc_ < 1 else r for r in raw]
     for i, ln in enumerate(lines):
         k = ease_out(prog(t, 0.0 + i * 0.12, 0.25))
-        place(c, _rich_line(ln, 108, 900), W / 2, y0 + i * 140, alpha=f, scale=1.04 - 0.04 * k)
+        place(c, S._hk[i], W / 2, y0 + i * 140, alpha=f, scale=1.04 - 0.04 * k)
 def hook_text_sfx(S): return [(0, "boom")]
 
 # ---- big_fact: P = title, big_text, sub_text, color, icon, cue
 def big_fact(c, t, S):
     P = S.P; f = fw(t, S.dur)
+    if S.v2 and P.get("text2") and t >= S.off2 - .15:
+        k2 = ease_out(prog(t, S.off2 - .15, .35)); lines = P["text2"] if isinstance(P["text2"], list) else [P["text2"]]
+        y0 = 860 - (len(lines) - 1) * 70
+        for i, ln in enumerate(lines): place(c, _rich_line(ln, 96, 900), W / 2, y0 + i * 130, alpha=f * k2, scale=1.05 - .05 * k2)
+        if P.get("icon2"): place(c, icon_img(P["icon2"], 80, YEL), W / 2, y0 - 170, alpha=f * k2)
+        return
     place(c, fit_txt(P.get("title", ""), F_BLACK, 72, WHITE, 960), W / 2, 430, alpha=f * ease_out(prog(t, 0, 0.3)))
     tc = S.cue(P.get("cue"), 0.5)
     if P.get("icon"):
@@ -737,7 +748,15 @@ def true_false(c, t, S):
     if P.get("who"): place(L, fit_txt(P["who"], F_SEMI, 34, (90, 100, 130), 760), W / 2, 935)
     comp(c, zoom(L, .92 + .08 * k, 540, 750), f * k)
     tv = S.cue(P.get("cue"), S.voice_end - 1.2)
-    if t < tv:
+    if S.v2 and S.pausa >= 1.0 and S.off1 + S.v1["dur"] <= t < S.off2:
+        p0 = S.off1 + S.v1["dur"]; n = max(1, 3 - int((t - p0) / (S.pausa / 3)))
+        L2 = layer(); d2 = ImageDraw.Draw(L2); a0 = -90 + 360 * clamp((t - p0) / S.pausa)
+        d2.ellipse((440, 1010, 640, 1210), outline=(255, 255, 255, 60), width=14)
+        d2.arc((440, 1010, 640, 1210), start=-90, end=a0, fill=YEL + (255,), width=14)
+        place(L2, txt(str(n), F_BLACK, 110, WHITE), 540, 1110)
+        place(L2, txt("PENSA AÍ", F_BLACK, 40, YEL), 540, 1270)
+        comp(c, L2, f)
+    elif t < tv:
         place(c, txt("?", F_BLACK, 150, YEL, stroke=8, scol=NAVY_D), W / 2, 1110, alpha=f * ease_out(prog(t, .5, .3)), scale=1 + .1 * math.sin(t * 8))
     else:
         v = P.get("verdict", "MENTIRA").upper(); sk = prog(t, tv, .25)
@@ -819,6 +838,12 @@ def headline(c, t, S):
         if fnt.getlength(test) > 800 and lines[-1]: lines.append([w])
         else: lines[-1].append(w)
     lines = lines[:5]; y1 = y0 + 170 + len(lines) * 84 + 40
+    if P.get("url"):
+        rr(d, (x0, y0 - 96, x1, y0 + 40), 30, fill=(225, 228, 235, 255))
+        for k_, cc_ in enumerate([(255, 95, 87), (255, 189, 46), (40, 200, 64)]): d.ellipse((x0 + 30 + k_ * 34, y0 - 66, x0 + 52 + k_ * 34, y0 - 44), fill=cc_ + (255,))
+        rr(d, (x0 + 150, y0 - 80, x1 - 30, y0 - 30), 25, fill=(255, 255, 255, 255))
+        d.rounded_rectangle((x0 + 172, y0 - 58, x0 + 190, y0 - 42), 3, fill=(90, 160, 90, 255)); d.arc((x0 + 175, y0 - 70, x0 + 187, y0 - 50), 180, 360, fill=(90, 160, 90, 255), width=3)
+        place(L, fit_txt(P["url"].replace("https://", "").replace("www.", ""), F_MED, 28, (60, 64, 75), x1 - x0 - 230), x0 + 205, y0 - 55, anchor="l")
     rr(d, (x0, y0, x1, y1), 30, fill=(250, 250, 247, 255))
     sc_ = col(P.get("color", "red"))
     d.rectangle((x0, y0 + 30, x0 + 12, y0 + 110), fill=sc_ + (255,))
@@ -838,7 +863,70 @@ def headline(c, t, S):
     if P.get("note"): place(c, fit_txt(P["note"], F_SEMI, 40, SOFT, 900), W / 2, y1 + 70, alpha=f * ease_out(prog(t, tm + .3, .3)))
 def headline_sfx(S): return [(0, "whoosh"), (S.cue(S.P.get("cue"), .9), "tick")]
 
-TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "hook_text", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll", "true_false", "split", "recap3", "photo", "headline"]}
+# ---- repercussao: a mesma notícia em vários veículos (manchetes reais). P = header, items[{source, domain, text, date, cue}]
+def _wrap(text, fnt, maxw, maxl):
+    lines = [[]]
+    for w in text.split():
+        if fnt.getlength(" ".join(lines[-1] + [w])) > maxw and lines[-1]: lines.append([w])
+        else: lines[-1].append(w)
+    out = [" ".join(l) for l in lines]
+    if len(out) > maxl: out = out[:maxl]; out[-1] = out[-1].rstrip(".,;:") + "…"
+    return out
+def repercussao(c, t, S):
+    P = S.P; f = fw(t, S.dur); items = P["items"][:4]; n = len(items)
+    if P.get("header"): place(c, fit_txt(P["header"].upper(), F_BLACK, 52, YEL, 960), W / 2, 335, alpha=f * ease_out(prog(t, 0, .3)))
+    span = max(.8, S.voice_end - .9); fnt = font(F_BOLD, 40); gap = 22
+    maxl = 3
+    while True:
+        wr = [_wrap(it["text"], fnt, 840, maxl) for it in items]; hs = [100 + 50 * len(w) for w in wr]
+        if sum(hs) + gap * (n - 1) <= 940 or maxl == 1: break
+        maxl -= 1
+    ytop = 395 + (940 - sum(hs) - gap * (n - 1)) / 2; ys = []
+    for h_ in hs: ys.append(ytop + h_ / 2); ytop += h_ + gap
+    for i, it in enumerate(items):
+        ts = S.cue(it.get("cue"), .25 + i * span / n); k = back_out(prog(t, ts, .45)); a = clamp(prog(t, ts, .15))
+        if a <= 0: continue
+        lines = wr[i]; hh = hs[i]
+        L = Image.new("RGBA", (920, hh + 10), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+        rr(d, (0, 0, 919, hh), 26, fill=(250, 250, 247, 255))
+        cc_ = col(it.get("color", ["red", "blue", "green", "gold"][i % 4]))
+        d.rectangle((0, 24, 10, 74), fill=cc_ + (255,))
+        place(L, fit_txt(it["source"], F_BLACK, 34, cc_, 520), 40, 50, anchor="l")
+        meta = " · ".join(x for x in [it.get("domain"), it.get("date")] if x)
+        if meta: place(L, fit_txt(meta, F_MED, 26, (120, 124, 135), 340), 890, 50, anchor="r")
+        for li, ln in enumerate(lines): place(L, txt(ln, F_BOLD, 40, INK), 40, 104 + li * 50, anchor="l")
+        y = ys[i]; rot = (-1.5 if i % 2 == 0 else 1.5) * (1 - .6 * k)
+        place(c, L, W / 2 + (1 - k) * (300 if i % 2 == 0 else -300), y, alpha=f * a, scale=.9 + .1 * k, rot=rot)
+def repercussao_sfx(S):
+    n = len(S.P["items"][:4]); span = max(.8, S.voice_end - .9)
+    return [(S.cue(it.get("cue"), .25 + i * span / n), "whoosh_short") for i, it in enumerate(S.P["items"][:4])]
+
+# ---- quote: fala real de alguém (pessoa ou instituição), sem foto. P = name, role, quote, source, initials, color
+def quote(c, t, S):
+    P = S.P; f = fw(t, S.dur); k = ease_out(prog(t, 0, .35)); cc_ = col(P.get("color", "blue"))
+    L = layer(); d = ImageDraw.Draw(L)
+    d.ellipse((540 - 85, 360, 540 + 85, 530), fill=cc_ + (255,))
+    ini = P.get("initials") or "".join(w[0] for w in P["name"].split()[:2]).upper()
+    place(L, txt(ini, F_BLACK, 70, NAVY_D if P.get("color") in ("yellow", "gold", "white") else WHITE), 540, 447)
+    place(L, fit_txt(P["name"], F_BLACK, 52, WHITE, 960), 540, 590)
+    if P.get("role"): place(L, fit_txt(P["role"], F_MED, 34, SOFT, 960), 540, 645)
+    comp(c, L, f * k)
+    fnt = font(F_BLACK, 62); lines = _wrap("“" + P["quote"] + "”", fnt, 900, 5)
+    words = [(li, w) for li, ln in enumerate(lines) for w in ln.split()]
+    t0, t1 = .3, max(.8, S.voice_end - .3); nshow = int(len(words) * clamp((t - t0) / (t1 - t0))) if t >= t0 else 0
+    y0 = 760 + max(0, 4 - len(lines)) * 30
+    for li, ln in enumerate(lines):
+        ws = ln.split(); shown = sum(1 for (l2, _) in words[:nshow] if l2 == li)
+        if shown == 0: continue
+        full = txt(ln, F_BLACK, 62, WHITE); part = " ".join(ws[:shown])
+        wpx = int(fnt.getlength(part)) + 4
+        crop = full.crop((0, 0, min(full.width, wpx + 8), full.height))
+        x = W / 2 - full.width / 2
+        c.alpha_composite(crop, (int(x), int(y0 + li * 82 - full.height / 2)))
+    if P.get("source"): place(c, fit_txt(P["source"], F_SEMI, 32, SOFT, 900), W / 2, y0 + len(lines) * 82 + 40, alpha=f * ease_out(prog(t, .6, .3)))
+def quote_sfx(S): return [(0, "whoosh")]
+
+TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "hook_text", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll", "true_false", "split", "recap3", "photo", "headline", "repercussao", "quote"]}
 
 
 # ---- cta (final, por plataforma)

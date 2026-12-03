@@ -1,0 +1,114 @@
+{
+ "id": "exemplo_v22_verdade",
+ "formato": "verdade",
+ "fonte": "Banco do Brasil · Folha de Pernambuco · Canal Rural · FPA",
+ "keywords": [
+  "Mentira",
+  "256",
+  "bilhões",
+  "8,5",
+  "milhões",
+  "Caixa"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Banco do Brasil emprestou 256 bilhões pra fazendas fantasmas?",
+   "params": {
+    "lines": [
+     "Banco do Brasil",
+     "emprestou *R$ 256 bi*",
+     "pra *fazendas fantasmas*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Esse post rodou muito nas redes. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Banco do Brasil emprestou R$ 256 bi a um CPF que não existe, dono de 112 fazendas",
+    "who": "post que viralizou no Instagram e no X",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O próprio banco desmentiu... e jornal do país inteiro foi checar a história.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Folha de Pernambuco",
+      "domain": "folhape.com.br",
+      "date": "18/11",
+      "text": "BB nega envolvimento de empréstimos rurais a 'fazendas fantasmas'"
+     },
+     {
+      "source": "Canal Rural",
+      "domain": "canalrural.com.br",
+      "text": "Banco do Brasil nega ligação de crédito rural com “fazendas fantasmas”"
+     },
+     {
+      "source": "Times Brasil",
+      "domain": "timesbrasil.com.br",
+      "date": "18/11",
+      "text": "Fazendas fantasmas: PF investiga fraudes em crédito rural…"
+     },
+     {
+      "source": "Mais Goiás",
+      "domain": "maisgoias.com.br",
+      "text": "É verdade que o Banco do Brasil emprestou R$ 256 bi a CPF inexistente…"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Em nota, o banco foi direto: disse que é falsa a história dos empréstimos fraudulentos.",
+   "params": {
+    "name": "Banco do Brasil",
+    "role": "em nota oficial · 18/11",
+    "initials": "BB",
+    "color": "yellow",
+    "quote": "É falsa a alegação de que a instituição tenha concedido empréstimos fraudulentos",
+    "source": "via Folha de Pernambuco"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "E os 256 bilhões? Aí que tá: é a dívida atrasada de todo o agro, somando todos os bancos.",
+   "params": {
+    "src": "assets/fotos/agro_maquinas.jpg",
+    "credit": "Fernando Frazão/Agência Brasil",
+    "text": "R$ 256 bi = dívida de todo o agro",
+    "cue": "dívida"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O que a Polícia Federal investiga mesmo são uns 8,5 milhões, em operações com a Caixa.",
+   "voice2": "Se te mandaram esse post... manda esse vídeo de volta.",
+   "params": {
+    "title": "O que a PF investiga",
+    "big_text": "R$ 8,5 MI",
+    "sub_text": "OPERAÇÕES COM A CAIXA · GO E DF",
+    "color": "yellow",
+    "cue": "8,5",
+    "sub_cue": "Caixa",
+    "text2": [
+     "Te mandaram",
+     "esse post?",
+     "*Manda esse vídeo*",
+     "*de volta*"
+    ]
+   },
+   "legenda": true
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais."
+}

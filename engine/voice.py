@@ -10,6 +10,8 @@ from textnorm import spoken, words_for_check, plain
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = os.path.join(ROOT, "assets", "voz_referencia.wav")
+# v2.2: mais expressiva (variação de entonação 3,6 semitons contra 3,2 da anterior; medido em 03/12)
+VOZ_CFG = dict(exaggeration=0.85, cfg_weight=0.3, temperature=0.85)
 
 def lines_of(spec):
     out = []
@@ -34,7 +36,7 @@ def gen_lines(lines, out_dir):
         best = None
         for attempt, seed in enumerate([3, 7, 13, 21, 42]):
             torch.manual_seed(seed)
-            wav = tts.generate(say, language_id="pt", audio_prompt_path=REF, exaggeration=0.55, cfg_weight=0.5, temperature=0.7)
+            wav = tts.generate(say, language_id="pt", audio_prompt_path=REF, **VOZ_CFG)
             a = wav.squeeze().cpu().numpy()
             thr = 0.02 * np.abs(a).max(); idx = np.where(np.abs(a) > thr)[0]
             a = a[max(0, idx[0] - 480): idx[-1] + 2400]
@@ -42,9 +44,11 @@ def gen_lines(lines, out_dir):
             words = [(w.word.strip(), round(w.start, 3), round(w.end, 3)) for s in segs for w in s.words]
             heard = words_for_check(" ".join(w[0] for w in words))
             ratio = difflib.SequenceMatcher(None, expected, heard).ratio()
+            if words and words[-1][2] + 0.3 < len(a) / tts.sr:  # corta respiração/silêncio depois da última palavra
+                a = a[: int((words[-1][2] + 0.3) * tts.sr)]
             dur = len(a) / tts.sr
             nw = max(1, len(say.split()))
-            plausible = 0.18 <= dur / nw <= 0.55
+            plausible = 0.18 <= dur / nw <= (1.1 if nw <= 2 else 0.55)
             score = ratio - (0 if plausible else 0.3)
             print(f"{key} seed={seed} ratio={ratio:.2f} dur={dur:.2f}s | {' '.join(w[0] for w in words)}", flush=True)
             if best is None or score > best[0]:

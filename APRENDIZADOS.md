@@ -2,6 +2,10 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 03/12/2026 (fim da tarde) — v2.2: vídeo como reportagem
+
+O dono achou a v2.1 ainda robótica e pediu um vídeo interativo, com manchetes, veículos, fotos reais, sites e pessoas. Feito: cenas `repercussao` (2–4 manchetes reais), `quote` (fala real com nome e cargo, sem foto), `headline` com barra de navegador e endereço real, pausa interativa 3-2-1 no `true_false`, recado final na tela (`text2`). Voz mais expressiva (exaggeration 0,85, cfg 0,3, temperatura 0,85: variação de entonação 3,6 contra 3,2 semitons). A voz ainda usa como referência um trecho sintético de 7 s — trocar por uma gravação humana autorizada é o próximo grande ganho. Fotos de pessoas não entram.
+
 ## 03/12/2026 (tarde) — v2.1: tirar a cara de IA
 
 Análise do vídeo das 13h ("Verdade ou mentira" das 112 fazendas): parecia feito por máquina porque (1) o roteiro era de fórmula ("Vamos checar!", "Comenta aí!", "Segue a gente!"), com todas as frases do mesmo tamanho e com exclamação; (2) a mesma informação aparecia em três camadas (título + cartão + legenda); (3) todas as cenas tinham o mesmo fundo e a mesma posição, e uma ficou 8 s parada; (4) não havia nenhuma prova real (post recriado, sem manchete, sem foto); (5) clichê do botão "seguindo" com cursor; (6) o número de 256 bilhões ficou confuso. Correções no motor e no guia de estilo do PRODUCAO.md: escrita falada e frases proibidas, uma camada de texto por tela, fundos alternados, cenas de no máximo ~5 s, cenas `photo` (Agência Brasil) e `headline` (manchete real), tela final sem botão, todo número traduzido. Imagem realista gerada por IA está proibida.
