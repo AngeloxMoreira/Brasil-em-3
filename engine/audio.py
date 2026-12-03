@@ -115,6 +115,19 @@ def main(spec_path):
         final = f"{od}/{sid}_{label}.mp4"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{od}/joined_{v}.mp4", "-i", f"{od}/mix_{v}.wav", "-map", "0:v", "-map", "1:a",
                         "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", final], check=True)
+        ab = spec.get("abertura")
+        if ab and os.path.exists(os.path.join(ROOT, ab)):
+            # abertura gravada por uma pessoa (vertical, com áudio) entra antes do vídeo
+            tmp = f"{od}/abertura_norm.mp4"
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(ROOT, ab), "-vf",
+                            "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p",
+                            "-af", "loudnorm=I=-14:TP=-1.5,aresample=48000", "-ac", "2", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
+                            "-c:a", "aac", "-b:a", "192k", tmp], check=True)
+            withab = final.replace(".mp4", "_ab.mp4")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", final, "-filter_complex",
+                            "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18",
+                            "-preset", "veryfast", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", withab], check=True)
+            os.replace(withab, final)
         finals[v] = final; print(final, round(T, 1), "s")
     json.dump(finals, open(f"{od}/finais.json", "w"), indent=1)
 

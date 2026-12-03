@@ -1,91 +1,152 @@
-# Brasil em 3 — manual de produção
+# Brasil em 3 — manual de produção (v2)
 
-Canal de notícias em vídeo vertical: os assuntos mais falados do Brasil, 3 vídeos por dia, publicados no Instagram, TikTok e YouTube Shorts pelo Metricool (marca **Brasil em 3**, id `8518264`). Cada horário é produzido por uma sessão agendada que começa do zero e segue este manual do início ao fim, **sem pedir aprovação** (o dono do canal escolheu publicação automática).
+Canal de notícias em vídeo vertical curto: os assuntos mais importantes do Brasil, publicados no Instagram, TikTok e YouTube pelo Metricool (marca **Brasil em 3**, blogId `8518264`, timezone `America/Sao_Paulo`). Cada horário é produzido por uma sessão agendada que começa do zero e segue este manual **sem pedir aprovação** (o dono escolheu publicação automática). Nunca usar a marca clipemilk (8456090).
 
-Script modelo de referência (estrutura e nível de detalhe): https://claude.ai/artifact/AhdCVV6nyW4xGn7bf4F7t3 · exemplo pronto: `specs/exemplo_idh.json`.
+Documento de estratégia que originou a v2: https://claude.ai/artifact/KpT1YbHcLCfvyEbPugjicr · script modelo antigo (só referência de detalhamento): https://claude.ai/artifact/AhdCVV6nyW4xGn7bf4F7t3
+
+## Por que a v2 existe (dados reais do canal)
+
+No primeiro Reel, 78,6% das pessoas pularam o vídeo nos 3 primeiros segundos e o tempo médio assistido foi de 1,5 s em 56 s. Os vídeos eram longos (48–56 s), abriam com cabeçalho/logo e tinham sempre a mesma estrutura. **Regra de ouro da v2: o primeiro segundo decide tudo.**
 
 ## Grade (America/Sao_Paulo)
 
-| Dia | Vídeo 1 — POLÍTICA (obrigatório) | Vídeo 2 | Vídeo 3 |
+| Horário | Redes | Pauta | Assunto | Produção começa |
+| --- | --- | --- | --- | --- |
+| 06:00 seg–sex / 09:00 sáb–dom | Instagram + TikTok + YouTube | **Política** (obrigatória, neutra) | `assunto: 1` | ~2 h antes |
+| 11:00 seg–sex / 12:00 sáb–dom | Instagram + TikTok + YouTube | **Bolso e serviço** (o que muda na vida da pessoa) | `assunto: 2` | ~2 h antes |
+| 13:00 todo dia | **só TikTok** | Extra: verdade ou mentira, curioso ou última hora | sem `assunto` | ~1 h antes |
+| 18:00 todo dia | Instagram + TikTok + YouTube | **Conversa** (o que todo mundo está comentando) | `assunto: 3` | ~2 h antes |
+| 21:00 todo dia | TikTok (vídeo) + Instagram (carrossel) | **O dia em 3** (resumo dos 3 assuntos do dia) | sem `assunto` | ~1 h antes |
+| Domingo 10:00 | YouTube (horizontal) | **A semana em 3** (compilação de 5 a 7 vídeos) | — | domingo cedo |
+| Segunda 09:00 | — | Relatório semanal de métricas (sem publicar) | — | — |
+
+## Como escolher a pauta
+
+1. Pesquise (WebSearch/WebFetch) os assuntos das **últimas 24 horas** nos principais portais do Brasil (g1, Folha, UOL, Estadão, CNN Brasil, Metrópoles, Poder360, Agência Brasil) e do mundo (Reuters, AP, BBC). Internacional só se repercute no Brasil.
+2. Aplique o **teste do amigo**: "eu mandaria isso para alguém?". O assunto precisa cumprir **3 de 5**: (a) afeta a vida das pessoas, (b) desperta emoção, (c) tem número ou imagem forte, (d) é novidade de verdade, (e) gera opinião.
+3. Pauta por horário: 06h política · 11h bolso/serviço (preço, imposto, salário, aposentadoria, golpe, prazo, saúde, direito do consumidor) · 18h conversa (futebol, celebridade com fato concreto, caso que viralizou, mundo com imagem forte) · 13h checagem de boato ("verdade ou mentira") quando houver um viral checado por agências (g1 Fato ou Fake, Estadão Verifica, Lupa, Aos Fatos, Boatos.org); senão, curiosidade ou última hora.
+4. Não repetir assunto do `historico.json` dos últimos 2 dias, salvo fato novo.
+5. Abra as matérias (não confie em snippet) e monte a tabela de dados: cada número com fonte. **Dado em que as fontes discordam fica fora.**
+6. **Política = neutro:** só fatos, números e o que cada lado diz. Nada de adjetivo opinativo, ironia ou previsão. Mesmo tratamento para qualquer partido.
+7. Tragédias e crimes: tom respeitoso, sem detalhes chocantes, sem expor vítimas, sem quiz e sem enquete.
+
+## Formatos (revezar — não repetir o mesmo formato em dois horários seguidos)
+
+O campo `formato` do spec muda o selo do canto superior direito e o tipo de roteiro.
+
+| `formato` | Selo na tela | Estrutura típica de cenas | Melhor para |
 | --- | --- | --- | --- |
-| Segunda a sexta | 06:00 | 11:00 | 18:00 |
-| Sábado e domingo | 09:00 | 12:00 | 18:00 |
+| `entenda` | ENTENDA EM 30s | `hook_text`/`hook_number` → 1 gráfico (`line_chart`, `bars`, `icons`) → `big_fact` (virada / o que muda pra você) → `poll` | política, economia |
+| `numero` | NÚMERO DO DIA | `hook_number` → `big_fact` ou `bars` (o que o número significa) → `big_fact` (comparação) → `poll` | economia, pesquisas, recordes |
+| `ganha_perde` | QUEM GANHA E QUEM PERDE | `hook_text` → `split` → `big_fact` → `poll` | política (os dois lados), decisões |
+| `verdade` | VERDADE OU MENTIRA? | `hook_text` → `true_false` → `big_fact` (o que é verdade) → `big_fact` (detalhe) → `poll` | boatos checados (13h) |
+| `dia_em_3` | O DIA EM 3 | `hook_text` → `recap3` → `poll` | resumo das 21h |
+| `urgente` | ÚLTIMA HORA | `hook_text` → `big_fact` → `big_fact` | fato grande e inesperado |
 
-O selo do vídeo mostra "ASSUNTO 1 DE 3", "2 DE 3" ou "3 DE 3" conforme o horário (campo `assunto` do spec).
+Rodízio sugerido: 06h alterna `entenda` e `ganha_perde`; 11h alterna `numero` e `entenda`; 18h usa o que melhor contar a história (pode ser `entenda`, `numero` ou `ganha_perde`); 13h `verdade` (ou `urgente`); 21h `dia_em_3`. Use `quiz` no máximo 1 vez por dia (ele alonga o vídeo).
 
-## Passo a passo de cada sessão
+## Regras do vídeo (v2)
 
-0. **Evitar duplicidade:** com `getScheduledPosts` (blogId `8518264`), veja se já existe post da marca no horário deste slot (±30 min) hoje, ou se `historico.json` já registra este slot de hoje. Se existir, não produza nada e encerre avisando "já estava agendado".
-1. **Preparar:** `git clone` do repositório, `cd` nele, `./setup.sh`. Ler `historico.json` (assuntos já publicados) para **não repetir** assunto dos últimos 2 dias, a não ser que haja fato novo relevante (aí o vídeo é sobre o fato novo).
-2. **Pesquisar (WebSearch/WebFetch):** os assuntos mais falados das **últimas 24 horas** nos principais portais do Brasil (g1, Folha, UOL, Estadão, CNN Brasil, Metrópoles, Poder360, Agência Brasil etc.) e do mundo (Reuters, AP, BBC, El País). Mais falado = aparece em destaque em vários portais ao mesmo tempo. Notícias internacionais só entram se tiverem repercussão no Brasil.
-   - Vídeo 1: obrigatoriamente **política** (Brasil; internacional só se afetar o Brasil diretamente).
-   - Vídeos 2 e 3: qualquer área (economia, cidades, ciência, esporte, entretenimento, mundo...). Nenhum tema é proibido. Tragédias e crimes: tom respeitoso, sem detalhes chocantes, sem expor vítimas, sem quiz brincalhão (troque o quiz por `big_fact`).
-   - Abrir as matérias (não confiar em snippet) e montar a tabela de dados: cada número com fonte. **Dado em que as fontes discordam fica fora.**
-3. **Política = neutro:** só fatos, números e o que cada lado diz (use a cena `versus` para posições opostas). Nada de adjetivos opinativos, ironia ou previsão. Mesmo tratamento para qualquer partido ou político.
-4. **Escrever o spec** `specs/AAAA-MM-DD_HHh.json` (formato abaixo), seguindo a estrutura do script modelo: gancho → contexto → interação → dado principal → contraponto ("mas tem um porém") → resumo em 3 → pergunta → chamada final (automática). Adapte as cenas ao assunto: use o tipo de gráfico que melhor explica a notícia. Narração total ~100–115 palavras (vídeo de 40–50 s).
-5. **Gerar:** `./make.sh specs/<id>.json` (voz ~6–10 min, vídeo ~1 min, áudio ~10 s).
-6. **Conferir:**
-   - O fim do `voice.py` precisa dizer `VOZ OK`. Se apontar fala com conferência baixa, ler a transcrição impressa, reescrever a frase (sinônimo, vírgula, frase mais curta) e rodar de novo só a voz.
-   - Abrir `out/<id>/preview.png` com Read e olhar: textos cortados, sobreposição, número errado. Corrigir o spec e repetir.
-   - Conferir todo número na tela contra a tabela de dados.
-7. **Publicar os arquivos:** copiar os 2 mp4 para `videos/` e `git add videos/<id>_*.mp4 specs/<id>.json historico.json && git commit && git push`. Link público:
-   `https://raw.githubusercontent.com/AngeloxMoreira/Brasil-em-3/main/videos/<arquivo>.mp4`
-8. **Agendar no Metricool** (blogId `8518264`, timezone `America/Sao_Paulo`) no horário do slot — **dois posts**:
-   - Post A: `providers` instagram + tiktok, `media` = vídeo `_instagram_tiktok.mp4`; `instagramData` `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`; `tiktokData` `{"privacyOption":"PUBLIC_TO_EVERYONE","title":"<título TikTok>","isAigc":true}`.
-   - Post B: `providers` youtube, `media` = vídeo `_youtube.mp4`; `youtubeData` `{"title":"<título>","type":"short","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","tags":[...],"isAiGeneratedContent":true}`.
-   - `autoPublish: true`, `draft: false`. Nunca usar a marca clipemilk (8456090) — é outro projeto.
-   - Se o horário já tiver passado por algum atraso, agendar para daqui a 5 minutos.
-9. **Registrar** em `historico.json` (data, horário, assunto, área, ids dos posts) e dar push.
-10. **Avisar** o dono do canal (notificação): "Agendado HHh: <assunto em uma linha>".
+- **Duração: 25 a 35 segundos** (o `dia_em_3` pode ir a 45 s). Narração de **60 a 85 palavras**. No máximo **5 cenas** antes da chamada final.
+- **0–2 s, gancho:** a primeira cena é sempre `hook_text`, `hook_number` ou `hook_gauge`, e já aparece completa no primeiro quadro. O cabeçalho (logo, barra, selo, fonte) só entra depois de 2 s, sozinho. A primeira fala é o fato mais forte, nunca "olá" nem contexto.
+- Modelos de gancho: "A partir de segunda, você vai pagar mais por…", "Pela primeira vez em 5 anos, o Brasil…", "Isso aconteceu ontem e quase ninguém percebeu", "Verdade ou mentira: …?", número gigante + "o que isso significa pra você?".
+- **Um assunto, uma ideia central, um gráfico.** Texto na tela com no máximo ~4 palavras por bloco.
+- **Virada:** sempre tenha o contraponto ou "o que muda pra você" (cena `big_fact`).
+- **Fim:** pergunta para comentário (`poll`) + chamada final automática (~3 s) com o bordão da Bia.
+- **Persona de voz: Bia.** A voz do canal se chama Bia. O bordão fica na chamada final: `cta_ig` = "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!" / `cta_yt` = "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!". Não criar avatar de pessoa falsa.
+- **Abertura humana (opcional):** se existir `assets/aberturas/AAAA-MM-DD_HHh.mp4` (vídeo vertical gravado pelo dono, 5–8 s), coloque `"abertura": "assets/aberturas/AAAA-MM-DD_HHh.mp4"` no spec; o motor encaixa antes do vídeo. Nesse caso, a primeira cena do roteiro não repete o que a pessoa falou.
 
-Se algo travar (Metricool recusar o vídeo, falha de instalação etc.), tentar resolver uma vez; se não der, avisar o dono do canal com o erro e o que falta, sem publicar nada pela metade.
+## Passo a passo de cada sessão (vídeos)
+
+0. **Evitar duplicidade:** com `getScheduledPosts` (blogId `8518264`), veja se já existe post da marca no horário do slot (±30 min) hoje, ou se `historico.json` já registra este slot de hoje. Se existir, não produza nada e encerre avisando "já estava agendado".
+1. **Preparar:** clone do repositório, `cd`, `./setup.sh`. Ler `historico.json`.
+2. **Pauta** (seção acima) e **formato** (rodízio).
+3. **Spec** `specs/AAAA-MM-DD_HHh.json` (formato abaixo).
+4. **Gerar:** `./make.sh specs/<id>.json` (voz ~4–8 min, vídeo ~1 min).
+5. **Conferir:**
+   - `voice.py` precisa terminar com `VOZ OK`; se não, reescrever a frase problemática e gerar de novo.
+   - Abrir `out/<id>/preview.png` com Read: o **primeiro quadro precisa estar cheio e legível**; nada cortado ou sobreposto; números certos.
+   - Duração final entre 25 e 35 s (veja a saída do `audio.py`). Se passar de 38 s, enxugar a narração e refazer.
+6. **Arquivos:** copiar os mp4 para `videos/`, `git add` (vídeos, spec, historico) + commit + push. Link público: `https://raw.githubusercontent.com/AngeloxMoreira/Brasil-em-3/main/videos/<arquivo>`
+7. **Agendar no Metricool** no horário do slot (se já passou, daqui a 5 min):
+   - Slots com 3 redes: Post A `providers` instagram + tiktok com o vídeo `_instagram_tiktok.mp4`, `instagramData` `{"type":"REEL","showReelOnFeed":true,"isAiGenerated":true}`, `tiktokData` `{"privacyOption":"PUBLIC_TO_EVERYONE","title":"<título>","isAigc":true}`. Post B `providers` youtube com o `_youtube.mp4`, `youtubeData` `{"title":"<título>","type":"short","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","tags":[...],"isAiGeneratedContent":true}`.
+   - Slots só TikTok (13h e o vídeo das 21h): um post com `providers` tiktok e o `_instagram_tiktok.mp4`.
+   - `autoPublish: true`, `draft: false`.
+8. **Registrar** em `historico.json` (data, horário, formato, assunto, área, ids) e push.
+9. **Avisar** em uma linha: "Agendado HHh (formato): <assunto>".
+
+Se algo travar, tentar resolver uma vez; se não der, avisar o erro e o que falta, sem publicar nada pela metade.
+
+## O dia em 3 (21h)
+
+1. Ler no `historico.json` os 3 assuntos principais de hoje (06h/09h, 11h/12h, 18h) e os specs deles.
+2. **Vídeo (TikTok):** spec `specs/AAAA-MM-DD_21h.json` com `"formato": "dia_em_3"`: `hook_text` ("Os 3 assuntos que você precisa saber hoje") → `recap3` (um item por assunto: `title` curto, `big` = número/palavra-chave, `line` = uma frase, `cue` = palavra da fala) → `poll` ("Qual desses te afetou mais?"). Até 45 s. `./make.sh` e agendar só no TikTok às 21:00.
+3. **Carrossel (Instagram):** spec `specs/AAAA-MM-DD_carrossel.json` → `python3 engine/carousel.py specs/AAAA-MM-DD_carrossel.json` → 5 imagens JPG (capa, 3 assuntos, chamada). Ver as imagens com Read. Copiar para `videos/carrosseis/`, push, e agendar às 21:00 um post Instagram com `media` = as 5 URLs raw na ordem, `instagramData` `{"type":"POST","isAiGenerated":true}` e legenda "O dia em 3 — <data>: 1) … 2) … 3) … Salve e mande pra alguém. #brasilem3 #noticias …".
+   Formato do spec do carrossel: `{"id","data":"QUI · 03/12/2026","items":[{"area","titulo","big","linhas":[2 frases],"fonte","cor","icon"}x3]}`.
+
+## A semana em 3 (domingo 10h, YouTube)
+
+1. Com `getAnalyticsDataByMetrics` (TikTok `TKPO02, TKPO05, TKPO07, TKPO10`; Instagram `IGRE02, IGRE03, IGRE23, IGRE21`) dos últimos 7 dias, escolha os **5 a 7 vídeos com mais views + compartilhamentos**, cobrindo áreas diferentes (inclua ao menos 1 de política).
+2. Spec `specs/AAAA-MM-DD_semana.json`: `{"id","periodo":"1 a 7 de dezembro","intro":"fala da Bia (até 20 palavras)","outro":"fala da Bia pedindo inscrição","capitulos":[{"video":"videos/<id>_instagram_tiktok.mp4","titulo","area","dado","cor"}]}`.
+3. `python3 engine/semana.py specs/<id>.json` → `out/<id>/<id>_youtube.mp4` (1920×1080) e `capitulos.txt` (marcações de tempo).
+4. Push do vídeo em `videos/semana/` e post YouTube às 10:00: `youtubeData` `{"title":"A semana em 3: <3 assuntos principais> (<período>)","type":"video","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","isAiGeneratedContent":true}`, descrição com resumo + capítulos + fontes.
+
+## Relatório semanal (segunda 09h)
+
+Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, compartilhamentos, tempo médio, % assistido inteiro, % vindo do Para Você; Instagram Reels: views, alcance, curtidas, comentários, compartilhamentos, tempo médio, retenção, **taxa de pulo** `IGRE30`; YouTube) e escrever um relatório curto: melhores e piores vídeos, formatos e horários que mais funcionaram, evolução da taxa de pulo e do tempo assistido, e 3 ajustes concretos para a semana. Registrar os aprendizados em `APRENDIZADOS.md` (o produtor de cada horário lê esse arquivo antes de escrever o roteiro).
 
 ## Textos da postagem
 
-- **Instagram (legenda):** gancho em 1 frase + resumo em 2 frases com os números + pergunta + `Fonte: ...` + `#brasilem3 #noticias` + 3–4 hashtags do assunto.
-- **TikTok:** título curto (até ~60 caracteres) + mesma legenda encurtada.
-- **YouTube:** título até ~70 caracteres terminando em `#shorts`; descrição com os dados, a fonte e "Se inscreva para receber os 3 assuntos mais falados do Brasil todo dia."; tags.
+- **Título (TikTok/YouTube):** palavra-chave do assunto no começo ("PIB cai 0,4%: …", não "A economia encolheu…"). YouTube termina com `#shorts`.
+- **Instagram:** 1ª linha = gancho; 2ª = dado principal com a fonte; depois a pergunta; `Fonte: …`; `#brasilem3 #noticias` + 3–4 hashtags específicas.
+- **TikTok:** título curto (até ~60 caracteres) + legenda de 1–2 frases com palavras-chave + fonte + hashtags.
+- Terminar, quando fizer sentido, com algo útil de mandar adiante ("manda pra quem vai ser afetado").
 
 ## Formato do spec
 
 ```json
 {
-  "id": "2026-12-02_18h",
-  "assunto": 3,
+  "id": "2026-12-03_11h",
+  "formato": "numero",
+  "assunto": 2,
   "fonte": "Veículo/órgão · documento",
   "keywords": ["palavras", "para", "destacar", "em", "amarelo"],
   "caption_fix": {"PALAVRA_TRANSCRITA": "COMO_DEVE_APARECER"},
+  "abertura": "assets/aberturas/2026-12-03_11h.mp4",
   "scenes": [ {"type": "...", "voice": "fala da cena", "params": {...}} ],
-  "cta_ig": "Segue o Brasil em 3 pros três assuntos do dia!",
-  "cta_yt": "Se inscreve no Brasil em três... e ativa o sininho!",
+  "cta_ig": "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!",
+  "cta_yt": "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!",
   "post": {"instagram": "...", "tiktok_title": "...", "tiktok": "...", "youtube_title": "...", "youtube_desc": "...", "youtube_tags": ["..."]}
 }
 ```
 
-A chamada final (logo + SEGUIR / INSCREVER-SE) é acrescentada sozinha. Cores: `green`, `yellow`, `red`, `blue`, `white`, `gold`, `grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock leaf factory cart`. `cue` = palavra da fala em que o elemento aparece (sincroniza com a voz).
+`assunto` só nos 3 vídeos principais; `abertura` só se o arquivo existir. Cores: `green yellow red blue white gold grey`. Ícones: `heart book coin people building ballot chart_up chart_down alert globe house check cross clock leaf factory cart`. `cue` = palavra da fala em que o elemento aparece. Exemplo completo v2: `specs/2026-12-03_13h.json`.
 
 | Tipo | Para quê | params |
 | --- | --- | --- |
-| `hook_gauge` | gancho com velocímetro e meta | `value, min, max, threshold, threshold_label, big_text, decimals` |
-| `hook_number` | gancho com número/frase gigante | `top_text, big_text, bottom_text, color, icon` |
-| `big_fact` | fato em destaque (bom para tragédias e anúncios) | `title, big_text, sub_text, color, icon, cue` |
-| `icons` | explicar o assunto com até 4 ícones | `card_text, items[{icon,label,color,cue}], merge_text` |
-| `quiz` | "chuta aí" com 3 opções, cronômetro e revelação | `title, options[3], correct, reveal_stamp, countdown` + `voice` (pergunta) e `voice2` (resposta) |
+| `hook_text` | **gancho**: frase gigante, `*palavra*` em amarelo | `lines[até 3], icon, icon_color` |
+| `hook_number` | **gancho**: número gigante | `top_text, big_text, bottom_text, color, icon, icon_color` |
+| `hook_gauge` | **gancho**: velocímetro com meta | `value, min, max, threshold, threshold_label, big_text, decimals` |
+| `big_fact` | fato/virada em destaque | `title, big_text, sub_text, color, icon, icon_color, cue` |
+| `icons` | explicar com até 4 ícones | `card_text, items[{icon,label,color,cue}], merge_text` |
 | `line_chart` | evolução no tempo | `header, points[{x,v,label}], ymin, ymax, yticks[], decimals, threshold{v,label,cue}, stamp{text,cue}, ball, color` |
 | `bars` | comparar até 5 valores | `header, items[{label,value,display,color,cue}], max, decimals` |
-| `versus` | dois lados (política, disputa) | `header, left{label,lines[],color,icon,cue}, right{...}, vs_text` |
+| `split` | quem ganha e quem perde | `header, left{label,lines[],cue}, right{label,lines[],cue}` (verde/vermelho automáticos) |
+| `versus` | dois lados com cores livres | `header, left{label,lines[],color,icon,cue}, right{...}, vs_text` |
+| `true_false` | verdade ou mentira | `claim, who, verdict (VERDADE / MENTIRA / ENGANOSO / FALTA CONTEXTO), cue` |
+| `recap3` | resumo do dia, um cartão por vez | `items[{title,big,line,color,cue}] x3` |
 | `drop_bar` | queda / contraponto | `stamp, from_v, to_v, min, max, decimals, badge, icons[3], crack_cue, prefix, suffix` |
-| `cards` | resumo em 3 cartões | `title, cards[{big,small,color,cue}]` |
-| `poll` | enquete SIM/NÃO + "comenta aí" | `line1, line2, yes, no, comment_cue` |
+| `cards` | 3 cartões | `title, cards[{big,small,color,cue}]` |
+| `quiz` | "chuta aí" (máx. 1 por dia) | `title, options[3], correct, reveal_stamp, countdown` + `voice` e `voice2` |
+| `poll` | enquete + "comenta aí" | `line1, line2, yes, no, comment_cue` |
 
-Regras de tela: no máximo ~4 palavras por texto; títulos curtos; números com vírgula decimal; nunca inventar dados para preencher gráfico (opções de quiz são claramente opções).
+Nunca inventar dados para preencher gráfico; opções de quiz são claramente opções.
 
 ## Narração
 
-- Escreva a fala natural; o motor converte números e siglas comuns (ONU, IDH, STF, PIB...) para a forma falada (`engine/textnorm.py`, dicionário `PRON` — acrescente siglas novas lá).
-- Frases curtas, tom próximo ("tá", "pra", "você"). Evite começar fala com "Mas" sozinho (a voz engole): use "Mas tem um porém:".
-- "três e ..." soa como "treze": escreva "três... e".
+- Fala natural; o motor converte números, valores em reais e siglas (ONU, IDH, STF, PIB, CPF, IBGE, PEC…) para a forma falada (`engine/textnorm.py`, dicionário `PRON` — acrescente siglas novas lá).
+- Frases curtas, tom próximo ("tá", "pra", "você"). Não começar fala com "Mas" sozinho: use "Mas tem um porém:". "três e …" soa como "treze": escreva "três… e".
 
 ## Padrão visual e de áudio
 
-1080×1920, 30 fps; logo, selo do assunto, barra de progresso e fonte fixos; legendas palavra a palavra em amarelo nas palavras-chave; trilha própria (sem direitos autorais); efeitos sonoros baixos (`SFX_GAIN` em `engine/audio.py`); voz feminina natural (Chatterbox Multilingual, licença MIT, com `assets/voz_referencia.wav`), volume final ~−14 LUFS.
+1080×1920, 30 fps; cabeçalho (logo, selo do formato, barra de progresso, fonte) entra após 2 s; legendas palavra a palavra com palavras-chave em amarelo; trilha própria; efeitos sonoros baixos (`SFX_GAIN` em `engine/audio.py`); voz feminina Bia (Chatterbox Multilingual, MIT, `assets/voz_referencia.wav`); volume final ~−14 LUFS.

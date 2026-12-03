@@ -9,7 +9,7 @@ PRON = {
     r"\bINSS\b": "í ene ésse ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
-    r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê",
+    r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê",
 }
 
 def _num_words(m):
@@ -29,8 +29,8 @@ def spoken(text):
     t = text
     for k, v in PRON.items():
         t = re.sub(k, v, t)
-    t = re.sub(r"R\$\s?(\d[\d\.]*(?:,\d+)?)\s?(mil|milhões|milhão|bilhões|bilhão|trilhões|trilhão)?",
-               lambda m: f"{m.group(1)} {m.group(2) or ''} de reais".replace("  ", " "), t)
+    t = re.sub(r"R\$\s?(\d[\d\.]*(?:,\d+)?)(\s?(?:milhões|milhão|bilhões|bilhão|trilhões|trilhão|mil)\b)?",
+               lambda m: (lambda n, k: f"{n}{k} reais" if (not k or k.strip() == "mil") else f"{n}{k} de reais")(re.sub(r",00$", "", m.group(1)), m.group(2) or ""), t)
     t = re.sub(r"(\d+)º", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR"), t)
     t = re.sub(r"(\d+)ª", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR")[:-1] + "a", t)
     t = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", t)

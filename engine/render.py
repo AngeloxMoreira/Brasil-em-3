@@ -56,9 +56,18 @@ def _f(name, fallback):
     return p if os.path.exists(p) else fallback
 DJ = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 F_BLACK = _f("Inter-Black.otf", DJ); F_BOLD = _f("Inter-Bold.otf", DJ); F_SEMI = _f("Inter-SemiBold.otf", DJ); F_MED = _f("Inter-Medium.otf", DJ)
-LEAD, TAIL = 0.3, 0.45
-MINDUR = {"hook_gauge": 3.6, "hook_number": 3.4, "icons": 5.0, "line_chart": 6.5, "bars": 6.0, "drop_bar": 6.5,
-          "versus": 6.0, "cards": 5.0, "poll": 3.0, "big_fact": 4.0}
+LEAD, TAIL = 0.2, 0.35
+CHROME_IN = 2.0   # cabeçalho só entra depois do gancho
+FORMATS = {
+    "entenda": ("ENTENDA EM 30s", BLUE if False else (70, 150, 255)),
+    "numero": ("NÚMERO DO DIA", (255, 194, 14)),
+    "ganha_perde": ("QUEM GANHA E QUEM PERDE", (22, 160, 72)),
+    "verdade": ("VERDADE OU MENTIRA?", (255, 84, 74)),
+    "dia_em_3": ("O DIA EM 3", (240, 180, 20)),
+    "urgente": ("ÚLTIMA HORA", (255, 84, 74)),
+}
+MINDUR = {"hook_gauge": 3.0, "hook_number": 2.6, "hook_text": 2.6, "icons": 4.0, "line_chart": 5.0, "bars": 4.6, "drop_bar": 5.4,
+          "true_false": 5.0, "split": 4.6, "recap3": 4.0, "versus": 4.6, "cards": 4.0, "poll": 2.4, "big_fact": 3.0}
 
 # ---------------- helpers ----------------
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
@@ -278,8 +287,8 @@ class Timeline:
         self.spec = spec; self.version = version
         self.scenes = [Scene(i, sc, voz) for i, sc in enumerate(spec["scenes"])]
         cta_key = "cta_" + version; vc = voz.get(cta_key)
-        self.cta_off = 0.3; self.cta_words = [(w, s + self.cta_off, e + self.cta_off) for w, s, e in (align(vc["text"], vc["words"]) if vc.get("text") else vc["words"])] if vc else []
-        self.cta_dur = max(3.8, self.cta_off + (vc["dur"] if vc else 0) + 0.5)
+        self.cta_off = 0.15; self.cta_words = [(w, s + self.cta_off, e + self.cta_off) for w, s, e in (align(vc["text"], vc["words"]) if vc.get("text") else vc["words"])] if vc else []
+        self.cta_dur = max(2.6, self.cta_off + (vc["dur"] if vc else 0) + 0.35)
         t = 0.0; self.start = []
         for sc in self.scenes: self.start.append(t); t += sc.dur
         self.cta_start = t; self.total = round((t + self.cta_dur) * FPS) / FPS
@@ -349,15 +358,22 @@ class Ctx:
     pass
 
 def chrome(c, T, TL):
-    d = ImageDraw.Draw(c)
+    a = ease_out(prog(T, CHROME_IN, 0.4))
+    if a <= 0.01: return
+    L = layer(); d = ImageDraw.Draw(L)
     rr(d, (60, 70, W - 60, 80), 5, fill=(255, 255, 255, 40))
     pw = int((W - 120) * clamp(T / TL.total))
     if pw > 10: rr(d, (60, 70, 60 + pw, 80), 5, fill=YEL + (255,))
-    c.alpha_composite(LOGO_S, (60, 120))
-    place(c, txt("BRASIL EM 3", F_BLACK, 40, WHITE), 176, 152, anchor="l")
-    place(c, txt("Notícias do dia", F_MED, 28, SOFT), 177, 196, anchor="l")
-    place(c, stamp(f"ASSUNTO {TL.spec.get('assunto', 1)} DE 3", 28, YEL, NAVY_D, padx=24, pady=14), W - 60, 158, anchor="r")
-    place(c, fit_txt("Fonte: " + TL.spec.get("fonte", ""), F_MED, 26, SOFT, 960), W / 2, 1425, alpha=0.8)
+    L.alpha_composite(LOGO_S, (60, 120))
+    place(L, txt("BRASIL EM 3", F_BLACK, 40, WHITE), 176, 152, anchor="l")
+    n = TL.spec.get("assunto")
+    place(L, txt(f"Assunto {n} de 3" if n else "Notícias do dia", F_MED, 28, SOFT), 177, 196, anchor="l")
+    fk = TL.spec.get("formato", "entenda")
+    lab, fc = FORMATS.get(fk, FORMATS["entenda"])
+    fg = NAVY_D if fk in ("numero", "dia_em_3") else WHITE
+    place(L, stamp(lab, 26, fc, fg, padx=22, pady=13, maxw=560), W - 60, 158, anchor="r")
+    place(L, fit_txt("Fonte: " + TL.spec.get("fonte", ""), F_MED, 26, SOFT, 960), W / 2, 1425, alpha=0.8)
+    comp(c, L, a)
 
 def draw_caption(c, T, TL):
     for s, e, disp in TL.captions:
@@ -377,7 +393,7 @@ def hook_gauge(c, t, S):
     CX, CY, R = 540, 860, 380
     ang = lambda v: 180 + clamp((v - vmin) / (vmax - vmin)) * 180
     pt = lambda a, r: (CX + r * math.cos(math.radians(a)), CY + r * math.sin(math.radians(a)))
-    target = P["value"]; k = ease_out(prog(t, 0.15, 1.05)); v = lerp(vmin, target, k)
+    target = P["value"]; k = ease_out(prog(t, 0.0, 0.8)); v = lerp(vmin + (target - vmin) * 0.6, target, k)
     if t > 1.2: v = target + (vmax - vmin) * 0.004 * math.sin(t * 38) * math.exp(-(t - 1.2) * 0.4)
     L = layer(); d = ImageDraw.Draw(L); box = (CX - R, CY - R, CX + R, CY + R)
     d.arc(box, 180, 360, fill=NAVY_L + (255,), width=54)
@@ -393,23 +409,41 @@ def hook_gauge(c, t, S):
     d.polygon([(tx, ty), b1, b2], fill=WHITE + (255,)); d.ellipse((CX - 66, CY - 66, CX + 66, CY + 66), fill=WHITE + (255,))
     L.alpha_composite(flag_br(), (CX - 52, CY - 36))
     z = 1 + 0.12 * ease_io(prog(t, 0.9, 2.4))
-    comp(c, zoom(L, z, (tx + CX) / 2, (ty + CY) / 2), ease_out(prog(t, 0, 0.12)) * fw(t, S.dur, 0.01))
-    p = ease_out(prog(t, 1.25, 0.3)); pulse = 1 + 0.04 * math.sin((t - 1.25) * 7) if t > 1.55 else 1
-    place(c, fit_txt(P.get("big_text", fmt(target, dec)), F_BLACK, 230, YEL, 980, stroke=8, scol=NAVY_D), W / 2, 1080, alpha=clamp(p * 1.5) * fw(t, S.dur, 0.01), scale=(0.5 + 0.5 * back_out(p)) * pulse)
+    comp(c, zoom(L, z, (tx + CX) / 2, (ty + CY) / 2), fw(t, S.dur, 0))
+    pulse = 1 + 0.04 * math.sin(t * 7)
+    place(c, fit_txt(P.get("big_text", fmt(target, dec)), F_BLACK, 230, YEL, 980, stroke=8, scol=NAVY_D), W / 2, 1080, alpha=fw(t, S.dur, 0), scale=pulse)
 def hook_gauge_sfx(S): return [(0, "riser"), (1.2, "boom")]
 
 # ---- hook_number: P = top_text, big_text, bottom_text, color, icon
 def hook_number(c, t, S):
-    P = S.P; f = fw(t, S.dur, 0.01)
+    P = S.P; f = fw(t, S.dur, 0)
+    pulse = 1 + 0.035 * math.sin(t * 7)
     if P.get("icon"):
-        k = back_out(prog(t, 0.0, 0.45)); place(c, icon_img(P["icon"], 90, col(P.get("icon_color", "white"))), W / 2, 520, alpha=f * clamp(k * 2), scale=max(.05, k))
-    a = ease_out(prog(t, 0.2, 0.35))
-    if P.get("top_text"): place(c, fit_txt(P["top_text"], F_BLACK, 76, WHITE, 960), W / 2, 720, alpha=f * a)
-    p = prog(t, 0.55, 0.3); pulse = 1 + 0.035 * math.sin((t - 0.85) * 7) if t > 0.85 else 1
-    place(c, fit_txt(P["big_text"], F_BLACK, 240, col(P.get("color", "yellow")), 1000, stroke=8, scol=NAVY_D), W / 2, 900, alpha=f * clamp(p * 3), scale=(1.6 - 0.6 * ease_out(p)) * pulse)
-    b = ease_out(prog(t, 1.1, 0.35))
-    if P.get("bottom_text"): place(c, fit_txt(P["bottom_text"], F_BLACK, 70, WHITE, 960), W / 2, 1090, alpha=f * b)
-def hook_number_sfx(S): return [(0, "riser_short"), (0.55, "boom")]
+        place(c, icon_img(P["icon"], 90, col(P.get("icon_color", "white"))), W / 2, 500, alpha=f, scale=1 + 0.06 * math.sin(t * 5))
+    if P.get("top_text"): place(c, fit_txt(P["top_text"], F_BLACK, 82, WHITE, 980), W / 2, 700, alpha=f)
+    p = prog(t, 0.0, 0.25)
+    place(c, fit_txt(P["big_text"], F_BLACK, 260, col(P.get("color", "yellow")), 1010, stroke=8, scol=NAVY_D), W / 2, 900, alpha=f, scale=(1.12 - 0.12 * ease_out(p)) * pulse)
+    if P.get("bottom_text"): place(c, fit_txt(P["bottom_text"], F_BLACK, 74, WHITE, 980), W / 2, 1100, alpha=f * (0.6 + 0.4 * ease_out(prog(t, 0.3, 0.3))))
+def hook_number_sfx(S): return [(0, "boom")]
+
+# ---- hook_text: frase-gancho gigante, visível desde o 1º quadro. P = lines [até 3, *palavra* em amarelo], icon, icon_color, emoji_free
+def _rich_line(text, size, maxw):
+    parts = [w for w in text.split(" ") if w]
+    ims = [txt(w.replace("*", ""), F_BLACK, size, YEL if w.startswith("*") else WHITE, stroke=8, scol=NAVY_D) for w in parts]
+    sp = int(size * 0.25); wt = sum(i.width for i in ims) + sp * (len(ims) - 1); ht = max(i.height for i in ims)
+    L = Image.new("RGBA", (wt, ht), (0, 0, 0, 0)); x = 0
+    for i in ims: L.alpha_composite(i, (x, ht - i.height)); x += i.width + sp
+    if L.width > maxw: L = L.resize((maxw, int(L.height * maxw / L.width)), Image.LANCZOS)
+    return L
+def hook_text(c, t, S):
+    P = S.P; f = fw(t, S.dur, 0); lines = P.get("lines", [])[:3]
+    if P.get("icon"):
+        place(c, icon_img(P["icon"], 80, col(P.get("icon_color", "yellow"))), W / 2, 520, alpha=f, scale=1 + 0.06 * math.sin(t * 5))
+    y0 = 860 - (len(lines) - 1) * 70
+    for i, ln in enumerate(lines):
+        k = ease_out(prog(t, 0.0 + i * 0.12, 0.25))
+        place(c, _rich_line(ln, 108, 900), W / 2, y0 + i * 140, alpha=f, scale=1.04 - 0.04 * k)
+def hook_text_sfx(S): return [(0, "boom")]
 
 # ---- big_fact: P = title, big_text, sub_text, color, icon, cue
 def big_fact(c, t, S):
@@ -665,30 +699,97 @@ def poll(c, t, S):
         d.line((x0, y, x1, y), fill=YEL + (255,), width=14); d.polygon([(x1 + 30, y), (x1 - 8, y - 30), (x1 - 8, y + 30)], fill=YEL + (255,)); comp(c, L, f * ck)
 def poll_sfx(S): return [(0, "whoosh"), (.25, "pop"), (.5, "pop_hi")]
 
-TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll"]}
+
+# ---- true_false: Verdade ou mentira. P = claim, verdict (VERDADE|MENTIRA|ENGANOSO|FALTA CONTEXTO), cue, who
+VERD = {"VERDADE": GRN, "MENTIRA": RED, "ENGANOSO": (255, 140, 30), "FALTA CONTEXTO": YEL}
+def true_false(c, t, S):
+    P = S.P; f = fw(t, S.dur)
+    place(c, txt("VERDADE OU MENTIRA?", F_BLACK, 70, WHITE), W / 2, 400, alpha=f * ease_out(prog(t, 0, .3)))
+    L = layer(); d = ImageDraw.Draw(L); k = ease_out(prog(t, .1, .4))
+    rr(d, (90, 520, 990, 980), 44, fill=(255, 255, 255, 235))
+    place(L, txt("\u201c", F_BLACK, 200, (200, 210, 230)), 170, 590)
+    words = P["claim"].split(); lines = []; cur = ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        if font(F_BLACK, 60).getlength(test) > 780 and cur: lines.append(cur); cur = w
+        else: cur = test
+    lines.append(cur); lines = lines[:4]
+    for i, ln in enumerate(lines): place(L, txt(ln, F_BLACK, 60, INK), W / 2, 750 - (len(lines) - 1) * 38 + i * 76)
+    if P.get("who"): place(L, fit_txt(P["who"], F_SEMI, 34, (90, 100, 130), 760), W / 2, 935)
+    comp(c, zoom(L, .92 + .08 * k, 540, 750), f * k)
+    tv = S.cue(P.get("cue"), S.voice_end - 1.2)
+    if t < tv:
+        place(c, txt("?", F_BLACK, 150, YEL, stroke=8, scol=NAVY_D), W / 2, 1110, alpha=f * ease_out(prog(t, .5, .3)), scale=1 + .1 * math.sin(t * 8))
+    else:
+        v = P.get("verdict", "MENTIRA").upper(); sk = prog(t, tv, .25)
+        place(c, stamp(v, 96, VERD.get(v, RED), WHITE, padx=44, pady=18), W / 2, 1100, alpha=f * clamp(sk * 3), scale=1.6 - .6 * ease_out(sk), rot=-5)
+def true_false_sfx(S): return [(0, "whoosh"), (.5, "tick"), (1.0, "tock"), (S.cue(S.P.get("cue"), S.voice_end - 1.2), "boom")]
+
+# ---- split: Quem ganha e quem perde (versus com cores e rótulos fixos)
+def split(c, t, S):
+    P = dict(S.P)
+    P.setdefault("header", "QUEM GANHA E QUEM PERDE")
+    l = dict(P.get("left", {})); r = dict(P.get("right", {}))
+    l.setdefault("label", "GANHA"); l.setdefault("color", "green"); l.setdefault("icon", "chart_up")
+    r.setdefault("label", "PERDE"); r.setdefault("color", "red"); r.setdefault("icon", "chart_down")
+    P["left"], P["right"] = l, r; P.setdefault("vs_text", "X")
+    orig = S.P; S.P = P
+    try: versus(c, t, S)
+    finally: S.P = orig
+def split_sfx(S):
+    P = dict(S.P); P.setdefault("left", {}); P.setdefault("right", {})
+    orig = S.P; S.P = P
+    try: return versus_sfx(S)
+    finally: S.P = orig
+
+# ---- recap3: O dia em 3, um cartão por vez. P = items [{title, big, color, cue}]
+def recap3(c, t, S):
+    P = S.P; f = fw(t, S.dur); items = P["items"][:3]
+    cues = [S.cue(it.get("cue"), .3 + i * (S.dur / 3)) for i, it in enumerate(items)]
+    for i, it in enumerate(items):
+        t0 = cues[i]; t1 = cues[i + 1] if i + 1 < len(cues) else S.dur + 1
+        if not (t0 - .05 <= t < t1 + .2): continue
+        kin = ease_out(prog(t, t0, .35)); kout = ease_in(prog(t, t1 - .1, .25)) if i + 1 < len(cues) else 0
+        x = 540 + 900 * (1 - kin) - 900 * kout; cc = col(it.get("color", ["blue", "yellow", "green"][i]))
+        L = layer(); d = ImageDraw.Draw(L)
+        d.ellipse((x - 90, 380, x + 90, 560), fill=cc + (255,))
+        place(L, txt(str(i + 1), F_BLACK, 120, NAVY_D if it.get("color", "") in ("yellow", "gold", "white") else WHITE), x, 470)
+        place(L, fit_txt(it["title"].upper(), F_BLACK, 70, WHITE, 960), x, 660)
+        if it.get("big"): place(L, stamp(it["big"], 110, cc, NAVY_D if it.get("color", "") in ("yellow", "gold", "white") else WHITE, padx=44, pady=20), x, 880, rot=-2)
+        if it.get("line"): place(L, fit_txt(it["line"].upper(), F_BOLD, 46, SOFT, 960), x, 1070)
+        comp(c, L, f)
+def recap3_sfx(S): return [(S.cue(it.get("cue"), .3 + i * (S.dur / 3)), "whoosh_short") for i, it in enumerate(S.P["items"][:3])]
+
+TYPES = {k: (globals()[k], globals()[k + "_sfx"]) for k in ["hook_gauge", "hook_number", "hook_text", "big_fact", "icons", "quiz", "line_chart", "bars", "versus", "drop_bar", "cards", "poll", "true_false", "split", "recap3"]}
+
 
 # ---- cta (final, por plataforma)
 def cta(c, t, dur, version):
-    f = min(1, ease_out(t / .2)); k = back_out(prog(t, 0, .5))
-    place(c, LOGO_B, W / 2, 600, alpha=f * clamp(k * 2), scale=max(.05, .55 + .45 * k))
-    yt = version == "yt"; tap = 1.75; bk = back_out(prog(t, .35, .4)); ba = clamp(prog(t, .35, .15))
+    """chamada final curta (~3 s): logo pequena + botão sendo tocado"""
+    f = min(1, ease_out(t / .15)); yt = version == "yt"; tap = 1.0
+    place(c, logo_mid(), W / 2, 640, alpha=f, scale=.9 + .1 * ease_out(prog(t, 0, .3)))
     press = 1 - .07 * math.sin(math.pi * prog(t, tap, .2)); done = t >= tap + .1
-    L = layer(); d = ImageDraw.Draw(L); bx_, by_ = (470 if yt else 540), 960; bw = 560 if yt else 520
+    L = layer(); d = ImageDraw.Draw(L); bx_, by_ = (470 if yt else 540), 930; bw = 560 if yt else 520
     rr(d, (bx_ - bw / 2, by_ - 70, bx_ + bw / 2, by_ + 70), 70, fill=(GREY if done else YEL) + (255,))
     if not done: place(L, txt("INSCREVER-SE" if yt else "SEGUIR", F_BLACK, 62, NAVY_D), bx_, by_)
     else:
         lab = txt("INSCRITO" if yt else "SEGUINDO", F_BLACK, 62, WHITE); place(L, lab, bx_ + 30, by_)
         cx0 = bx_ + 30 - lab.width / 2 - 60; d.line((cx0, by_, cx0 + 18, by_ + 20, cx0 + 50, by_ - 22), fill=WHITE + (255,), width=12, joint="curve")
-    comp(c, zoom(L, max(.05, bk * press), bx_, by_), f * ba)
+    comp(c, zoom(L, press, bx_, by_), f)
     if yt:
-        bel = back_out(prog(t, .6, .4)); sw = 22 * math.sin((t - tap) * 18) * math.exp(-(t - tap) * 1.2) if t > tap + .1 else (18 * math.sin((t - .6) * 14) * math.exp(-max(0, t - .6) * .8) if t > .6 else 0)
-        place(c, bell_img(YEL), 860, 960, alpha=f * clamp(bel * 2), scale=max(.05, bel), rot=sw)
-    if t > 1.0:
-        hk = ease_out(prog(t, 1.0, .6)); hx = lerp(900, bx_ + 60, hk); hy = lerp(1250, by_ + 70, hk)
+        sw = 22 * math.sin((t - tap) * 18) * math.exp(-(t - tap) * 1.2) if t > tap + .1 else 0
+        place(c, bell_img(YEL), 860, 930, alpha=f, rot=sw)
+    if t < tap + .6:
+        hk = ease_out(prog(t, .2, .7)); hx = lerp(900, bx_ + 60, hk); hy = lerp(1200, by_ + 70, hk)
         if tap <= t < tap + .2: hy += 12 * math.sin(math.pi * prog(t, tap, .2))
-        place(c, HAND, hx, hy, alpha=f * (1 - prog(t, tap + .7, .4)))
-    place(c, txt("@brasilem3", F_BOLD, 54, WHITE), W / 2, 1120, alpha=f * ease_out(prog(t, .6, .35)))
-def cta_sfx(): return [(0, "whoosh"), (1.75, "click"), (1.85, "ding_soft")]
+        place(c, HAND, hx, hy, alpha=f * (1 - prog(t, tap + .3, .3)))
+    place(c, txt("@brasilem3", F_BOLD, 54, WHITE), W / 2, 1080, alpha=f)
+_LOGO_MID = None
+def logo_mid():
+    global _LOGO_MID
+    if _LOGO_MID is None: _LOGO_MID = logo_disc(300)
+    return _LOGO_MID
+def cta_sfx(): return [(1.0, "click"), (1.1, "ding_soft")]
 
 # ======================= frames =======================
 def frame(TL, si, t):
@@ -737,7 +838,7 @@ if __name__ == "__main__":
     spec_path, mode = sys.argv[1], sys.argv[2]
     spec, voz = load(spec_path); TL = Timeline(spec, voz, "ig")
     if mode == "preview":
-        shots = []
+        shots = [(0, 0.0)]  # primeiro quadro: precisa estar cheio e sem cabeçalho
         for i, S in enumerate(TL.scenes):
             shots += [(i, min(S.dur - .3, S.dur * .45)), (i, S.dur - .35)]
         shots.append(("cta", 3.0))

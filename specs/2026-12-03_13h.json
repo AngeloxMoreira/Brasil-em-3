@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-03_13h",
+ "formato": "verdade",
+ "fonte": "g1 Fato ou Fake · Estadão Verifica · Banco do Brasil",
+ "keywords": ["fantasmas", "mentira", "Amazônia", "CPF", "bilhões", "agro", "comenta", "checar"],
+ "scenes": [
+  {"type": "hook_text", "voice": "O Banco do Brasil levou calote de 112 fazendas fantasmas? Vamos checar.",
+   "params": {"lines": ["O BANCO DO BRASIL", "LEVOU CALOTE DE", "*112 FAZENDAS FANTASMAS?*"], "icon": "alert", "icon_color": "yellow"}},
+  {"type": "true_false", "voice": "Esse post viralizou nas redes. Mas é mentira.",
+   "params": {"claim": "O Banco do Brasil tomou calote de um CPF fantasma dono de 112 fazendas", "who": "Post que viralizou no Instagram e no X", "verdict": "MENTIRA", "cue": "mentira"}},
+  {"type": "big_fact", "voice": "A fraude foi no Banco da Amazônia: uma fazenda pegou R$ 4,6 milhões com um CPF que nem existe na Receita.",
+   "params": {"title": "A FRAUDE FOI EM OUTRO BANCO", "big_text": "BANCO DA AMAZÔNIA", "sub_text": "R$ 4,6 MI COM CPF INEXISTENTE", "color": "yellow", "icon": "alert", "icon_color": "yellow", "cue": "amazônia"}},
+  {"type": "big_fact", "voice": "E os 256 bilhões do post? É o crédito com problema de todo o agro do país, não só do Banco do Brasil.",
+   "params": {"title": "E OS R$ 256 BILHÕES?", "big_text": "TODO O AGRO", "sub_text": "NÃO SÓ O BANCO DO BRASIL", "color": "blue", "icon": "leaf", "icon_color": "green", "cue": "todo"}},
+  {"type": "poll", "voice": "E você, chegou a ver esse post? Comenta aí!",
+   "params": {"line1": "VOCÊ VIU", "line2": "ESSE POST?", "yes": "VI", "no": "NÃO", "comment_cue": "comenta"}}
+ ],
+ "cta_ig": "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!",
+ "cta_yt": "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!",
+ "post": {
+  "tiktok_title": "Banco do Brasil e as 112 fazendas fantasmas: é mentira ❌",
+  "tiktok": "Viralizou que o Banco do Brasil levou calote de um CPF fantasma dono de 112 fazendas. É mentira: a fraude foi no Banco da Amazônia, e os R$ 256 bilhões citados são o crédito com problema de todo o agro. Fonte: g1 Fato ou Fake, Estadão Verifica #brasilem3 #verdadeoumentira #bancodobrasil #fakenews #noticias"
+ }
+}

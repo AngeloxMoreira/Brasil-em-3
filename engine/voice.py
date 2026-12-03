@@ -16,19 +16,19 @@ def lines_of(spec):
     for i, sc in enumerate(spec["scenes"]):
         if sc.get("voice"): out.append((f"s{i}", sc["voice"]))
         if sc.get("voice2"): out.append((f"s{i}b", sc["voice2"]))
-    out.append(("cta_ig", spec.get("cta_ig", "Segue o Brasil em três pros três assuntos do dia!")))
-    out.append(("cta_yt", spec.get("cta_yt", "Se inscreve no Brasil em três... e ativa o sininho!")))
+    out.append(("cta_ig", spec.get("cta_ig", "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!")))
+    out.append(("cta_yt", spec.get("cta_yt", "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!")))
     return out
 
-def main(spec_path):
-    spec = json.load(open(spec_path))
-    out_dir = os.path.join(ROOT, "out", spec["id"], "voz"); os.makedirs(out_dir, exist_ok=True)
+def gen_lines(lines, out_dir):
+    """lines: lista de (chave, texto). Gera <chave>.wav conferidos e devolve o relatório."""
+    os.makedirs(out_dir, exist_ok=True)
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     from faster_whisper import WhisperModel
     tts = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     asr = WhisperModel("small", device="cpu", compute_type="int8")
     report = {}
-    for key, text in lines_of(spec):
+    for key, text in lines:
         say = spoken(text)
         expected = words_for_check(say)
         best = None
@@ -43,7 +43,6 @@ def main(spec_path):
             heard = words_for_check(" ".join(w[0] for w in words))
             ratio = difflib.SequenceMatcher(None, expected, heard).ratio()
             dur = len(a) / tts.sr
-            # duração plausível: ~2,2 a 4,2 palavras por segundo
             nw = max(1, len(say.split()))
             plausible = 0.18 <= dur / nw <= 0.55
             score = ratio - (0 if plausible else 0.3)
@@ -55,6 +54,12 @@ def main(spec_path):
         score, a, words, ratio = best
         sf.write(os.path.join(out_dir, f"{key}.wav"), a, tts.sr)
         report[key] = {"text": text, "spoken": say, "dur": len(a) / tts.sr, "ratio": round(ratio, 3), "words": words}
+    return report
+
+def main(spec_path):
+    spec = json.load(open(spec_path))
+    out_dir = os.path.join(ROOT, "out", spec["id"], "voz")
+    report = gen_lines(lines_of(spec), out_dir)
     json.dump(report, open(os.path.join(out_dir, "voz.json"), "w"), ensure_ascii=False, indent=1)
     bad = {k: v["ratio"] for k, v in report.items() if v["ratio"] < 0.8}
     print("VOZ OK" if not bad else f"ATENCAO, falas com conferencia baixa: {bad}")
