@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-03_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "Museus Vaticanos · EWTN News · Gazeta do Povo · Exame",
+ "keywords": [
+  "Michelangelo",
+  "rosto",
+  "1541",
+  "andaime",
+  "pontas",
+  "Suor",
+  "25",
+  "Vaticano"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Michelangelo escondeu o próprio rosto no Juízo Final... e quase ninguém reparava.",
+   "params": {
+    "lines": [
+     "Michelangelo",
+     "escondeu o *próprio rosto*",
+     "no *Juízo Final*"
+    ]
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A limpeza da obra, a maior desde 1994, deixou esse rosto nítido.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "03/12",
+      "text": "Michelangelo escondeu autorretrato secreto no Juízo Final após queda de andaime"
+     },
+     {
+      "source": "EWTN News",
+      "domain": "ewtnnews.com",
+      "date": "02/12",
+      "text": "Cleaning draws new attention to Michelangelo self-portrait in Sistine Chapel"
+     },
+     {
+      "source": "GPS Brasília",
+      "domain": "gpsbrasilia.com.br",
+      "date": "09/11",
+      "text": "Restauro da Capela Sistina revela técnica de pintura de Michelangelo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O rosto tá lá embaixo. E tem história: em 1541, ele caiu do andaime.",
+   "params": {
+    "title": "Meses antes de terminar",
+    "big_text": "1541",
+    "sub_text": "CAIU DO ANDAIME",
+    "color": "yellow",
+    "cue": "1541",
+    "sub_cue": "andaime"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Segundo o curador, é como se ele dissesse: eu também me sinto ressuscitado.",
+   "params": {
+    "name": "Fabrizio Biferali",
+    "role": "curador dos Museus Vaticanos",
+    "initials": "FB",
+    "color": "gold",
+    "quote": "Ele olha diretamente para quem vê, como se dissesse: eu também me sinto ressuscitado",
+    "source": "à EWTN News · tradução"
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "Outro segredo: pincéis de várias pontas, pra fazer vários traços de uma vez.",
+   "params": {
+    "source": "Exame",
+    "url": "exame.com/casual/restauro-da-capela-sistina-revela-tecnica-secreta-de-michelangelo",
+    "date": "09/11/2026",
+    "text": "Restauro da Capela Sistina revela técnica secreta de Michelangelo",
+    "mark": "técnica secreta",
+    "cue": "segredo"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o que embaçava a pintura? Suor de 25 mil visitantes por dia.",
+   "voice2": "Conhece quem foi ao Vaticano? Manda esse vídeo.",
+   "params": {
+    "title": "O que embaçava a obra",
+    "big_text": "SUOR",
+    "sub_text": "25 MIL VISITANTES POR DIA",
+    "color": "yellow",
+    "cue": "Suor",
+    "sub_cue": "visitantes",
+    "text2": [
+     "Conhece quem",
+     "foi ao Vaticano?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Agora você sabe onde procurar.",
+ "cta_yt": "Eu sou a Bia. Agora você sabe onde procurar.",
+ "post": {
+  "instagram": "Michelangelo escondeu o próprio rosto no Juízo Final, e quase ninguém reparava.\nA limpeza do afresco na Capela Sistina, a maior desde 1994, deixou o autorretrato bem mais nítido. E revelou outro segredo: pincéis de várias pontas.\nVocê conhece alguém que já foi ao Vaticano? Manda pra ver se reparou.\nFonte: Museus Vaticanos, via EWTN News, Gazeta do Povo e Exame.\n#brasilem3 #noticias #michelangelo #capelasistina #arte #vaticano",
+  "tiktok_title": "Michelangelo escondeu o próprio rosto no Juízo Final",
+  "tiktok": "Limpeza do Juízo Final, na Capela Sistina, deixou nítido o autorretrato de Michelangelo e revelou pincéis de várias pontas. Fonte: Museus Vaticanos, via EWTN News e Exame. #brasilem3 #michelangelo #capelasistina #arte #noticias",
+  "youtube_title": "Michelangelo escondeu o próprio rosto no Juízo Final #shorts",
+  "youtube_desc": "A limpeza do Juízo Final, na Capela Sistina, a maior desde 1994, deixou mais nítido um autorretrato de Michelangelo que quase ninguém notava. O curador Fabrizio Biferali liga o rosto à queda do andaime em 1541. A restauração também revelou que ele pintava com pincéis de várias pontas.\n\nFontes: Museus Vaticanos (via EWTN News, 02/12/2026); Gazeta do Povo (03/12/2026); Exame (09/11/2026); GPS Brasília (09/11/2026).\n\n#brasilem3 #michelangelo #capelasistina #arte",
+  "youtube_tags": [
+   "Michelangelo",
+   "Capela Sistina",
+   "Juízo Final",
+   "Vaticano",
+   "arte",
+   "notícias",
+   "Brasil em 3"
+  ]
+ },
+ "caption_fix": {
+  "andame": "andaime",
+  "Andame": "andaime"
+ }
+}
