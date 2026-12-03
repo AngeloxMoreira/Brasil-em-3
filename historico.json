@@ -34,5 +34,17 @@
    "instagram_tiktok": 452470994,
    "youtube": 452471028
   }
+ },
+ {
+  "data": "2026-12-03",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "area": "economia/checagem",
+  "assunto": "Verdade ou mentira: post sobre calote de 112 fazendas fantasmas no Banco do Brasil é falso (fraude foi no Banco da Amazônia)",
+  "spec": "specs/2026-12-03_13h.json",
+  "metricool": {
+   "tiktok": 452654511
+  }
  }
 ]
