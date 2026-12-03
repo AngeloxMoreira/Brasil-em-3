@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-03_carrossel",
+ "data": "QUI · 03/12/2026",
+ "items": [
+  {
+   "area": "Política",
+   "titulo": "STF: indicação de Lula só em 2027",
+   "big": "2027",
+   "linhas": [
+    "Alcolumbre diz que não há tempo neste ano, com Orçamento e PECs na fila",
+    "A vaga de Barroso está aberta há mais de 400 dias"
+   ],
+   "fonte": "Estadão · O Globo",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Botafogo e Inter na Série B",
+   "big": "SÉRIE B",
+   "linhas": [
+    "Botafogo caiu por 1 ponto: fez 43, e o Grêmio escapou com 44",
+    "Flamengo terminou campeão com 82 pontos"
+   ],
+   "fonte": "Agência Brasil · Tribuna de Minas",
+   "cor": "red",
+   "icon": "chart_down"
+  },
+  {
+   "area": "Cultura",
+   "titulo": "Juízo Final revela rosto de Michelangelo",
+   "big": "AUTORRETRATO",
+   "linhas": [
+    "Maior limpeza desde 1994 deixou nítido o autorretrato escondido",
+    "Também revelou que ele usava pincéis de várias pontas"
+   ],
+   "fonte": "Museus Vaticanos (via EWTN News) · Exame",
+   "cor": "gold"
+  }
+ ]
+}

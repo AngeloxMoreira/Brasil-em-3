@@ -182,7 +182,7 @@ Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, c
 | `drop_bar` | queda / contraponto | `stamp, from_v, to_v, min, max, decimals, badge, icons[3], crack_cue, prefix, suffix` |
 | `cards` | 3 cartões | `title, cards[{big,small,color,cue}]` |
 | `quiz` | "chuta aí" (máx. 1 por dia) | `title, options[3], correct, reveal_stamp, countdown` + `voice` e `voice2` |
-| `poll` | enquete + "comenta aí" | `line1, line2, yes, no, comment_cue` |
+| `poll` | enquete + "comenta aí" | `line1, line2, yes, no, comment_cue` + opcional `options[{label,color}]` (até 3 opções numeradas no lugar de SIM/NÃO) e `comment_text` (texto da seta) |
 
 Nunca inventar dados para preencher gráfico; opções de quiz são claramente opções.
 

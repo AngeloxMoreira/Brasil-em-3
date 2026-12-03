@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-03_21h",
+ "formato": "dia_em_3",
+ "fonte": "Estadão · O Globo · Agência Brasil · Museus Vaticanos",
+ "keywords": ["STF", "2027", "Botafogo", "Série", "ponto", "Michelangelo", "rosto", "número"],
+ "scenes": [
+  {"type": "hook_text", "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {"lines": ["Os *3 assuntos*", "que você precisa", "saber *hoje*"]}},
+  {"type": "recap3", "legenda": false,
+   "voice": "Primeiro: a indicação de Lula pro STF ficou só pra 2027. Segundo: Botafogo e Inter caíram pra Série B... o Botafogo, por um ponto. E o terceiro: a limpeza do Juízo Final deixou nítido o rosto de Michelangelo.",
+   "params": {"items": [
+     {"title": "STF só em 2027", "big": "2027", "line": "Indicação adiada após acordo no Senado", "color": "blue", "cue": "Primeiro"},
+     {"title": "Botafogo e Inter caem", "big": "SÉRIE B", "line": "Botafogo caiu por 1 ponto", "color": "red", "cue": "Segundo"},
+     {"title": "Michelangelo", "big": "AUTORRETRATO", "line": "Limpeza do Juízo Final revela o rosto", "color": "gold", "cue": "terceiro"}]}},
+  {"type": "poll", "legenda": false, "voice": "Qual desses te afetou mais? Deixa o número nos comentários.",
+   "params": {"line1": "QUAL DESSES", "line2": "TE AFETOU MAIS?", "comment_cue": "comentários", "comment_text": "DEIXA O NÚMERO",
+     "options": [{"label": "STF", "color": "blue"}, {"label": "Série B", "color": "red"}, {"label": "Michelangelo", "color": "gold"}]}}
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã cedo tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã cedo tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: STF, Série B e Michelangelo",
+  "tiktok": "Os 3 assuntos de 3/12: indicação de Lula ao STF fica para 2027; Botafogo e Internacional rebaixados à Série B (Botafogo por 1 ponto); limpeza do Juízo Final deixa nítido autorretrato de Michelangelo. Fontes: Estadão, O Globo, Agência Brasil, Museus Vaticanos. #brasilem3 #noticias #resumododia #stf #brasileirao"
+ }
+}

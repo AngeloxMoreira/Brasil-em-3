@@ -717,7 +717,17 @@ def poll(c, t, S):
     P = S.P; f = fw(t, S.dur); a = ease_out(prog(t, 0, .3))
     place(c, fit_txt(P.get("line1", "E VOCÊ,"), F_BLACK, 80, WHITE, 960), W / 2, 420, alpha=f * a)
     place(c, fit_txt(P.get("line2", "O QUE ACHA?"), F_BLACK, 80, YEL, 960), W / 2, 510, alpha=f * a)
-    for i, (lab, cc, up) in enumerate([(P.get("yes", "SIM"), GRN, True), (P.get("no", "NÃO"), RED, False)]):
+    opts = P.get("options")  # opcional: até 3 opções numeradas [{label, color}] no lugar de SIM/NÃO
+    if opts:
+        for i, o in enumerate(opts[:3]):
+            ts = .25 + i * .2; k = back_out(prog(t, ts, .4)); al = clamp(prog(t, ts, .15))
+            cname = o.get("color", ["blue", "red", "gold"][i]); cc = col(cname); fg = NAVY_D if cname in ("yellow", "gold", "white") else WHITE
+            L = layer(); d = ImageDraw.Draw(L); x = 200 + i * 340; y = 790
+            rr(d, (x - 150, y - 150, x + 150, y + 150), 40, fill=cc + (255,))
+            place(L, txt(str(i + 1), F_BLACK, 120, fg), x, y - 40)
+            place(L, fit_txt(o["label"].upper(), F_BLACK, 44, fg, 260), x, y + 85); comp(c, zoom(L, max(.05, k), x, y), f * al)
+    else:
+      for i, (lab, cc, up) in enumerate([(P.get("yes", "SIM"), GRN, True), (P.get("no", "NÃO"), RED, False)]):
         ts = .25 + i * .25; k = back_out(prog(t, ts, .4)); al = clamp(prog(t, ts, .15))
         pulse = 1 + .06 * max(0, math.sin((t - .9) * 6 + i * math.pi)) if t > .9 else 1
         L = layer(); d = ImageDraw.Draw(L); x = 300 + i * 480; y = 790
@@ -725,7 +735,7 @@ def poll(c, t, S):
         place(L, fit_txt(lab, F_BLACK, 68, WHITE, 200), x + 60, y); comp(c, zoom(L, max(.05, k * pulse), x, y), f * al)
     ck = ease_out(prog(t, S.cue(P.get("comment_cue", "comenta"), 1.2) - .1, .3))
     if ck > 0:
-        place(c, txt("COMENTA AÍ", F_BLACK, 70, WHITE), 470, 1040, alpha=f * ck)
+        place(c, fit_txt(P.get("comment_text", "COMENTA AÍ"), F_BLACK, 70, WHITE, 480), 470, 1040, alpha=f * ck)
         L = layer(); d = ImageDraw.Draw(L); o = 14 * math.sin(t * 9); x0, x1, y = 720, 880 + o, 1040
         d.line((x0, y, x1, y), fill=YEL + (255,), width=14); d.polygon([(x1 + 30, y), (x1 - 8, y - 30), (x1 - 8, y + 30)], fill=YEL + (255,)); comp(c, L, f * ck)
 def poll_sfx(S): return [(0, "whoosh"), (.25, "pop"), (.5, "pop_hi")]
