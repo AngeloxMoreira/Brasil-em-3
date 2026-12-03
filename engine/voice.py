@@ -10,7 +10,7 @@ from textnorm import spoken, words_for_check, plain
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = os.path.join(ROOT, "assets", "voz_referencia.wav")
-# v2.2: mais expressiva (variação de entonação 3,6 semitons contra 3,2 da anterior; medido em 03/12)
+# v2.2: voz B, escolhida pelo dono em 03/12 (mais expressiva: 3,6 contra 3,2 semitons). Não mudar sem pedido dele.
 VOZ_CFG = dict(exaggeration=0.85, cfg_weight=0.3, temperature=0.85)
 
 def lines_of(spec):
