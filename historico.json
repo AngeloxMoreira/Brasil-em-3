@@ -99,5 +99,17 @@
    "instagram_tiktok": 454023188,
    "youtube": 454023236
   }
+ },
+ {
+  "data": "2026-12-04",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "area": "política/checagem",
+  "assunto": "Verdade ou mentira: é falso que o governo propôs trocar carne vermelha por insetos (Plano Clima só tem meta de proteínas alternativas na agricultura familiar)",
+  "spec": "specs/2026-12-04_13h.json",
+  "metricool": {
+   "tiktok": 454284031
+  }
  }
 ]
