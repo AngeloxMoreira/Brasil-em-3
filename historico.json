@@ -73,5 +73,18 @@
    "tiktok": 453338725,
    "instagram_carrossel": 453338753
   }
+ },
+ {
+  "data": "2026-12-04",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política",
+  "assunto": "PEC da Segurança promulgada (EC 142): municípios podem criar polícia, chefe de facção em segurança máxima (dependem de lei); Lula cria Ministério da Segurança Pública com Alckmin",
+  "spec": "specs/2026-12-04_06h.json",
+  "metricool": {
+   "instagram_tiktok": 453704320,
+   "youtube": 453704351
+  }
  }
 ]
