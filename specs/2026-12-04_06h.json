@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-04_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "Agência Brasil · Exame · Gazeta do Povo · CNN Brasil (3/12/2026)",
+ "keywords": [
+  "polícia",
+  "própria",
+  "Constituição",
+  "ministério",
+  "Alckmin",
+  "facção",
+  "segurança",
+  "máxima",
+  "dinheiro",
+  "técnico",
+  "lei",
+  "prefeitura"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Sua cidade pode ganhar uma polícia própria. Tá na Constituição desde ontem.",
+   "params": {
+    "lines": [
+     "Sua cidade pode ter",
+     "*polícia própria*",
+     "Tá na Constituição"
+    ],
+    "icon": "building",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O Congresso promulgou a PEC da Segurança. E Lula criou um ministério pro Alckmin.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "03/12",
+      "text": "Congresso promulga Emenda com novo pacto federativo para a segurança",
+      "cue": "Congresso"
+     },
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "03/12",
+      "text": "Congresso promulga PEC da Segurança Pública",
+      "cue": "Segurança"
+     },
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "03/12",
+      "text": "Congresso promulga PEC da Segurança e Lula recria ministério para Alckmin",
+      "cue": "Lula"
+     }
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Na prática, chefe de facção vai pra presídio de segurança máxima.",
+   "params": {
+    "src": "assets/fotos/seg_ministerio.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "text": "Chefe de facção: segurança máxima",
+    "cue": "facção"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Pro Alckmin, o caminho é seguir o dinheiro do crime.",
+   "params": {
+    "name": "Geraldo Alckmin",
+    "role": "vice-presidente e futuro ministro · 03/12",
+    "initials": "GA",
+    "color": "blue",
+    "quote": "A maneira mais eficiente de combater o crime é cortar o fluxo do dinheiro",
+    "source": "via Agência Brasil"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Já o deputado Alberto Fraga, do PL, diz que Alckmin não é técnico.",
+   "params": {
+    "name": "Alberto Fraga",
+    "role": "deputado federal (PL-DF) · 01/12",
+    "initials": "AF",
+    "color": "red",
+    "quote": "…pode ser um bom administrador, foi governador, mas ele não é técnico",
+    "source": "via CNN Brasil"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Detalhe: a polícia municipal e a regra pra facção ainda dependem de lei.",
+   "voice2": "Você queria uma polícia da prefeitura na sua cidade?",
+   "params": {
+    "title": "Pra valer na prática",
+    "big_text": "FALTA LEI",
+    "sub_text": "POLÍCIA MUNICIPAL · REGRA PRA FACÇÃO",
+    "color": "yellow",
+    "cue": "Detalhe",
+    "sub_cue": "polícia",
+    "text2": [
+     "Você queria",
+     "*polícia da prefeitura*",
+     "na sua cidade?"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "Sua cidade pode ganhar polícia própria: isso entrou na Constituição ontem.\nO Congresso promulgou a PEC da Segurança (Emenda 142), aprovada no Senado por 75 a 0, e Lula criou o Ministério da Segurança Pública, com Geraldo Alckmin no comando. A nova pasta fica com PF, PRF e Polícia Penal Federal.\nPolícia municipal e regras mais duras para chefes de facção ainda dependem de lei. Na oposição, o deputado Alberto Fraga (PL-DF) questiona a escolha de Alckmin.\nVocê queria polícia da prefeitura na sua cidade?\nFonte: Agência Brasil, Exame, Gazeta do Povo, CNN Brasil, O Tempo\n#brasilem3 #noticias #segurancapublica #pecdaseguranca #politica",
+  "tiktok_title": "PEC da Segurança: sua cidade pode ter polícia própria",
+  "tiktok": "PEC da Segurança promulgada: municípios podem criar polícia, chefe de facção vai pra segurança máxima e Alckmin assume o novo Ministério da Segurança Pública. Ainda depende de lei. Fonte: Agência Brasil. #brasilem3 #noticias #segurancapublica #pecdaseguranca #politica",
+  "youtube_title": "PEC da Segurança: sua cidade pode ter polícia própria #shorts",
+  "youtube_desc": "O Congresso promulgou a PEC da Segurança Pública (Emenda Constitucional 142) em 3/12/2026, e Lula criou o Ministério da Segurança Pública, comandado por Geraldo Alckmin. Municípios podem criar polícias próprias e chefes de facção vão cumprir pena em segurança máxima, mas essas regras ainda dependem de lei. O deputado Alberto Fraga (PL-DF) questiona a escolha de Alckmin.\nFontes: Agência Brasil, Exame, Gazeta do Povo, CNN Brasil, O Tempo.\n#brasilem3 #noticias #segurancapublica #pecdaseguranca #shorts",
+  "youtube_tags": [
+   "PEC da Segurança",
+   "segurança pública",
+   "polícia municipal",
+   "Alckmin",
+   "Ministério da Segurança Pública",
+   "Congresso",
+   "notícias"
+  ]
+ }
+}

@@ -9,7 +9,7 @@ PRON = {
     r"\bINSS\b": "í ene ésse ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
-    r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê",
+    r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê", r"\bAlckmin\b": "Alquimin", r"\bPRF\b": "pê érre éfe",
 }
 
 def _num_words(m):
@@ -49,5 +49,5 @@ def words_for_check(s):
     s = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", s)
     s = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, s)
     w = plain(s).split()
-    alias = {"para": "pra", "esta": "ta", "estao": "tao"}
+    alias = {"para": "pra", "esta": "ta", "estao": "tao", "alquimim": "alquimin", "alkemin": "alquimin", "alcmin": "alquimin", "alkmin": "alquimin", "alckmin": "alquimin", "alquemin": "alquimin"}
     return [alias.get(x, x) for x in w]
