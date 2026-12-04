@@ -86,5 +86,18 @@
    "instagram_tiktok": 453704320,
    "youtube": 453704351
   }
+ },
+ {
+  "data": "2026-12-04",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "trabalho/bolso",
+  "assunto": "Fim da escala 6x1: jornada máxima cai de 44 para 42 horas em 16/12, sem corte de salário (hora vale mais); 40 horas em dez/2027",
+  "spec": "specs/2026-12-04_11h.json",
+  "metricool": {
+   "instagram_tiktok": 454023188,
+   "youtube": 454023236
+  }
  }
 ]
