@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-04_13h",
+ "formato": "verdade",
+ "fonte": "Aos Fatos · Lupa · Boatos.org · Estado de Minas · MMA",
+ "keywords": [
+  "Mentira",
+  "inseto",
+  "carne",
+  "720",
+  "agricultura",
+  "familiar"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O governo quer trocar a carne do seu prato por inseto?",
+   "params": {
+    "lines": [
+     "O governo quer",
+     "trocar sua *carne*",
+     "por *inseto*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Mais de cem mil interações. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Governo propõe trocar a carne vermelha por insetos",
+    "who": "post que viralizou no Instagram, no X e no WhatsApp",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "As agências de checagem foram atrás... e todas chegaram na mesma resposta.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "03/12",
+      "text": "Plano do governo Lula não recomendou a substituição de carne vermelha por insetos"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "03/12",
+      "text": "Lula não sugeriu trocar picanha por insetos"
+     },
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "02/12",
+      "text": "Não é verdade que governo Lula mandou comer insetos no lugar de carne vermelha"
+     },
+     {
+      "source": "Estado de Minas",
+      "domain": "em.com.br",
+      "date": "04/12",
+      "text": "Governo Lula não prevê substituição do consumo de carne por insetos"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Em nota, o Ministério do Meio Ambiente negou: o plano não prevê trocar carne por inseto.",
+   "params": {
+    "name": "Ministério do Meio Ambiente",
+    "role": "em nota oficial · 03/12",
+    "initials": "MMA",
+    "color": "green",
+    "quote": "O Plano Clima não recomenda ou prevê a substituição do consumo de carne por insetos",
+    "source": "via Aos Fatos"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "De onde saiu o inseto? De uma meta pro pequeno produtor vender peixe, cogumelo... e inseto.",
+   "params": {
+    "src": "assets/fotos/agro_seg_alimentar.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "cue": "produtor"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "São 720 negócios no campo até 2030. Ninguém mexeu no seu prato.",
+   "voice2": "Caiu no grupo da família? Responde com esse vídeo.",
+   "params": {
+    "title": "A meta real do plano",
+    "big_text": "720",
+    "sub_text": "NEGÓCIOS NO CAMPO",
+    "color": "yellow",
+    "cue": "720",
+    "sub_cue": "campo",
+    "text2": [
+     "Caiu no grupo",
+     "da família?",
+     "*Responde com*",
+     "*esse vídeo*"
+    ]
+   },
+   "legenda": true
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Carne por inseto: é mentira que o governo mandou trocar ❌",
+  "tiktok": "Viralizou que o governo quer trocar a carne vermelha por insetos. É mentira: o Plano Clima tem uma meta para a agricultura familiar produzir proteínas alternativas (leguminosas, cogumelos, peixe e insetos), sem orientar o que as pessoas comem. O Ministério do Meio Ambiente negou a troca. Fonte: Aos Fatos, Lupa, Estadão Verifica e Boatos.org #brasilem3 #verdadeoumentira #fakenews #planoclima #noticias"
+ }
+}
