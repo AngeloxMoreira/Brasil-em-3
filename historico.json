@@ -124,5 +124,19 @@
    "instagram_tiktok": 454616543,
    "youtube": 454616576
   }
+ },
+ {
+  "data": "2026-12-04",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "assunto": "O dia em 3: PEC da Segurança promulgada (polícia municipal depende de lei); jornada máxima cai para 42h em 16/12; Neymar no Santos — renovação espera eleição do dia 12",
+  "spec": "specs/2026-12-04_21h.json",
+  "carrossel": "specs/2026-12-04_carrossel.json",
+  "metricool": {
+   "tiktok": 454840884,
+   "instagram_carrossel": 454840897
+  }
  }
 ]
