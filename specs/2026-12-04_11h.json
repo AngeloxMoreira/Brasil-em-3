@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-04_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "EC 141/2026 · Decreto 13.173/2026 · Agência Gov · ISTOÉ · Mix Vale · InfoMoney",
+ "keywords": [
+  "42",
+  "horas",
+  "6x1",
+  "hora",
+  "vale",
+  "mais",
+  "salário",
+  "cair",
+  "2027",
+  "40",
+  "carteira",
+  "assinada",
+  "escala"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Daqui a 12 dias, sua jornada máxima cai pra 42 horas.",
+   "params": {
+    "top_text": "DAQUI A 12 DIAS",
+    "big_text": "42 HORAS",
+    "bottom_text": "É O NOVO LIMITE DA SEMANA",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "É a primeira etapa do fim da escala 6x1.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Mix Vale",
+      "domain": "mixvale.com.br",
+      "date": "03/12",
+      "text": "Fim da escala 6×1 começa em 16 de dezembro com jornada de 42 horas",
+      "cue": "primeira"
+     },
+     {
+      "source": "ISTOÉ",
+      "domain": "istoe.com.br",
+      "date": "02/12",
+      "text": "Fim da escala 6×1: veja o que muda em dezembro e o prazo para empresas",
+      "cue": "etapa"
+     },
+     {
+      "source": "InfoMoney",
+      "domain": "infomoney.com.br",
+      "date": "19/11",
+      "text": "Entenda o decreto que regulamenta o fim da escala 6×1",
+      "cue": "escala"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Na prática, quem ganha 3 mil vê a hora subir pra 14 e 29.",
+   "params": {
+    "header": "Salário de R$ 3 mil: valor da hora",
+    "items": [
+     {
+      "label": "Hoje (44h)",
+      "value": 13.64,
+      "display": "R$ 13,64",
+      "color": "grey",
+      "cue": "ganha"
+     },
+     {
+      "label": "16/12 (42h)",
+      "value": 14.29,
+      "display": "R$ 14,29",
+      "color": "green",
+      "cue": "hora"
+     },
+     {
+      "label": "Dez/2027 (40h)",
+      "value": 15.0,
+      "display": "R$ 15,00",
+      "color": "yellow",
+      "cue": "14"
+     }
+    ],
+    "max": 16,
+    "decimals": 2
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E o salário não pode cair. Promessa do ministro do Trabalho.",
+   "params": {
+    "name": "Luiz Marinho",
+    "role": "ministro do Trabalho e Emprego · 19/11",
+    "initials": "LM",
+    "color": "green",
+    "quote": "…menos horas de trabalho, mais tempo de descanso, mais convivência familiar e nenhum corte salarial",
+    "source": "via Agência Gov"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Detalhe: em dezembro de 2027, cai de novo... pra 40 horas.",
+   "params": {
+    "src": "assets/fotos/jornada_carteira.jpg",
+    "credit": "Marcello Casal jr/Agência Brasil",
+    "text": "Dez/2027: limite de 40h",
+    "cue": "2027"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Vale pra quem tem carteira assinada. Sua empresa já avisou como fica a escala?",
+   "voice2": "Manda pra quem ainda trabalha 6x1.",
+   "params": {
+    "title": "Vale pra quem tem",
+    "big_text": "CARTEIRA",
+    "sub_text": "ASSINADA · CLT",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "green",
+    "cue": "carteira",
+    "sub_cue": "assinada",
+    "text2": [
+     "Conhece alguém",
+     "na *escala 6x1*?",
+     "*Manda esse vídeo*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Guarda a data: dia 16.",
+ "cta_yt": "Eu sou a Bia. Guarda a data: dia 16.",
+ "post": {
+  "instagram": "Fim da escala 6x1: daqui a 12 dias, a jornada máxima cai de 44 para 42 horas por semana.\nVale a partir de 16 de dezembro, sem redução de salário: a hora trabalhada passa a valer mais (com salário de R$ 3 mil, vai de R$ 13,64 para R$ 14,29). Em dezembro de 2027, o limite cai para 40 horas.\nSua empresa já avisou como fica a sua escala? Manda pra quem ainda trabalha 6x1.\nFonte: Emenda Constitucional 141/2026 e Decreto 13.173/2026, via Agência Gov; ISTOÉ; Mix Vale; InfoMoney.\n#brasilem3 #noticias #escala6x1 #jornadadetrabalho #clt",
+  "tiktok_title": "Fim da escala 6x1: jornada cai para 42 horas no dia 16",
+  "tiktok": "A partir de 16/12, a jornada máxima de quem tem carteira assinada cai de 44 para 42 horas, sem corte de salário. Em dezembro de 2027, cai para 40 horas. Fonte: EC 141/2026 e Decreto 13.173/2026, via Agência Gov. #brasilem3 #noticias #escala6x1 #jornadadetrabalho #clt",
+  "youtube_title": "Fim da escala 6x1: jornada máxima cai para 42 horas em 16/12 #shorts",
+  "youtube_desc": "A partir de 16 de dezembro de 2026, a jornada máxima de trabalho de quem tem carteira assinada cai de 44 para 42 horas semanais. É a primeira etapa do fim da escala 6x1, prevista na Emenda Constitucional 141/2026 e regulamentada pelo Decreto 13.173/2026. O salário não pode ser reduzido: o divisor da hora cai de 220 para 210, então, com salário de R$ 3 mil, a hora passa de R$ 13,64 para R$ 14,29. Em 16 de dezembro de 2027, o limite cai para 40 horas (hora de R$ 15).\n\nFontes: Agência Gov (19/11/2026); ISTOÉ (02/12/2026); Mix Vale (03/12/2026); InfoMoney/Agência O Globo (19/11/2026).\n\n#brasilem3 #escala6x1 #jornadadetrabalho #clt",
+  "youtube_tags": [
+   "escala 6x1",
+   "fim da escala 6x1",
+   "jornada de trabalho",
+   "42 horas",
+   "CLT",
+   "direito trabalhista",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}

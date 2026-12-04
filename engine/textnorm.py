@@ -10,7 +10,16 @@ PRON = {
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
     r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê", r"\bAlckmin\b": "Alquimin", r"\bPRF\b": "pê érre éfe",
+    r"\b6x1\b": "seis por um", r"\b5x2\b": "cinco por dois", r"\b12x36\b": "doze por trinta e seis",
 }
+
+# números antes de substantivo feminino: "42 horas" -> "quarenta e duas horas"
+_FEM = r"(horas?|semanas?|vezes|pessoas|folgas|parcelas|famílias|empresas)"
+
+def _fem(t):
+    t = re.sub(r"\bdois(\s+(?:mil\s+)?" + _FEM + r")\b", r"duas\1", t, flags=re.I)
+    t = re.sub(r"\bum(\s+(?:mil\s+)?" + _FEM + r")\b", r"uma\1", t, flags=re.I)
+    return t
 
 def _num_words(m):
     s = m.group(0)
@@ -35,6 +44,7 @@ def spoken(text):
     t = re.sub(r"(\d+)ª", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR")[:-1] + "a", t)
     t = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", t)
     t = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, t)
+    t = _fem(t)
     return re.sub(r"\s+", " ", t).strip()
 
 def plain(s):
@@ -48,6 +58,7 @@ def words_for_check(s):
     s = re.sub(r"(\d+)º", lambda m: num2words(int(m.group(1)), to="ordinal", lang="pt_BR"), s)
     s = re.sub(r"(\d[\d\.]*(?:,\d+)?)\s?%", lambda m: m.group(1) + " por cento", s)
     s = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, s)
+    s = _fem(s)
     w = plain(s).split()
     alias = {"para": "pra", "esta": "ta", "estao": "tao", "alquimim": "alquimin", "alkemin": "alquimin", "alcmin": "alquimin", "alkmin": "alquimin", "alckmin": "alquimin", "alquemin": "alquimin"}
     return [alias.get(x, x) for x in w]
