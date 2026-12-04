@@ -111,5 +111,18 @@
   "metricool": {
    "tiktok": 454284031
   }
+ },
+ {
+  "data": "2026-12-04",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "esporte",
+  "assunto": "Neymar no Santos: contrato acaba em 31/12 e renovação espera eleição do clube (12/12); pai, CEO do clube, diz que chance de sair é zero; Neymar quer Gabigol junto",
+  "spec": "specs/2026-12-04_18h.json",
+  "metricool": {
+   "instagram_tiktok": 454616543,
+   "youtube": 454616576
+  }
  }
 ]
