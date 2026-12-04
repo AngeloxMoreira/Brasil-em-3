@@ -10,7 +10,7 @@ PRON = {
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
     r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê", r"\bAlckmin\b": "Alquimin", r"\bPRF\b": "pê érre éfe",
-    r"\b6x1\b": "seis por um", r"\b5x2\b": "cinco por dois", r"\b12x36\b": "doze por trinta e seis",
+    r"\b6x1\b": "seis por um", r"\b5x2\b": "cinco por dois", r"\b12x36\b": "doze por trinta e seis", r"\bCEO\b": "ci í ôu",
 }
 
 # números antes de substantivo feminino: "42 horas" -> "quarenta e duas horas"

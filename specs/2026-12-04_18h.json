@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-04_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "DGABC/ESPN · Terra · Gazeta Esportiva · TV Sim Brasil",
+ "keywords": [
+  "27",
+  "dias",
+  "eleição",
+  "12",
+  "chefe",
+  "pai",
+  "Zero",
+  "Gabigol"
+ ],
+ "caption_fix": {
+  "GABIGOL": "Gabigol",
+  "gabigol": "Gabigol"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Faltam 27 dias pro contrato do Neymar com o Santos acabar. E nada assinado.",
+   "params": {
+    "top_text": "NEYMAR NO SANTOS",
+    "big_text": "27 DIAS",
+    "bottom_text": "PRO CONTRATO ACABAR",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A renovação ficou pra depois da eleição do clube, no dia 12.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Diário do Grande ABC",
+      "domain": "dgabc.com.br",
+      "date": "04/12",
+      "text": "Neymar condiciona renovação com Santos à eleição e manutenção de atacante",
+      "cue": "renovação"
+     },
+     {
+      "source": "TV Sim Brasil",
+      "domain": "tvsimbrasil.com.br",
+      "date": "26/11",
+      "text": "Santos adia renovação de Neymar para depois da eleição do clube",
+      "cue": "eleição"
+     },
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "03/12",
+      "text": "Neymar Pai fala sobre renovação do filho e apoio à reeleição de Marcelo Teixeira…",
+      "cue": "12"
+     }
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "Detalhe: o Neymar brincou que ia ver com o chefe do clube se ele quer renovar.",
+   "legenda": false,
+   "params": {
+    "source": "Gazeta Esportiva",
+    "text": "Neymar… brinca sobre futuro: “Vou ver com o CEO”",
+    "url": "gazetaesportiva.com/times/santos/neymar-fala-renovacao-santos-jogo-da-vida-botafogo",
+    "date": "01/12/2026",
+    "mark": "CEO",
+    "cue": "brincou"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o executivo-chefe do Santos... é o pai dele.",
+   "legenda": false,
+   "params": {
+    "title": "O CEO do Santos",
+    "big_text": "O PAI DELE",
+    "color": "yellow",
+    "icon": "people",
+    "icon_color": "white",
+    "cue": "pai"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E o pai respondeu numa coletiva, sem rodeio: chance de ele sair? Zero.",
+   "params": {
+    "name": "Neymar da Silva Santos",
+    "role": "pai do jogador e CEO do Santos · em coletiva",
+    "initials": "NS",
+    "color": "gold",
+    "quote": "Qual a chance do Neymar não ficar? Zero!",
+    "source": "via Terra"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E ele quer o Gabigol junto: se um ficar, todo mundo tem que ficar.",
+   "voice2": "Dia 12 a gente descobre... você acha que ele fica?",
+   "params": {
+    "title": "O pedido do Neymar",
+    "big_text": "GABIGOL",
+    "sub_text": "“SE UM FICAR, TODO MUNDO TEM QUE FICAR”",
+    "color": "yellow",
+    "cue": "Gabigol",
+    "sub_cue": "todo",
+    "text2": [
+     "Eleição no Santos:",
+     "*dia 12*",
+     "Ele fica?"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "Neymar no Santos: faltam 27 dias pro contrato acabar, e a renovação ficou pra depois da eleição do clube, no dia 12.\nO contrato vai até 31/12. O pai dele, que é o CEO do Santos, disse em coletiva: “Qual a chance do Neymar não ficar? Zero!”. E o Neymar quer o Gabigol junto: “Se um ficar, todo mundo tem que ficar”.\nVocê acha que ele fica?\nFonte: Diário do Grande ABC (com ESPN), Terra, Gazeta Esportiva, TV Sim Brasil.\n#brasilem3 #noticias #neymar #santos #gabigol",
+  "tiktok_title": "Neymar no Santos: renovação espera eleição do dia 12",
+  "tiktok": "Neymar no Santos: o contrato acaba em 31/12 e a renovação ficou pra depois da eleição do clube, no dia 12. O pai, CEO do Santos, diz que a chance de ele sair é zero. Fonte: DGABC/ESPN, Terra, Gazeta Esportiva. #brasilem3 #noticias #neymar #santos #gabigol",
+  "youtube_title": "Neymar no Santos: contrato acaba em 27 dias e renovação espera eleição #shorts",
+  "youtube_desc": "O contrato de Neymar com o Santos termina em 31 de dezembro de 2026, e a renovação ficou para depois da eleição presidencial do clube, marcada para 12 de dezembro. Em entrevista à Band, Neymar brincou que ia \"ver com o CEO\" se ele quer renovar — o CEO do Santos é o pai dele, Neymar da Silva Santos, que disse em coletiva: \"Qual a chance do Neymar não ficar? Zero!\". Neymar também disse à ESPN que quer a permanência de Gabigol: \"Se um ficar, todo mundo tem que ficar\".\n\nFontes: Diário do Grande ABC (04/12/2026, com ESPN); Terra/Esporte News Mundo (03/12/2026); Gazeta Esportiva (01/12/2026); TV Sim Brasil (26/11/2026).\n\n#brasilem3 #neymar #santos #gabigol",
+  "youtube_tags": [
+   "Neymar",
+   "Santos",
+   "renovação Neymar",
+   "eleição Santos",
+   "Gabigol",
+   "Neymar pai",
+   "futebol",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
