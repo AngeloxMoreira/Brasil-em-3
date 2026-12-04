@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-04_carrossel",
+ "data": "SEX · 04/12/2026",
+ "items": [
+  {
+   "area": "Política",
+   "titulo": "PEC da Segurança na Constituição",
+   "big": "EC 142",
+   "linhas": [
+    "Cidades poderão criar polícia própria, mas isso ainda depende de lei",
+    "Lula criou o Ministério da Segurança Pública, com Alckmin no comando"
+   ],
+   "fonte": "Agência Brasil · Exame",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Fim da escala 6x1 começa dia 16",
+   "big": "42 HORAS",
+   "linhas": [
+    "Jornada máxima cai de 44 para 42 horas, sem corte de salário",
+    "Em dezembro de 2027, o limite cai de novo, para 40 horas"
+   ],
+   "fonte": "Agência Gov · InfoMoney",
+   "cor": "green",
+   "icon": "clock"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Neymar e o Santos: renovação em espera",
+   "big": "27 DIAS",
+   "linhas": [
+    "Contrato acaba em 31/12; renovação espera a eleição do clube, dia 12",
+    "O pai, CEO do Santos, diz que a chance de ele sair é zero"
+   ],
+   "fonte": "Diário do Grande ABC · Terra",
+   "cor": "gold",
+   "icon": "clock"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-04_21h",
+ "formato": "dia_em_3",
+ "fonte": "Agência Brasil · Agência Gov · Diário do Grande ABC · Terra",
+ "keywords": ["Constituição", "polícia", "42", "salário", "Neymar", "eleição", "número"],
+ "scenes": [
+  {"type": "hook_text", "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {"lines": ["Os *3 assuntos*", "que você precisa", "saber *hoje*"]}},
+  {"type": "recap3", "legenda": false,
+   "voice": "Primeiro: a PEC da Segurança entrou na Constituição... e sua cidade pode ganhar polícia própria, mas ainda falta lei. Segundo: no dia 16, a jornada máxima cai pra 42 horas, sem corte de salário. E o terceiro: o contrato do Neymar com o Santos acaba em 27 dias... e a renovação espera a eleição do clube.",
+   "params": {"items": [
+     {"title": "PEC da Segurança", "big": "POLÍCIA", "line": "Cidades podem criar a sua (falta lei)", "color": "blue", "cue": "Primeiro"},
+     {"title": "Fim da escala 6x1", "big": "42 HORAS", "line": "Nova jornada máxima a partir do dia 16", "color": "green", "cue": "Segundo"},
+     {"title": "Neymar no Santos", "big": "27 DIAS", "line": "Renovação espera a eleição do dia 12", "color": "gold", "cue": "terceiro"}]}},
+  {"type": "poll", "legenda": false, "voice": "Qual desses te afetou mais? Responde com o número aqui embaixo.",
+   "params": {"line1": "QUAL DESSES", "line2": "TE AFETOU MAIS?", "comment_cue": "número", "comment_text": "RESPONDE COM O NÚMERO",
+     "options": [{"label": "Segurança", "color": "blue"}, {"label": "Jornada 42h", "color": "green"}, {"label": "Neymar", "color": "gold"}]}}
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Segurança, jornada 42h e Neymar",
+  "tiktok": "Os 3 assuntos de 4/12: PEC da Segurança promulgada (cidades podem criar polícia, ainda depende de lei); jornada máxima cai para 42 horas em 16/12, sem corte de salário; contrato de Neymar com o Santos acaba em 31/12 e renovação espera a eleição do clube no dia 12. Fontes: Agência Brasil, Agência Gov, Diário do Grande ABC, Terra. #brasilem3 #noticias #resumododia #escala6x1 #neymar"
+ }
+}
