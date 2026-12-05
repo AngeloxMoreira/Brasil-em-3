@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-05_12h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "MDS · nota oficial de 02/12 · DOL · Mix Vale",
+ "keywords": [
+  "todo",
+  "mundo",
+  "10",
+  "quinta",
+  "NIS",
+  "14",
+  "15",
+  "milhões",
+  "El",
+  "Niño",
+  "691",
+  "Caixa",
+  "Tem"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O Bolsa Família de dezembro: todo mundo recebe no dia 10.",
+   "params": {
+    "lines": [
+     "Bolsa Família:",
+     "*todo mundo*",
+     "recebe dia *10*"
+    ],
+    "icon": "coin",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "É quinta-feira, pra qualquer final do NIS. Anúncio do próprio ministério.",
+   "params": {
+    "source": "Ministério do Desenvolvimento Social",
+    "text": "Bolsa Família terá pagamento antecipado para 10 de dezembro",
+    "url": "gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/bolsa-familia-tera-pagamento-antecipado-para-10-de-dezembro",
+    "date": "02/12/2026",
+    "mark": "10 dezembro",
+    "cue": "NIS"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Uns 15 milhões de famílias, a maioria, só recebiam dia 14.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "DOL",
+      "domain": "dol.com.br",
+      "date": "03/12",
+      "text": "Bolsa Família: pagamento de dezembro é antecipado; veja valores",
+      "cue": "milhões"
+     },
+     {
+      "source": "Mix Vale",
+      "domain": "mixvale.com.br",
+      "date": "04/12",
+      "text": "Bolsa Família de dezembro de 2026 tem pagamento antecipado e unificado no dia 10…",
+      "cue": "14"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O motivo? O El Niño, que traz seca e chuva forte.",
+   "params": {
+    "name": "Ministério do Desenvolvimento Social",
+    "role": "nota oficial · 02/12",
+    "initials": "MDS",
+    "color": "yellow",
+    "quote": "…estratégia preventiva do Governo Federal para mitigar os efeitos associados ao El Niño…",
+    "source": "via gov.br/mds"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "E o valor não muda: o mínimo segue 691 reais por família.",
+   "params": {
+    "src": "assets/fotos/bf_dinheiro.jpg",
+    "credit": "José Cruz/Agência Brasil/Arquivo",
+    "text": "Mínimo: R$ 691 por família",
+    "cue": "691"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Se você recebe, confere o app Caixa Tem na quinta.",
+   "voice2": "Conhece quem recebia dia 14? Avisa que agora é quinta.",
+   "params": {
+    "title": "Confere na quinta",
+    "big_text": "10/12",
+    "sub_text": "APP CAIXA TEM",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "confere",
+    "sub_cue": "Caixa",
+    "text2": [
+     "Conhece quem",
+     "recebia dia *14*?",
+     "*Avisa: agora é quinta*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "Bolsa Família de dezembro: todo mundo recebe na quinta, dia 10.\nO MDS unificou o pagamento: não importa o final do NIS. Antes, o calendário ia até o dia 14, e cerca de 15 milhões de famílias recebiam por último. O valor não muda: o mínimo segue R$ 691 por família.\nConhece alguém que recebia só no dia 14? Manda pra essa pessoa.\nFonte: MDS (nota oficial de 02/12/2026), DOL, Mix Vale.\n#brasilem3 #noticias #bolsafamilia #caixatem #beneficiosocial",
+  "tiktok_title": "Bolsa Família de dezembro: todo mundo recebe dia 10",
+  "tiktok": "O MDS antecipou e unificou o pagamento de dezembro: todas as famílias recebem na quinta, 10/12, qualquer que seja o final do NIS. O valor não muda (mínimo de R$ 691). Fonte: MDS. #brasilem3 #noticias #bolsafamilia #caixatem",
+  "youtube_title": "Bolsa Família de dezembro: todos recebem no dia 10, qualquer final do NIS #shorts",
+  "youtube_desc": "O Ministério do Desenvolvimento e Assistência Social (MDS) anunciou em 02/12/2026 que o Bolsa Família de dezembro será pago a todas as famílias na quinta-feira, 10 de dezembro, independentemente do final do NIS. O calendário anterior dividia o pagamento entre os dias 10, 11 e 14; cerca de 15 milhões de famílias tinham o depósito previsto para o dia 14. Segundo o MDS, a medida dá continuidade à estratégia preventiva do governo para mitigar os efeitos do El Niño e não altera os valores: o mínimo segue R$ 691 por família. O dinheiro pode ser movimentado pelos apps CAIXA Tem e CAIXA, lotéricas, correspondentes CAIXA Aqui, terminais e agências.\n\nFontes: MDS (gov.br/mds, 02/12/2026); DOL (03/12/2026); Mix Vale (04/12/2026).\n\n#brasilem3 #bolsafamilia #caixatem",
+  "youtube_tags": [
+   "Bolsa Família",
+   "Bolsa Família dezembro",
+   "calendário Bolsa Família",
+   "pagamento antecipado",
+   "NIS",
+   "Caixa Tem",
+   "MDS",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
