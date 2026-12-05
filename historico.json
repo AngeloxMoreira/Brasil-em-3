@@ -164,5 +164,17 @@
    "instagram_tiktok": 455388361,
    "youtube": 455388383
   }
+ },
+ {
+  "data": "2026-12-05",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "area": "economia/checagem",
+  "assunto": "Verdade ou mentira: é falso que o Atacadão trocou funcionários por caixas de autoatendimento por causa do fim da escala 6x1 (máquinas existem desde 2018, nas 389 lojas desde 2023; nova escala só vale em 16/12)",
+  "spec": "specs/2026-12-05_13h.json",
+  "metricool": {
+   "tiktok": 455487012
+  }
  }
 ]
