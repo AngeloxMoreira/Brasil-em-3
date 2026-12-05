@@ -189,5 +189,19 @@
    "instagram_tiktok": 455703292,
    "youtube": 455703307
   }
+ },
+ {
+  "data": "2026-12-05",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "assunto": "O dia em 3: Lei da Dosimetria tem 5 votos no STF (falta 1 para maioria); Bolsa Família de dezembro sai para todos em 10/12; final da Copa do Brasil Grêmio x Palmeiras amanhã — campeão leva R$ 96 mi",
+  "spec": "specs/2026-12-05_21h.json",
+  "carrossel": "specs/2026-12-05_carrossel.json",
+  "metricool": {
+   "tiktok": 455876584,
+   "instagram_carrossel": 455876590
+  }
  }
 ]
