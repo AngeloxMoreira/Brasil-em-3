@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-05_carrossel",
+ "data": "SÁB · 05/12/2026",
+ "items": [
+  {
+   "area": "Política",
+   "titulo": "Lei da Dosimetria no STF",
+   "big": "5 VOTOS",
+   "linhas": [
+    "Placar de 5 a 0 pela validade; falta 1 voto para a maioria",
+    "A lei pode reduzir penas do 8 de janeiro; julgamento vai até 15/12"
+   ],
+   "fonte": "Agência Brasil · O Povo",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Bolsa Família sai no mesmo dia",
+   "big": "DIA 10",
+   "linhas": [
+    "Todo mundo recebe na quinta, 10/12, qualquer final do NIS",
+    "O valor não muda: o mínimo segue R$ 691 por família"
+   ],
+   "fonte": "MDS · nota de 02/12",
+   "cor": "green",
+   "icon": "coin"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Final da Copa do Brasil amanhã",
+   "big": "R$ 96 MI",
+   "linhas": [
+    "Grêmio x Palmeiras, domingo às 16h, em jogo único em Brasília",
+    "É o prêmio total do campeão; o vice fica com R$ 52 milhões"
+   ],
+   "fonte": "InfoMoney/O Globo",
+   "cor": "gold",
+   "icon": "coin"
+  }
+ ]
+}

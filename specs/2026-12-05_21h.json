@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-05_21h",
+ "formato": "dia_em_3",
+ "fonte": "Agência Brasil · O Povo · MDS · InfoMoney/O Globo",
+ "keywords": ["Supremo", "cinco", "votos", "maioria", "bolso", "10", "futebol", "96", "milhões", "número"],
+ "scenes": [
+  {"type": "hook_text", "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {"lines": ["Os *3 assuntos*", "que você precisa", "saber *hoje*"]}},
+  {"type": "recap3", "legenda": false,
+   "voice": "No Supremo, a Lei da Dosimetria já tem cinco votos... falta um pra maioria, e ela pode reduzir penas do 8 de janeiro. No bolso: o Bolsa Família de dezembro sai pra todo mundo na quinta, dia 10. E no futebol... amanhã, Grêmio e Palmeiras decidem a Copa do Brasil num jogo só. O campeão leva 96 milhões.",
+   "params": {"items": [
+     {"title": "Lei da Dosimetria", "big": "5 VOTOS", "line": "No STF, falta 1 pra maioria", "color": "blue", "cue": "Supremo"},
+     {"title": "Bolsa Família", "big": "DIA 10", "line": "Todo mundo recebe na quinta", "color": "green", "cue": "bolso"},
+     {"title": "Copa do Brasil", "big": "R$ 96 MI", "line": "Grêmio x Palmeiras, amanhã às 16h", "color": "gold", "cue": "futebol"}]}},
+  {"type": "poll", "legenda": false, "voice": "Qual desses te afetou mais? Manda o número nos comentários.",
+   "params": {"line1": "QUAL DESSES", "line2": "TE AFETOU MAIS?", "comment_cue": "número", "comment_text": "MANDA O NÚMERO",
+     "options": [{"label": "Dosimetria", "color": "blue"}, {"label": "Bolsa Família", "color": "green"}, {"label": "Copa do Brasil", "color": "gold"}]}}
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Dosimetria, Bolsa Família e Copa do Brasil",
+  "tiktok": "Os 3 assuntos de 5/12: Lei da Dosimetria tem 5 votos no STF, falta 1 pra maioria (julgamento até 15/12); Bolsa Família de dezembro sai pra todo mundo na quinta, 10/12, qualquer final do NIS; Grêmio x Palmeiras decidem a Copa do Brasil amanhã, 16h, e o campeão chega a R$ 96 milhões. Fontes: Agência Brasil, O Povo, MDS, InfoMoney/O Globo. #brasilem3 #noticias #resumododia #bolsafamilia #copadobrasil"
+ }
+}
