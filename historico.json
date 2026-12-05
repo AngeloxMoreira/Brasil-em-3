@@ -176,5 +176,18 @@
   "metricool": {
    "tiktok": 455487012
   }
+ },
+ {
+  "data": "2026-12-05",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "numero",
+  "area": "esporte",
+  "assunto": "Final da Copa do Brasil: Grêmio x Palmeiras domingo (06/12), 16h, Mané Garrincha, primeira final em jogo único; campeão chega a R$ 96 mi em prêmios, vice R$ 52 mi; Grêmio pode igualar o Cruzeiro (6 títulos)",
+  "spec": "specs/2026-12-05_18h.json",
+  "metricool": {
+   "instagram_tiktok": 455703292,
+   "youtube": 455703307
+  }
  }
 ]
