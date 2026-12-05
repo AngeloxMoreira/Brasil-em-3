@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-05_13h",
+ "formato": "verdade",
+ "fonte": "Lupa · Aos Fatos · Estadão Verifica · Grupo Carrefour",
+ "keywords": [
+  "Mentira",
+  "Atacadão",
+  "2018",
+  "6x1",
+  "389",
+  "16"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O Atacadão trocou gente por máquina por causa do fim da escala 6x1?",
+   "params": {
+    "lines": [
+     "O Atacadão trocou",
+     "*caixas* por *máquinas*",
+     "por causa da *6x1*?"
+    ],
+    "icon": "cart"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse vídeo rodou bastante. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Atacadão trocou funcionários por máquinas após o fim da escala 6x1",
+    "who": "vídeo que viralizou no X e no Instagram",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Lupa, Aos Fatos e Estadão checaram. Detalhe: as máquinas estão lá desde 2018.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "02/12",
+      "text": "Atacadão instalou terminais de autoatendimento em 2018, não após o fim da escala 6x1"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "04/12",
+      "text": "Autoatendimento no Atacadão existe desde 2018 e não tem relação com fim da escala 6x1"
+     },
+     {
+      "source": "Estadão Verifica",
+      "domain": "estadao.com.br",
+      "date": "30/11",
+      "text": "…não tem relação com fim da escala 6x1"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Grupo Carrefour, dono da rede, foi direto na nota.",
+   "params": {
+    "name": "Grupo Carrefour Brasil",
+    "role": "dono do Atacadão · em nota",
+    "initials": "GC",
+    "color": "blue",
+    "quote": "sem relação alguma com as discussões sobre o fim da escala 6×1",
+    "source": "via Lupa"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "E a escala nova nem começou... só vale em 16 de dezembro.",
+   "params": {
+    "src": "assets/fotos/jornada_carteira.jpg",
+    "credit": "Marcello Casal jr/Agência Brasil",
+    "text": "Nova escala: só em 16/12",
+    "cue": "16"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Desde 2023, as 389 lojas da rede têm as máquinas... junto com o caixa comum.",
+   "voice2": "Chegou pra você? A resposta tá aqui.",
+   "params": {
+    "title": "Desde 2023",
+    "big_text": "389 LOJAS",
+    "sub_text": "A REDE INTEIRA",
+    "color": "yellow",
+    "cue": "389",
+    "sub_cue": "rede",
+    "text2": [
+     "Chegou",
+     "pra você?",
+     "*A resposta*",
+     "*tá aqui*"
+    ]
+   },
+   "legenda": true
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Atacadão e escala 6x1: é mentira que trocou caixas por máquinas ❌",
+  "tiktok": "Viralizou um vídeo dizendo que o Atacadão trocou funcionários por caixas de autoatendimento por causa do fim da escala 6x1. É mentira: as máquinas existem na rede desde 2018, estão nas 389 lojas desde 2023 e funcionam junto com os caixas comuns. E a nova escala só vale a partir de 16 de dezembro. Fonte: Lupa, Aos Fatos, Estadão Verifica e nota do Grupo Carrefour. #brasilem3 #verdadeoumentira #fakenews #escala6x1 #atacadao"
+ }
+}
