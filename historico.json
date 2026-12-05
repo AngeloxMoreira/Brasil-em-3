@@ -151,5 +151,18 @@
    "instagram_tiktok": 455247182,
    "youtube": 455247187
   }
+ },
+ {
+  "data": "2026-12-05",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/benefício",
+  "assunto": "Bolsa Família de dezembro: MDS unifica o pagamento na quinta, 10/12, para qualquer final do NIS (antes ia até o dia 14; ~15 milhões de famílias recebiam por último); motivo El Niño; valor não muda (mínimo R$ 691)",
+  "spec": "specs/2026-12-05_12h.json",
+  "metricool": {
+   "instagram_tiktok": 455388361,
+   "youtube": 455388383
+  }
  }
 ]
