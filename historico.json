@@ -138,5 +138,18 @@
    "tiktok": 454840884,
    "instagram_carrossel": 454840897
   }
+ },
+ {
+  "data": "2026-12-05",
+  "horario": "09h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política",
+  "assunto": "Lei da Dosimetria no STF: 5 votos pela validade (falta 1 para maioria), julgamento virtual até 15/12; pode reduzir penas do 8 de janeiro, incluindo Bolsonaro; Congresso defende, governo/AGU, PT, PSOL, PDT e ABI contestam",
+  "spec": "specs/2026-12-05_09h.json",
+  "metricool": {
+   "instagram_tiktok": 455247182,
+   "youtube": 455247187
+  }
  }
 ]
