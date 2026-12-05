@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-05_18h",
+ "formato": "numero",
+ "assunto": 3,
+ "fonte": "InfoMoney/O Globo · TMC · ESPN · Diário do Grande ABC",
+ "keywords": [
+  "96",
+  "milhões",
+  "52",
+  "44",
+  "única",
+  "ganhar",
+  "Cruzeiro",
+  "quinto"
+ ],
+ "caption_fix": {
+  "GREMIO": "Grêmio",
+  "gremio": "Grêmio",
+  "Gremio": "Grêmio"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "96 milhões de reais. É quanto o campeão da Copa do Brasil leva pra casa amanhã.",
+   "params": {
+    "top_text": "COPA DO BRASIL",
+    "big_text": "96 MI",
+    "bottom_text": "DE REAIS PRO CAMPEÃO",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Grêmio e Palmeiras... num jogo só, às quatro da tarde, em Brasília.",
+   "params": {
+    "src": "assets/fotos/mane_garrincha_vazio.jpg",
+    "credit": "Marcello Casal Jr./Agência Brasil",
+    "text": "Mané Garrincha · domingo, 16h",
+    "cue": "Brasília"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "É a primeira final única da história. Sem jogo de volta: ganhou, levou.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "InfoMoney",
+      "domain": "infomoney.com.br",
+      "date": "05/12",
+      "text": "Grêmio e Palmeiras decidem título e bolada milionária neste domingo",
+      "cue": "primeira"
+     },
+     {
+      "source": "TMC",
+      "domain": "tmc.com.br",
+      "date": "05/12",
+      "text": "Grêmio pode igualar maior campeão da Copa do Brasil em 2026 neste domingo (06)",
+      "cue": "única"
+     },
+     {
+      "source": "ESPN",
+      "domain": "espn.com.br",
+      "date": "04/12",
+      "text": "Grêmio x Palmeiras: onde assistir ao vivo, horário, palpites e prováveis escalações…",
+      "cue": "volta"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "E o vice? Leva 52. Ou seja... perder custa 44 milhões.",
+   "params": {
+    "header": "QUANTO CADA UM LEVA",
+    "max": 100,
+    "items": [
+     {
+      "label": "CAMPEÃO",
+      "value": 96,
+      "display": "R$ 96 MI",
+      "color": "green"
+     },
+     {
+      "label": "VICE",
+      "value": 52,
+      "display": "R$ 52 MI",
+      "color": "red",
+      "cue": "52"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Renato Gaúcho avisou: o Grêmio entra pra ganhar.",
+   "legenda": false,
+   "params": {
+    "name": "Renato Gaúcho",
+    "role": "técnico do Grêmio · 03/12",
+    "initials": "RG",
+    "color": "blue",
+    "quote": "Com todo respeito ao nosso adversário, mas o Grêmio vai entrar em campo para ganhar",
+    "source": "via Diário do Grande ABC"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Detalhe: se o Grêmio ganhar, iguala o Cruzeiro, com seis títulos.",
+   "voice2": "Já o Palmeiras quer o quinto. E aí... quem leva essa?",
+   "params": {
+    "title": "SE O GRÊMIO GANHAR",
+    "big_text": "6 TÍTULOS",
+    "sub_text": "IGUALA O CRUZEIRO",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "seis",
+    "sub_cue": "Cruzeiro",
+    "text2": [
+     "Palmeiras quer",
+     "o *quinto*",
+     "*Quem leva?*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "Copa do Brasil vale R$ 96 milhões amanhã 🏆\nGrêmio e Palmeiras decidem às 16h, no Mané Garrincha, a primeira final em jogo único da história. O campeão chega a R$ 96 milhões em prêmios; o vice fica com R$ 52 milhões (InfoMoney/O Globo).\nQuem leva: Grêmio ou Palmeiras?\nFonte: InfoMoney/Agência O Globo, TMC, ESPN, Diário do Grande ABC.\n#brasilem3 #noticias #copadobrasil #gremio #palmeiras",
+  "tiktok_title": "Copa do Brasil: campeão leva R$ 96 milhões",
+  "tiktok": "Copa do Brasil: Grêmio e Palmeiras decidem domingo, 16h, em Brasília, na primeira final única. Campeão chega a R$ 96 mi; vice, R$ 52 mi. Fonte: InfoMoney/O Globo. #brasilem3 #copadobrasil #gremio #palmeiras",
+  "youtube_title": "Copa do Brasil: campeão leva R$ 96 milhões na final única #shorts",
+  "youtube_desc": "Grêmio e Palmeiras decidem a Copa do Brasil neste domingo (06/12), às 16h, no Mané Garrincha, em Brasília — a primeira final em jogo único da história. O campeão chega a R$ 96 milhões em prêmios (R$ 78 milhões só pela final); o vice termina com R$ 52 milhões. Se o Grêmio vencer, chega ao 6º título e iguala o Cruzeiro como maior campeão; o Palmeiras busca o 5º.\n\nFontes: InfoMoney/Agência O Globo (05/12), TMC (05/12), ESPN (04/12), Diário do Grande ABC (03/12). Foto: Marcello Casal Jr./Agência Brasil.\n\n#brasilem3 #copadobrasil #gremio #palmeiras #shorts",
+  "youtube_tags": [
+   "copa do brasil",
+   "grêmio",
+   "palmeiras",
+   "final copa do brasil 2026",
+   "premiação",
+   "mané garrincha",
+   "brasil em 3"
+  ]
+ }
+}
