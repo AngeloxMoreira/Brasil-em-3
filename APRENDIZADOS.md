@@ -2,6 +2,10 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 06/12/2026 (tarde) — teste do futebol
+
+Futebol liderou o Instagram na primeira semana (3 Reels mais vistos), empate no TikTok. Teste aprovado pelo dono de 06/12 a 20/12: 18h com futebol primeiro quando houver assunto forte, 1 item de esporte no "O dia em 3". Tom de notícia, sem torcer por time. Conclusão no relatório de 21/12.
+
 ## 06/12/2026 (tarde) — voz do dono
 
 O dono mandou um áudio de 72 s com a própria voz e pediu que ela narre os vídeos (Brasil em 3 e Clipe Milk), com fluidez, sem formalidade, "do jeito que eu falo". Referência: trecho 30–44 s, limpo e normalizado; configuração natural (exaggeration 0,5, cfg 0,5, temperatura 0,75): texto 100% reconhecido, tom 142 Hz contra 138 Hz dele, a maior variação de entonação entre as opções testadas. A persona "Bia" acabou: assinatura agora é "Esse foi o Brasil em três." Roteiros mais soltos: "tá?", "beleza", "né", "olha", "aí que tá".

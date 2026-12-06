@@ -15,7 +15,7 @@ No primeiro Reel, 78,6% das pessoas pularam o vídeo nos 3 primeiros segundos e 
 | 06:00 seg–sex / 09:00 sáb–dom | Instagram + TikTok + YouTube | **Política** (obrigatória, neutra) | `assunto: 1` | ~2 h antes |
 | 11:00 seg–sex / 12:00 sáb–dom | Instagram + TikTok + YouTube | **Bolso e serviço** (o que muda na vida da pessoa) | `assunto: 2` | ~2 h antes |
 | 13:00 todo dia | **só TikTok** | Extra: verdade ou mentira, curioso ou última hora — **61 a 75 s** (elegível ao programa de recompensas) | sem `assunto` | ~1 h antes |
-| 18:00 todo dia | Instagram + TikTok + YouTube | **Conversa** (o que todo mundo está comentando) | `assunto: 3` | ~2 h antes |
+| 18:00 todo dia | Instagram + TikTok + YouTube | **Conversa — futebol primeiro** (teste de 06/12 a 20/12; ver abaixo) | `assunto: 3` | ~2 h antes |
 | 21:00 todo dia | TikTok (vídeo **61 a 80 s**) + Instagram (carrossel) | **O dia em 3** (resumo dos 3 assuntos do dia) | sem `assunto` | ~1 h antes |
 | 21:30 todo dia | YouTube (horizontal, vídeo longo) | **Edição do dia** (os vídeos do dia em capítulos, com abertura e fecho do narrador) — conta horas de exibição | — | junto com o das 21h |
 | Domingo 10:00 | YouTube (horizontal) | **A semana em 3** (compilação de 5 a 7 vídeos) | — | domingo cedo |
@@ -57,11 +57,21 @@ Para bater 100 mil views em 30 dias no TikTok são ~3.300 views por dia — com 
 
 **Tarefas do dono (uma vez):** conferir se a conta do TikTok é **pessoal** (o programa não aceita conta comercial); ativar a verificação em duas etapas no YouTube e acompanhar a aba "Ganhar dinheiro" do YouTube Studio; deixar o Instagram como conta profissional de criador; responder os comentários.
 
+## Teste do futebol (06/12 a 20/12/2026)
+
+Na primeira semana, os 3 Reels mais vistos do Instagram foram de futebol (Botafogo e Inter na Série B: 123 views; Neymar no Santos: 68, com a menor taxa de pulo, 53%; final da Copa do Brasil: 51; os demais ≤ 15). No TikTok houve empate. O dono aprovou um teste de 2 semanas, sem mudar a identidade de canal de notícias:
+
+- **18h:** o assunto é **futebol sempre que houver um assunto forte** de futebol nas últimas 24 h (resultado de clássico ou final, título, rebaixamento, classificação, contratação ou saída de jogador grande, decisão que afeta torcedores). Só se não houver nada forte de futebol, volta a ser o assunto do momento de qualquer área. Tom: notícia, não torcida — sem tomar partido de time, sem provocação a torcida, números e falas reais (técnico, presidente, jogador) nas cenas de prova.
+- **"O dia em 3" (21h) e carrossel:** sempre que houver futebol no dia, um dos 3 itens é de esporte.
+- **06h (política) e 11h (bolso):** não mudam.
+- **Medição:** o relatório de segunda compara futebol × outros assuntos (views, compartilhamentos, tempo assistido, taxa de pulo e seguidores ganhos em cada rede). Em 21/12, o relatório conclui o teste e recomenda manter, ampliar (ex.: extra das 13h de fim de semana sobre futebol) ou voltar ao modelo anterior — a decisão é do dono.
+- No historico.json, registre `"area": "futebol"` nesses vídeos para facilitar a comparação.
+
 ## Como escolher a pauta
 
 1. Pesquise (WebSearch/WebFetch) os assuntos das **últimas 24 horas** nos principais portais do Brasil (g1, Folha, UOL, Estadão, CNN Brasil, Metrópoles, Poder360, Agência Brasil) e do mundo (Reuters, AP, BBC). Internacional só se repercute no Brasil.
 2. Aplique o **teste do amigo**: "eu mandaria isso para alguém?". O assunto precisa cumprir **3 de 5**: (a) afeta a vida das pessoas, (b) desperta emoção, (c) tem número ou imagem forte, (d) é novidade de verdade, (e) gera opinião.
-3. Pauta por horário: 06h política · 11h bolso/serviço (preço, imposto, salário, aposentadoria, golpe, prazo, saúde, direito do consumidor) · 18h conversa (futebol, celebridade com fato concreto, caso que viralizou, mundo com imagem forte) · 13h checagem de boato ("verdade ou mentira") quando houver um viral checado por agências (g1 Fato ou Fake, Estadão Verifica, Lupa, Aos Fatos, Boatos.org); senão, curiosidade ou última hora.
+3. Pauta por horário: 06h política · 11h bolso/serviço (preço, imposto, salário, aposentadoria, golpe, prazo, saúde, direito do consumidor) · 18h conversa — futebol primeiro durante o teste (depois: celebridade com fato concreto, caso que viralizou, mundo com imagem forte) · 13h checagem de boato ("verdade ou mentira") quando houver um viral checado por agências (g1 Fato ou Fake, Estadão Verifica, Lupa, Aos Fatos, Boatos.org); senão, curiosidade ou última hora.
 4. Não repetir assunto do `historico.json` dos últimos 2 dias, salvo fato novo.
 5. Abra as matérias (não confie em snippet) e monte a tabela de dados: cada número com fonte. **Dado em que as fontes discordam fica fora.**
 6. **Política = neutro:** só fatos, números e o que cada lado diz. Nada de adjetivo opinativo, ironia ou previsão. Mesmo tratamento para qualquer partido.
@@ -165,7 +175,7 @@ Feita na mesma sessão do "O dia em 3", depois dele.
 ## O dia em 3 (21h)
 
 1. Ler no `historico.json` os 3 assuntos principais de hoje (06h/09h, 11h/12h, 18h) e os specs deles.
-2. **Vídeo (TikTok):** spec `specs/AAAA-MM-DD_21h.json` com `"formato": "dia_em_3"`: `hook_text` ("Os 3 assuntos que você precisa saber hoje") → `recap3` (um item por assunto: `title` curto, `big` = número/palavra-chave, `line` = uma frase, `cue` = palavra da fala) → `big_fact` "O que vem amanhã" → `poll` ("Qual desses te afetou mais?"). `"min_dur": 61`, de 61 a 80 s: cada item do `recap3` com duas frases (o fato e o que muda). `./make.sh` e agendar só no TikTok às 21:00.
+2. **Vídeo (TikTok):** spec `specs/AAAA-MM-DD_21h.json` com `"formato": "dia_em_3"`: `hook_text` ("Os 3 assuntos que você precisa saber hoje") → `recap3` (um item por assunto — durante o teste do futebol, um deles é de esporte quando houver: `title` curto, `big` = número/palavra-chave, `line` = uma frase, `cue` = palavra da fala) → `big_fact` "O que vem amanhã" → `poll` ("Qual desses te afetou mais?"). `"min_dur": 61`, de 61 a 80 s: cada item do `recap3` com duas frases (o fato e o que muda). `./make.sh` e agendar só no TikTok às 21:00.
 3. **Carrossel (Instagram):** spec `specs/AAAA-MM-DD_carrossel.json` → `python3 engine/carousel.py specs/AAAA-MM-DD_carrossel.json` → 5 imagens JPG (capa, 3 assuntos, chamada). Ver as imagens com Read. Copiar para `videos/carrosseis/`, push, e agendar às 21:00 um post Instagram com `media` = as 5 URLs raw na ordem, `instagramData` `{"type":"POST","isAiGenerated":true}` e legenda "O dia em 3 — <data>: 1) … 2) … 3) … Salve e mande pra alguém. #brasilem3 #noticias …".
    Formato do spec do carrossel: `{"id","data":"QUI · 03/12/2026","items":[{"area","titulo","big","linhas":[2 frases],"fonte","cor","icon"}x3]}`.
 
@@ -178,6 +188,7 @@ Feita na mesma sessão do "O dia em 3", depois dele.
 
 ## Relatório semanal (segunda 09h)
 
+Até 21/12, inclua a comparação do **teste do futebol** (futebol × outros assuntos, por rede) e, no relatório de 21/12, a conclusão com recomendação.
 Toda segunda, compare os números com a tabela **Metas semanais** (seção Metas de monetização): seguidores de cada rede, views do TikTok nos últimos 30 dias, views de Shorts nos últimos 90 dias, horas de vídeos longos no YouTube e inscritos. Diga em uma linha, por rede, se está no ritmo da meta ou atrasado e o que muda na semana para recuperar.
 Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, compartilhamentos, tempo médio, % assistido inteiro, % vindo do Para Você; Instagram Reels: views, alcance, curtidas, comentários, compartilhamentos, tempo médio, retenção, **taxa de pulo** `IGRE30`; YouTube) e escrever um relatório curto: melhores e piores vídeos, formatos e horários que mais funcionaram, evolução da taxa de pulo e do tempo assistido, e 3 ajustes concretos para a semana. Registrar os aprendizados em `APRENDIZADOS.md` (o produtor de cada horário lê esse arquivo antes de escrever o roteiro).
 
