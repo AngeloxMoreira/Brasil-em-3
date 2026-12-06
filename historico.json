@@ -216,5 +216,26 @@
    "instagram_tiktok": 456248815,
    "youtube": 456248835
   }
+ },
+ {
+  "data": "2026-12-06",
+  "horario": "10h",
+  "formato": "semana",
+  "redes": "youtube",
+  "area": "resumo semanal",
+  "assunto": "A semana em 3 (2 a 6 de dezembro): Botafogo e Inter na Série B; boato das 112 fazendas no BB é falso; PIB cai 0,4%; indicação ao STF fica para 2027; autorretrato de Michelangelo no Juízo Final; Bolsa Família de dezembro para todos em 10/12",
+  "spec": "specs/2026-12-06_semana.json",
+  "video": "videos/semana/2026-12-06_semana_youtube.mp4",
+  "capitulos": [
+   "2026-12-03_11h",
+   "2026-12-03_13h",
+   "2026-12-02_18h",
+   "2026-12-03_06h",
+   "2026-12-03_18h",
+   "2026-12-05_12h"
+  ],
+  "metricool": {
+   "youtube": 456272488
+  }
  }
 ]
