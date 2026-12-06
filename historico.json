@@ -250,5 +250,18 @@
    "instagram_tiktok": 456386225,
    "youtube": 456386247
   }
+ },
+ {
+  "data": "2026-12-06",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 72.0,
+  "area": "economia/checagem",
+  "assunto": "Verdade ou mentira #4: é falso que o split payment vai confiscar 20,95% de cada compra no Pix/cartão (não é imposto novo, só separa o imposto já devido; 2027 opcional e só entre empresas, cartão fora; obrigatório em 2033; Pix entre pessoas sem retenção)",
+  "spec": "specs/2026-12-06_13h.json",
+  "metricool": {
+   "tiktok": 456505354
+  }
  }
 ]
