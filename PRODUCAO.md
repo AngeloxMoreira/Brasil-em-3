@@ -17,7 +17,7 @@ No primeiro Reel, 78,6% das pessoas pularam o vídeo nos 3 primeiros segundos e 
 | 13:00 todo dia | **só TikTok** | Extra: verdade ou mentira, curioso ou última hora — **61 a 75 s** (elegível ao programa de recompensas) | sem `assunto` | ~1 h antes |
 | 18:00 todo dia | Instagram + TikTok + YouTube | **Conversa** (o que todo mundo está comentando) | `assunto: 3` | ~2 h antes |
 | 21:00 todo dia | TikTok (vídeo **61 a 80 s**) + Instagram (carrossel) | **O dia em 3** (resumo dos 3 assuntos do dia) | sem `assunto` | ~1 h antes |
-| 21:30 todo dia | YouTube (horizontal, vídeo longo) | **Edição do dia** (os vídeos do dia em capítulos, com abertura e fecho da Bia) — conta horas de exibição | — | junto com o das 21h |
+| 21:30 todo dia | YouTube (horizontal, vídeo longo) | **Edição do dia** (os vídeos do dia em capítulos, com abertura e fecho do narrador) — conta horas de exibição | — | junto com o das 21h |
 | Domingo 10:00 | YouTube (horizontal) | **A semana em 3** (compilação de 5 a 7 vídeos) | — | domingo cedo |
 | Segunda 09:00 | — | Relatório semanal de métricas (sem publicar) | — | — |
 
@@ -51,7 +51,7 @@ Para bater 100 mil views em 30 dias no TikTok são ~3.300 views por dia — com 
 - **TikTok (vídeos com mais de 1 minuto):** os dois horários só do TikTok — 13h e 21h — têm `"min_dur": 61` no spec e duram 61 a 80 s. Os 3 vídeos principais continuam com 30 a 40 s, porque saem também no Instagram e no YouTube e são eles que trazem gente nova; quando a conta chegar a 10 mil seguidores, o relatório de segunda propõe versões longas também para eles. Para passar de 1 minuto, acrescente **informação nova** (outra manchete, a fala do outro lado, "como não cair nessa", "o que acontece agora") — nunca silêncio, pausa artificial ou repetição. O preview avisa se faltar duração.
 - **YouTube:** todo dia sai a **Edição do dia** (vídeo longo, horizontal, 21:30) e no domingo **A semana em 3** — são eles que somam horas de exibição. Os Shorts somam views de Shorts. Nos Shorts, a descrição termina com "Edição completa do dia no canal, às 21h30".
 - **Instagram:** o carrossel das 21h é o conteúdo mais salvável do dia (salvar e compartilhar trazem seguidores). Todo post do Instagram leva `firstCommentText` com uma pergunta curta ligada ao assunto, para abrir a conversa.
-- **Seguir com motivo:** em 1 de cada 3 vídeos, a última fala dá um motivo concreto para seguir, ligado ao conteúdo (ex.: "Amanhã às seis tem a próxima. Eu sou a Bia."). Continua proibido o genérico "Segue a gente!".
+- **Seguir com motivo:** em 1 de cada 3 vídeos, a última fala dá um motivo concreto para seguir, ligado ao conteúdo (ex.: "Amanhã às seis tem a próxima. Esse foi o Brasil em três."). Continua proibido o genérico "Segue a gente!".
 - **Séries:** "Verdade ou mentira" é numerado no título (`#N`, contando pelo historico.json) para criar hábito de acompanhar.
 - **Originalidade (vale para as três):** roteiro próprio, narração, gráficos e checagem nossos; nada de reaproveitar vídeo de terceiros. Manter a marcação de conteúdo feito com IA ligada.
 
@@ -79,7 +79,7 @@ Origem: análise do vídeo de 03/12 13h, que tinha roteiro de fórmula, texto em
 
 **Frases proibidas** (são de modelo, servem para qualquer assunto): "Vamos checar!", "Comenta aí!", "Segue a gente!", "E você?", "Fica ligado", "Você sabia?", "Neste vídeo", "Confira", "Não perca", "Isso mesmo!", "Mas não é bem assim", "Bora". Também não repetir a mesma abertura ou o mesmo fecho de um vídeo anterior (veja os specs dos últimos 3 dias).
 
-**2. A Bia tem jeito.** Curiosa, direta, fala como uma amiga bem informada; pode estranhar um boato com leve ironia ("o banco nem é esse"), mas **nunca** ironiza político, partido, vítima ou religião. Em política: neutra, só fatos e o que cada lado diz. A assinatura é só "Eu sou a Bia." no fim, seguida de uma frase própria do assunto ou de "Amanhã tem mais." Nada de "segue a gente" na fala: a tela final já mostra o @.
+**2. A voz do canal é a do dono (desde 06/12).** Narração com a voz dele, clonada a partir de uma gravação que ele mesmo enviou e autorizou (`assets/voz_dono_original.opus`). Ele pediu: fluidez, sem se prender às palavras, nada formal — falar como ele fala no áudio ("tá?", "beleza", "né", "olha", "aí que tá"), como um cara contando a notícia para um amigo. Pode estranhar um boato com leve ironia ("o banco nem é esse"), mas **nunca** ironiza político, partido, vítima ou religião. Em política: neutro, só fatos e o que cada lado diz. **Não existe mais a "Bia"**: nunca use esse nome nem fale no feminino sobre o narrador. Assinatura no fim: "Esse foi o Brasil em três." + uma frase própria do assunto ou "Amanhã tem mais." Nada de "segue a gente" genérico: a tela final já mostra o @.
 
 **3. Uma camada de texto por tela.** Cada momento tem **um** texto principal: ou o elemento da cena (número, cartão, manchete) ou a legenda — não os dois dizendo a mesma coisa. Por isso:
 - `hook_text` e `headline` não levam legenda (o texto da tela já é a fala);
@@ -96,7 +96,7 @@ Origem: análise do vídeo de 03/12 13h, que tinha roteiro de fórmula, texto em
 - Nunca recriar um post de rede social como se fosse o print verdadeiro: no cartão do `true_false` aparece "O QUE O POST DIZ" e o conteúdo resumido.
 - **Proibido** usar imagem ou vídeo realista gerado por IA (Higgsfield, Midjourney, Sora etc.). Num canal que desmente boato, uma fazenda ou um prédio "falsos" destroem a credibilidade se alguém perceber.
 
-**5. Interação.** Pelo menos um momento por vídeo em que quem assiste participa: a **pausa para chutar** no `true_false` (fala `voice` termina com a pergunta, `"pausa": 2.4` mostra uma contagem 3-2-1 "PENSA AÍ", e `voice2` dá a resposta), o `quiz`, ou uma pergunta direta no fim. Feche convidando a mandar o vídeo para alguém quando fizer sentido (`text2` no último `big_fact` mostra o recado na tela enquanto a Bia fala).
+**5. Interação.** Pelo menos um momento por vídeo em que quem assiste participa: a **pausa para chutar** no `true_false` (fala `voice` termina com a pergunta, `"pausa": 2.4` mostra uma contagem 3-2-1 "PENSA AÍ", e `voice2` dá a resposta), o `quiz`, ou uma pergunta direta no fim. Feche convidando a mandar o vídeo para alguém quando fizer sentido (`text2` no último `big_fact` mostra o recado na tela enquanto o narrador fala).
 
 **6. Ritmo e variedade.** Nenhuma cena parada mais de ~5 s: se a fala é longa, divida em duas cenas (o preview avisa "AVISO: cena … tem Xs"). Os fundos já alternam de cor sozinhos (campo `"fundo"`: `navy`, `grafite`, `verde`, `vinho` força uma cor). Não use dois tipos de cena iguais seguidos. Ícone só quando acrescenta algo; nada de ícone genérico de enfeite.
 
@@ -130,7 +130,7 @@ Rodízio sugerido: 06h alterna `entenda` e `ganha_perde`; 11h alterna `numero` e
 - **Virada:** sempre tenha o contraponto ou "o que muda pra você".
 - **Prova:** pelo menos uma cena `headline` ou `photo` por vídeo, quando existir fonte para isso (guia de estilo, item 4).
 - **Fim:** frase final útil e específica do assunto (guia de estilo, item 7) + tela final automática (~3 s: logo e @brasilem3).
-- **Persona de voz: Bia.** `cta_ig` e `cta_yt` = "Eu sou a Bia." + uma frase curta própria do assunto, ou "Amanhã tem mais." (padrão). Não criar avatar de pessoa falsa.
+- **Voz: a do dono do canal.** `cta_ig` e `cta_yt` = "Esse foi o Brasil em três." + uma frase curta própria do assunto, ou "Amanhã tem mais." (padrão). Não criar avatar de pessoa falsa.
 - **Abertura humana (opcional):** se existir `assets/aberturas/AAAA-MM-DD_HHh.mp4` (vídeo vertical gravado pelo dono, 5–8 s), coloque `"abertura": "assets/aberturas/AAAA-MM-DD_HHh.mp4"` no spec; o motor encaixa antes do vídeo. Nesse caso, a primeira cena do roteiro não repete o que a pessoa falou.
 
 ## Passo a passo de cada sessão (vídeos)
@@ -158,7 +158,7 @@ Se algo travar, tentar resolver uma vez; se não der, avisar o erro e o que falt
 
 Feita na mesma sessão do "O dia em 3", depois dele.
 1. Capítulos = os vídeos de hoje em ordem (06h/09h, 11h/12h, 13h, 18h), usando os `_instagram_tiktok.mp4` de `videos/`.
-2. Spec `specs/AAAA-MM-DD_edicao.json` no formato do A semana em 3 (`periodo`: "edição de 06/12"), com `intro` da Bia (até 20 palavras, puxando o assunto mais forte do dia) e `outro` (até 20 palavras, com o motivo para se inscrever).
+2. Spec `specs/AAAA-MM-DD_edicao.json` no formato do A semana em 3 (`periodo`: "edição de 06/12"), com `intro` do narrador (até 20 palavras, puxando o assunto mais forte do dia) e `outro` (até 20 palavras, com o motivo para se inscrever).
 3. `python3 engine/semana.py specs/AAAA-MM-DD_edicao.json` → confira VOZ OK e quadros. Push em `videos/semana/`.
 4. Post YouTube às 21:30, `youtubeData` `{"title":"Brasil em 3 — edição de DD/MM: <3 assuntos>","type":"video","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","isAiGeneratedContent":true}`, descrição com resumo + capítulos de `capitulos.txt` + fontes.
 
@@ -172,7 +172,7 @@ Feita na mesma sessão do "O dia em 3", depois dele.
 ## A semana em 3 (domingo 10h, YouTube)
 
 1. Com `getAnalyticsDataByMetrics` (TikTok `TKPO02, TKPO05, TKPO07, TKPO10`; Instagram `IGRE02, IGRE03, IGRE23, IGRE21`) dos últimos 7 dias, escolha os **5 a 7 vídeos com mais views + compartilhamentos**, cobrindo áreas diferentes (inclua ao menos 1 de política).
-2. Spec `specs/AAAA-MM-DD_semana.json`: `{"id","periodo":"1 a 7 de dezembro","intro":"fala da Bia (até 20 palavras)","outro":"fala da Bia pedindo inscrição","capitulos":[{"video":"videos/<id>_instagram_tiktok.mp4","titulo","area","dado","cor"}]}`.
+2. Spec `specs/AAAA-MM-DD_semana.json`: `{"id","periodo":"1 a 7 de dezembro","intro":"fala do narrador (até 20 palavras)","outro":"fala do narrador pedindo inscrição","capitulos":[{"video":"videos/<id>_instagram_tiktok.mp4","titulo","area","dado","cor"}]}`.
 3. `python3 engine/semana.py specs/<id>.json` → `out/<id>/<id>_youtube.mp4` (1920×1080) e `capitulos.txt` (marcações de tempo).
 4. Push do vídeo em `videos/semana/` e post YouTube às 10:00: `youtubeData` `{"title":"A semana em 3: <3 assuntos principais> (<período>)","type":"video","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","isAiGeneratedContent":true}`, descrição com resumo + capítulos + fontes.
 
@@ -200,8 +200,8 @@ Puxar as métricas da semana no Metricool (TikTok: views, likes, comentários, c
   "caption_fix": {"PALAVRA_TRANSCRITA": "COMO_DEVE_APARECER"},
   "abertura": "assets/aberturas/2026-12-03_11h.mp4",
   "scenes": [ {"type": "...", "voice": "fala da cena", "params": {...}} ],
-  "cta_ig": "Eu sou a Bia, e esse foi o Brasil em três. Segue a gente!",
-  "cta_yt": "Eu sou a Bia, e esse foi o Brasil em três. Se inscreve!",
+  "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+  "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
   "post": {"instagram": "...", "tiktok_title": "...", "tiktok": "...", "youtube_title": "...", "youtube_desc": "...", "youtube_tags": ["..."]}
 }
 ```
@@ -240,4 +240,4 @@ Nunca inventar dados para preencher gráfico; opções de quiz são claramente o
 
 ## Padrão visual e de áudio
 
-1080×1920, 30 fps; cabeçalho (logo, selo do formato, barra de progresso, fonte) entra após 2 s; legendas palavra a palavra com palavras-chave em amarelo; trilha própria; efeitos sonoros baixos (`SFX_GAIN` em `engine/audio.py`); voz feminina Bia (Chatterbox Multilingual, MIT, `assets/voz_referencia.wav`); volume final ~−14 LUFS.
+1080×1920, 30 fps; cabeçalho (logo, selo do formato, barra de progresso, fonte) entra após 2 s; legendas palavra a palavra com palavras-chave em amarelo; trilha própria; efeitos sonoros baixos (`SFX_GAIN` em `engine/audio.py`); voz do dono do canal (Chatterbox Multilingual, MIT, referência `assets/voz_referencia.wav` = trecho de 14 s da gravação dele; configuração em `VOZ_CFG` no `engine/voice.py`); volume final ~−14 LUFS.

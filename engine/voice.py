@@ -10,16 +10,17 @@ from textnorm import spoken, words_for_check, plain
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REF = os.path.join(ROOT, "assets", "voz_referencia.wav")
-# v2.2: voz B, escolhida pelo dono em 03/12 (mais expressiva: 3,6 contra 3,2 semitons). Não mudar sem pedido dele.
-VOZ_CFG = dict(exaggeration=0.85, cfg_weight=0.3, temperature=0.85)
+# 06/12: voz do dono do canal (gravação dele, autorizada; assets/voz_dono_original.opus, trecho 30–44 s).
+# Teste: texto 100% correto, tom 142 Hz (dele: 138 Hz), maior variação de entonação. Não mudar sem pedido dele.
+VOZ_CFG = dict(exaggeration=0.5, cfg_weight=0.5, temperature=0.75)
 
 def lines_of(spec):
     out = []
     for i, sc in enumerate(spec["scenes"]):
         if sc.get("voice"): out.append((f"s{i}", sc["voice"]))
         if sc.get("voice2"): out.append((f"s{i}b", sc["voice2"]))
-    out.append(("cta_ig", spec.get("cta_ig", "Eu sou a Bia. Amanhã tem mais.")))
-    out.append(("cta_yt", spec.get("cta_yt", "Eu sou a Bia. Amanhã tem mais.")))
+    out.append(("cta_ig", spec.get("cta_ig", "Esse foi o Brasil em três. Amanhã tem mais.")))
+    out.append(("cta_yt", spec.get("cta_yt", "Esse foi o Brasil em três. Amanhã tem mais.")))
     return out
 
 def gen_lines(lines, out_dir):

@@ -2,6 +2,10 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 06/12/2026 (tarde) — voz do dono
+
+O dono mandou um áudio de 72 s com a própria voz e pediu que ela narre os vídeos (Brasil em 3 e Clipe Milk), com fluidez, sem formalidade, "do jeito que eu falo". Referência: trecho 30–44 s, limpo e normalizado; configuração natural (exaggeration 0,5, cfg 0,5, temperatura 0,75): texto 100% reconhecido, tom 142 Hz contra 138 Hz dele, a maior variação de entonação entre as opções testadas. A persona "Bia" acabou: assinatura agora é "Esse foi o Brasil em três." Roteiros mais soltos: "tá?", "beleza", "né", "olha", "aí que tá".
+
 ## 06/12/2026 — v2.3: metas de monetização
 
 Situação em 06/12: YouTube 593 inscritos, TikTok 5 seguidores, Instagram 1 seguidor; TikTok ~105–175 views por vídeo, quase zero compartilhamentos; taxa de pulo do Instagram caiu de 78,6% para 53–61% nos vídeos v2. O dono pediu para organizar tudo para monetizar: vídeos só do TikTok (13h e 21h) passam de 1 minuto (o programa só paga vídeos com mais de 1 min), Edição do dia diária no YouTube para somar horas de vídeo longo, primeiro comentário com pergunta no Instagram, "seguir com motivo" em 1 de cada 3 vídeos e série numerada no Verdade ou mentira. Metas semanais no PRODUCAO.md.
