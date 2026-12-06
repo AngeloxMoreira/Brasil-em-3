@@ -14,7 +14,8 @@
  ],
  "caption_fix": {
   "SPLIT PEIMENT": "SPLIT PAYMENT",
-  "SPLITI PEIMENT": "SPLIT PAYMENT"
+  "SPLITI PEIMENT": "SPLIT PAYMENT",
+  "BRASIL EM TRÊS": "BRASIL EM 3"
  },
  "scenes": [
   {
@@ -43,7 +44,7 @@
   },
   {
    "type": "repercussao",
-   "voice": "E esse boato só troca o número. Já foi 28%, já foi 20% do Pix... agora é 20,95%.",
+   "voice": "E esse boato só troca o número, tá? Já foi 28%, já foi 20% do Pix... agora é 20,95%.",
    "params": {
     "header": "Quem checou",
     "items": [
@@ -96,7 +97,7 @@
   },
   {
    "type": "big_fact",
-   "voice": "E o Pix pro amigo? Cem reais mandados pra alguém chegam inteiros. Sem retenção nenhuma.",
+   "voice": "E o Pix pro amigo? Cem reais mandados pra alguém chegam inteiros, beleza? Sem retenção nenhuma.",
    "params": {
     "title": "Pix entre pessoas",
     "big_text": "R$ 100 = R$ 100",
@@ -111,7 +112,7 @@
   },
   {
    "type": "cards",
-   "voice": "E tem calendário. Em 2027 é opcional, só entre empresas, e cartão fica de fora. Obrigatório mesmo... só em 2033.",
+   "voice": "E tem calendário, né. Em 2027 é opcional, só entre empresas, e cartão fica de fora. Obrigatório mesmo... só em 2033.",
    "params": {
     "title": "O calendário real",
     "cards": [
@@ -160,8 +161,8 @@
    "legenda": false
   }
  ],
- "cta_ig": "Eu sou a Bia. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
- "cta_yt": "Eu sou a Bia. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
+ "cta_ig": "Esse foi o Brasil em três. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
  "post": {
   "tiktok_title": "Split payment confisca 20,95% do Pix? Verdade ou mentira #4",
   "tiktok": "Split payment vai confiscar 20,95% de cada compra no Pix ou no cartão? É mentira. O sistema da reforma tributária não cria imposto: só separa, na hora da venda, o imposto que já é devido. Em 2027 é opcional e só entre empresas, cartão fica de fora, e Pix entre pessoas não tem retenção. Fonte: Boatos.org, Lupa, Estadão Verifica e Receita Federal. #verdadeoumentira #splitpayment #pix #fakenews #brasilem3"
