@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-06_12h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Lei 15.270/2025 · Tupi · Tribuna do Paraná · Diário do Nordeste · Terra · InvestNews",
+ "keywords": [
+  "313",
+  "reais",
+  "zero",
+  "Imposto",
+  "Renda",
+  "5",
+  "mil",
+  "4",
+  "julho",
+  "livre",
+  "INSS",
+  "18",
+  "sexta",
+  "holerite"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Até 313 reais a mais no 13º. É o primeiro sem Imposto de Renda.",
+   "params": {
+    "top_text": "13º SEM IMPOSTO DE RENDA",
+    "big_text": "R$ 313",
+    "bottom_text": "A MAIS NUM 13º DE R$ 5 MIL",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Saiu em tudo que é jornal... e a diferença só aparece na segunda parcela.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Super Rádio Tupi",
+      "domain": "tupi.fm",
+      "date": "27/11",
+      "text": "O 13º deste ano é o primeiro sem Imposto de Renda…",
+      "cue": "jornal"
+     },
+     {
+      "source": "Tribuna do Paraná",
+      "domain": "tribunapr.com.br",
+      "date": "23/11",
+      "text": "Trabalhadores podem pagar menos IR no 13º salário em 2026",
+      "cue": "diferença"
+     },
+     {
+      "source": "Diário do Nordeste",
+      "domain": "diariodonordeste.verdesmares.com.br",
+      "date": "04/12",
+      "text": "Segunda parcela do 13º salário: veja quando será paga em dezembro de 2026",
+      "cue": "segunda"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Chuta: quanto o imposto levava num 13º de 5 mil?... Mais de 300 reais. Agora, zero.",
+   "params": {
+    "header": "13º de R$ 5 mil: imposto descontado",
+    "items": [
+     {
+      "label": "Regra antiga",
+      "value": 312.89,
+      "display": "R$ 313",
+      "color": "red",
+      "cue": "313"
+     },
+     {
+      "label": "2026",
+      "value": 0,
+      "display": "R$ 0",
+      "color": "green",
+      "cue": "zero"
+     }
+    ],
+    "max": 350
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Conta o valor do 13º: entrou em julho com 8 mil? Recebe 4 mil... e fica livre.",
+   "params": {
+    "name": "Fábio Nascimento",
+    "role": "empresário contábil · CEO do Grupo FN",
+    "initials": "FN",
+    "color": "yellow",
+    "quote": "…esse trabalhador não terá desconto de Imposto de Renda",
+    "source": "via Terra"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "O INSS continua descontando.",
+   "params": {
+    "src": "assets/fotos/jornada_carteira.jpg",
+    "credit": "Marcello Casal jr/Agência Brasil",
+    "text": "INSS segue no desconto",
+    "cue": "INSS"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "E a segunda parcela tem que cair até sexta, dia 18.",
+   "voice2": "Confere o holerite... e manda pra quem tá contando com esse dinheiro.",
+   "params": {
+    "title": "Segunda parcela",
+    "big_text": "ATÉ 18/12",
+    "sub_text": "SEXTA-FEIRA",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "sexta",
+    "text2": [
+     "Tá contando",
+     "com o *13º*?",
+     "*Confere o holerite*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "13º sem Imposto de Renda: até R$ 313 a mais pra quem recebe até R$ 5 mil.\nÉ o primeiro 13º com a nova isenção (Lei 15.270/2025). Num 13º de R$ 5 mil, o desconto de IR era de cerca de R$ 313; agora é zero. O que conta é o valor do 13º, não o salário. O INSS continua sendo descontado, e a segunda parcela tem que ser paga até sexta, 18/12 (o prazo legal, dia 20, cai num domingo).\nVocê já conferiu quanto vai cair? Manda pra quem tá contando com esse dinheiro.\nFonte: Lei 15.270/2025; InvestNews; Tribuna do Paraná; Tupi; Terra; Diário do Nordeste.\n#brasilem3 #noticias #13salario #impostoderenda #decimoterceiro",
+  "tiktok_title": "13º sem Imposto de Renda até R$ 5 mil: até R$ 313 a mais",
+  "tiktok": "Primeiro 13º com a isenção de IR para quem recebe até R$ 5 mil: num 13º de R$ 5 mil, o desconto era de cerca de R$ 313 e agora é zero. INSS continua. Segunda parcela até sexta, 18/12. Fonte: Lei 15.270/2025, InvestNews. #brasilem3 #noticias #13salario #impostoderenda",
+  "youtube_title": "13º salário sem Imposto de Renda até R$ 5 mil: 2ª parcela até 18/12 #shorts",
+  "youtube_desc": "O 13º salário de 2026 é o primeiro com a isenção de Imposto de Renda para quem recebe até R$ 5 mil (Lei 15.270/2025, em vigor desde janeiro). A redução também vale para o IR retido na fonte sobre o 13º: num 13º de R$ 5 mil, o imposto pela tabela seria de cerca de R$ 313 (R$ 312,89) e agora é zero. Entre R$ 5.000,01 e R$ 7.350 há redução parcial; acima disso, vale a tabela normal. O que conta é o valor do 13º: quem foi contratado em julho com salário de R$ 8 mil recebe 13º proporcional de R$ 4 mil, sem IR. O desconto do INSS continua. A segunda parcela deve ser paga até sexta-feira, 18 de dezembro, porque o prazo legal (dia 20) cai num domingo.\n\nFontes: InvestNews (21/10 e 30/11/2026); Tribuna do Paraná (23/11/2026); Super Rádio Tupi (27/11/2026); Terra (27/11/2026); Diário do Nordeste (04/12/2026).\n\n#brasilem3 #13salario #impostoderenda",
+  "youtube_tags": [
+   "13º salário",
+   "décimo terceiro",
+   "Imposto de Renda",
+   "isenção IR 5 mil",
+   "segunda parcela 13º",
+   "INSS",
+   "holerite",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
