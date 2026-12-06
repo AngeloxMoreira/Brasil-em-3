@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-06_09h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "CNN Brasil/Itatiaia · O Liberal · Estadão/Terra · O Sul (4–5/12/2026)",
+ "keywords": [
+  "Ajuste",
+  "fiscal",
+  "amanhã",
+  "sábado",
+  "Camilo",
+  "emendas",
+  "Previdência",
+  "dívida",
+  "saúde",
+  "educação",
+  "tempo",
+  "Orçamento",
+  "17"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Ajuste fiscal: Lula deu o aval à PEC... e o texto chega ao Senado amanhã.",
+   "params": {
+    "lines": [
+     "*Ajuste fiscal*",
+     "PEC chega ao",
+     "Senado *amanhã*"
+    ],
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... a decisão saiu no sábado. O relator deve ser Camilo Santana, do PT.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "O Liberal",
+      "domain": "oliberal.com",
+      "date": "05/12",
+      "text": "Lula aprova PEC de ajuste fiscal, que será apresentada na segunda-feira (7)",
+      "cue": "decisão"
+     },
+     {
+      "source": "Itatiaia",
+      "domain": "itatiaia.com.br",
+      "date": "05/12",
+      "text": "Lula dá aval à apresentação da PEC do ajuste fiscal…",
+      "cue": "sábado"
+     },
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "04/12",
+      "text": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado…",
+      "cue": "relator"
+     }
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Na mesa: menos emendas parlamentares... e travas em gastos da Previdência, se a dívida piorar.",
+   "params": {
+    "src": "assets/fotos/congresso_ajuste.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "cue": "emendas"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O governo diz que saúde, educação e benefícios sociais ficam de fora.",
+   "params": {
+    "name": "Governo federal",
+    "role": "Palácio do Planalto, em nota",
+    "initials": "GF",
+    "color": "blue",
+    "quote": "…sem reduzir direitos nem cortar benefícios sociais da população",
+    "source": "via Itatiaia"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Já a líder do PP no Senado, Tereza Cristina, cobra tempo pra analisar.",
+   "params": {
+    "name": "Tereza Cristina",
+    "role": "líder do PP no Senado · 03/12",
+    "initials": "TC",
+    "color": "yellow",
+    "quote": "Não podemos receber… uma PEC e simplesmente achar que está tudo certo e votar",
+    "source": "ao Estadão/Broadcast, via Terra"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O Planalto quer aprovar antes da votação do Orçamento, dia 17.",
+   "voice2": "Você acha que dá tempo?",
+   "params": {
+    "title": "A corrida",
+    "big_text": "17/12",
+    "sub_text": "VOTAÇÃO DO ORÇAMENTO 2027",
+    "color": "yellow",
+    "cue": "votação",
+    "sub_cue": "Orçamento",
+    "text2": [
+     "Dá tempo",
+     "até o *dia 17*?"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã tem mais.",
+ "cta_yt": "Eu sou a Bia. Amanhã tem mais.",
+ "post": {
+  "instagram": "Ajuste fiscal: a PEC autorizada por Lula chega ao Senado nesta segunda (7).\nO texto prevê corte nas emendas parlamentares e travas em gastos obrigatórios, como a Previdência, ligadas ao nível da dívida pública. O relator deve ser Camilo Santana (PT-CE), e Jaques Wagner (PT-BA) apresenta a proposta. Para valer, uma PEC precisa de 308 votos na Câmara e 49 no Senado, em dois turnos.\nO Planalto diz que saúde, educação e benefícios sociais ficam de fora. A líder do PP no Senado, Tereza Cristina, cobra tempo para analisar o texto. O governo quer aprovar antes da votação do Orçamento de 2027, marcada para 17/12.\nVocê acha que dá tempo?\nFonte: CNN Brasil/Itatiaia, O Liberal, Estadão/Terra, O Sul\n#brasilem3 #noticias #ajustefiscal #congresso #politica",
+  "tiktok_title": "Ajuste fiscal: PEC de Lula chega ao Senado nesta segunda",
+  "tiktok": "Ajuste fiscal: Lula deu aval à PEC, que chega ao Senado nesta segunda (7). Corte em emendas e travas em gastos como a Previdência; governo diz que saúde, educação e benefícios ficam de fora. Fonte: CNN Brasil/Itatiaia, O Liberal, Estadão/Terra. #brasilem3 #noticias #ajustefiscal #congresso #politica",
+  "youtube_title": "Ajuste fiscal: PEC de Lula chega ao Senado nesta segunda #shorts",
+  "youtube_desc": "Lula deu aval, no sábado (5/12/2026), à PEC da segunda etapa do ajuste fiscal, que será protocolada no Senado na segunda-feira (7). Segundo CNN Brasil e O Liberal, o texto prevê redução das emendas parlamentares, travas em gastos obrigatórios como os previdenciários (condicionadas ao nível da dívida pública) e mudanças nos precatórios. O relator deve ser Camilo Santana (PT-CE); Jaques Wagner (PT-BA) apresenta o texto. O Planalto descartou mudanças no crescimento dos recursos de saúde e educação e diz que a proposta não corta benefícios sociais. A líder do PP no Senado, Tereza Cristina, cobra tempo para analisar a proposta. O governo quer aprovar antes da votação do Orçamento de 2027, prevista para 17/12. Uma PEC precisa de 308 votos na Câmara e 49 no Senado, em dois turnos.\nFontes: CNN Brasil/Itatiaia, O Liberal, Estadão/Terra, O Sul. Foto: Rafa Neddermeyer/Agência Brasil.\n#brasilem3 #noticias #ajustefiscal #shorts",
+  "youtube_tags": [
+   "ajuste fiscal",
+   "PEC",
+   "Lula",
+   "Senado",
+   "emendas parlamentares",
+   "Orçamento 2027",
+   "notícias"
+  ]
+ }
+}
