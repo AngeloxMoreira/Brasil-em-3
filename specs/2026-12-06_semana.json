@@ -1,0 +1,14 @@
+{
+  "id": "2026-12-06_semana",
+  "periodo": "2 a 6 de dezembro",
+  "intro": "A semana teve Botafogo e Inter na Série B, PIB em queda e um boato desmentido. São seis assuntos.",
+  "outro": "Eu sou a Bia. Se inscreve pra receber os assuntos mais importantes do Brasil todo dia.",
+  "capitulos": [
+    {"video": "videos/2026-12-03_11h_instagram_tiktok.mp4", "titulo": "Botafogo e Inter rebaixados à Série B", "area": "esporte", "dado": "SÉRIE B", "cor": "red"},
+    {"video": "videos/2026-12-03_13h_instagram_tiktok.mp4", "titulo": "É falso o calote de 112 fazendas no Banco do Brasil", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "yellow"},
+    {"video": "videos/2026-12-02_18h_instagram_tiktok.mp4", "titulo": "PIB cai pela primeira vez desde 2021", "area": "economia", "dado": "-0,4%", "cor": "gold"},
+    {"video": "videos/2026-12-03_06h_instagram_tiktok.mp4", "titulo": "Indicação de Lula ao STF fica para 2027", "area": "política", "dado": "2027", "cor": "blue"},
+    {"video": "videos/2026-12-03_18h_instagram_tiktok.mp4", "titulo": "Limpeza revela autorretrato de Michelangelo", "area": "cultura", "dado": "SISTINA", "cor": "white"},
+    {"video": "videos/2026-12-05_12h_instagram_tiktok.mp4", "titulo": "Bolsa Família de dezembro sai para todos no dia 10", "area": "bolso", "dado": "10/12", "cor": "green"}
+  ]
+}
