@@ -263,5 +263,20 @@
   "metricool": {
    "tiktok": 456505354
   }
+ },
+ {
+  "data": "2026-12-06",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "urgente",
+  "area": "futebol",
+  "duracao": 38.9,
+  "publicado_as": "18:30",
+  "assunto": "Palmeiras é penta da Copa do Brasil: 2 a 1 no Grêmio na final única do Mané Garrincha (67.072 torcedores); gols de Flaco López (pênalti após VAR) e Arias, Wallace descontou; Weverton (Grêmio) diz que não foi pênalti; final vale R$ 78 mi ao campeão e R$ 34 mi ao vice; 5 títulos, só o Cruzeiro tem mais",
+  "spec": "specs/2026-12-06_18h.json",
+  "metricool": {
+   "instagram_tiktok": 456863418,
+   "youtube": 456863453
+  }
  }
 ]
