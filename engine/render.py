@@ -1004,6 +1004,9 @@ if __name__ == "__main__":
         for i, S in enumerate(TL.scenes):
             if S.dur > 5.5: print(f"AVISO: cena {i} ({S.type}) tem {S.dur:.1f}s — divida a fala em duas cenas (máx. ~5 s parada)")
         print(f"duração total: {TL.total:.1f}s")
+        md = TL.spec.get("min_dur") if hasattr(TL, "spec") else None
+        if md and TL.total < md:
+            print(f"AVISO: vídeo com {TL.total:.1f}s, abaixo do mínimo de {md}s deste spec (TikTok só remunera vídeos com mais de 1 minuto) — acrescente uma cena com informação nova, nunca silêncio")
         shots = [(0, 0.0)]  # primeiro quadro: precisa estar cheio e sem cabeçalho
         for i, S in enumerate(TL.scenes):
             shots += [(i, min(S.dur - .3, S.dur * .45)), (i, S.dur - .35)]

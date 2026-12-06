@@ -2,6 +2,10 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 06/12/2026 — v2.3: metas de monetização
+
+Situação em 06/12: YouTube 593 inscritos, TikTok 5 seguidores, Instagram 1 seguidor; TikTok ~105–175 views por vídeo, quase zero compartilhamentos; taxa de pulo do Instagram caiu de 78,6% para 53–61% nos vídeos v2. O dono pediu para organizar tudo para monetizar: vídeos só do TikTok (13h e 21h) passam de 1 minuto (o programa só paga vídeos com mais de 1 min), Edição do dia diária no YouTube para somar horas de vídeo longo, primeiro comentário com pergunta no Instagram, "seguir com motivo" em 1 de cada 3 vídeos e série numerada no Verdade ou mentira. Metas semanais no PRODUCAO.md.
+
 ## 03/12/2026 (fim da tarde) — v2.2: vídeo como reportagem
 
 O dono achou a v2.1 ainda robótica e pediu um vídeo interativo, com manchetes, veículos, fotos reais, sites e pessoas. Feito: cenas `repercussao` (2–4 manchetes reais), `quote` (fala real com nome e cargo, sem foto), `headline` com barra de navegador e endereço real, pausa interativa 3-2-1 no `true_false`, recado final na tela (`text2`). Voz mais expressiva (exaggeration 0,85, cfg 0,3, temperatura 0,85: variação de entonação 3,6 contra 3,2 semitons). A voz ainda usa como referência um trecho sintético de 7 s — trocar por uma gravação humana autorizada é o próximo grande ganho. Fotos de pessoas não entram.
