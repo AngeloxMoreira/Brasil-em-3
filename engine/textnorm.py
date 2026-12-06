@@ -63,5 +63,5 @@ def words_for_check(s):
     s = re.sub(r"\d[\d\.]*(?:,\d+)?", _num_words, s)
     s = _fem(s)
     w = plain(s).split()
-    alias = {"para": "pra", "esta": "ta", "estao": "tao", "alquimim": "alquimin", "alkemin": "alquimin", "alcmin": "alquimin", "alkmin": "alquimin", "alckmin": "alquimin", "alquemin": "alquimin"}
+    alias = {"penalty": "penalti", "areas": "arias", "para": "pra", "esta": "ta", "estao": "tao", "alquimim": "alquimin", "alkemin": "alquimin", "alcmin": "alquimin", "alkmin": "alquimin", "alckmin": "alquimin", "alquemin": "alquimin"}
     return [alias.get(x, x) for x in w]

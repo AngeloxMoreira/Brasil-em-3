@@ -1,0 +1,90 @@
+{
+ "id": "2026-12-06_18h",
+ "formato": "urgente",
+ "assunto": 3,
+ "fonte": "Gazeta Esportiva · Jovem Pan · CNN Brasil · Lance!/SBT News",
+ "keywords": ["Palmeiras", "penta", "67", "mil", "Flaco", "Arias", "Wallace", "VAR", "78", "milhões", "34", "cinco", "Cruzeiro"],
+ "caption_fix": {"GREMIO": "Grêmio", "gremio": "Grêmio", "Gremio": "Grêmio", "Lopez": "López", "lopez": "López"},
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Deu Palmeiras. É penta da Copa do Brasil.",
+   "legenda": false,
+   "params": {"lines": ["*PALMEIRAS*", "É PENTA DA", "COPA DO BRASIL"], "icon": "check", "icon_color": "yellow"}
+  },
+  {
+   "type": "photo",
+   "voice": "Dois a um no Grêmio... na primeira final em jogo único, com 67 mil pessoas em Brasília.",
+   "params": {
+    "src": "assets/fotos/mane_garrincha_vazio.jpg",
+    "credit": "Marcello Casal Jr./Agência Brasil",
+    "text": "Mané Garrincha · 2 x 1",
+    "cue": "Brasília"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Gols do Flaco López, de pênalti, e do Arias. O Grêmio ainda diminuiu no segundo tempo.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {"source": "Gazeta Esportiva", "domain": "gazetaesportiva.com", "date": "06/12", "text": "Palmeiras vence o Grêmio e conquista o penta da Copa do Brasil", "cue": "Flaco"},
+     {"source": "Jovem Pan", "domain": "jovempan.com.br", "date": "06/12", "text": "Palmeiras vence o Grêmio e conquista o pentacampeonato da Copa do Brasil", "cue": "Arias"}
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Aí que tá: o pênalti saiu depois do VAR... e o goleiro do Grêmio reclamou.",
+   "legenda": false,
+   "params": {
+    "name": "Weverton",
+    "role": "goleiro do Grêmio · no intervalo, à Ge TV",
+    "initials": "W",
+    "color": "blue",
+    "quote": "Então acho que não foi pênalti",
+    "source": "via CNN Brasil"
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Só a final vale 78 milhões pro campeão. O vice leva 34.",
+   "params": {
+    "header": "SÓ A FINAL VALE",
+    "max": 100,
+    "items": [
+     {"label": "CAMPEÃO", "value": 78, "display": "R$ 78 MI", "color": "green", "cue": "78"},
+     {"label": "VICE", "value": 34, "display": "R$ 34 MI", "color": "red", "cue": "34"}
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Detalhe: são cinco títulos agora. Só o Cruzeiro tem mais.",
+   "voice2": "E aí... quem foi o melhor em campo?",
+   "legenda": false,
+   "params": {
+    "title": "COPA DO BRASIL",
+    "big_text": "5 TÍTULOS",
+    "sub_text": "SÓ O CRUZEIRO TEM MAIS",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "cinco",
+    "sub_cue": "Cruzeiro",
+    "text2": ["Quem foi o", "*melhor em campo?*"]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Palmeiras é penta da Copa do Brasil 🏆\n2 a 1 no Grêmio, na primeira final em jogo único, com 67.072 torcedores no Mané Garrincha (Gazeta Esportiva/Jovem Pan). Gols de Flaco López, de pênalti marcado após o VAR, e Arias; Wallace descontou. Weverton, do Grêmio, disse que não foi pênalti (CNN Brasil).\nQuem foi o melhor em campo?\nFonte: Gazeta Esportiva, Jovem Pan, CNN Brasil, Lance!.\n#brasilem3 #noticias #copadobrasil #palmeiras #gremio",
+  "instagram_first_comment": "Quem foi o melhor em campo na final? ⚽",
+  "tiktok_title": "Palmeiras é penta da Copa do Brasil: 2 a 1 no Grêmio",
+  "tiktok": "Palmeiras vence o Grêmio por 2 a 1 em Brasília e chega ao 5º título da Copa do Brasil; só o Cruzeiro tem mais. Fonte: Gazeta Esportiva, Jovem Pan. #brasilem3 #copadobrasil #palmeiras #gremio",
+  "youtube_title": "Palmeiras é penta da Copa do Brasil: 2 a 1 no Grêmio #shorts",
+  "youtube_desc": "O Palmeiras venceu o Grêmio por 2 a 1 neste domingo (06/12), no Mané Garrincha, em Brasília, na primeira final da Copa do Brasil em jogo único, diante de 67.072 torcedores. Flaco López, de pênalti marcado após revisão do VAR, e Jhon Arias marcaram; Wallace descontou no segundo tempo. Weverton, goleiro do Grêmio, disse à Ge TV que não foi pênalti. É o quinto título do Palmeiras, que iguala Grêmio e Flamengo; só o Cruzeiro, com seis, tem mais. Só a final vale R$ 78 milhões ao campeão e R$ 34 milhões ao vice.\n\nFontes: Gazeta Esportiva (06/12), Jovem Pan (06/12), CNN Brasil (06/12), Lance! e SBT News (premiação). Foto: Marcello Casal Jr./Agência Brasil.\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #copadobrasil #palmeiras #gremio #shorts",
+  "youtube_tags": ["copa do brasil", "palmeiras", "grêmio", "final copa do brasil 2026", "palmeiras penta", "mané garrincha", "brasil em 3"]
+ }
+}
