@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-06_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org · Lupa · Estadão Verifica · Receita Federal",
+ "keywords": [
+  "Mentira",
+  "20,95%",
+  "28%",
+  "Receita",
+  "2027",
+  "2033",
+  "inteiros"
+ ],
+ "caption_fix": {
+  "SPLIT PEIMENT": "SPLIT PAYMENT",
+  "SPLITI PEIMENT": "SPLIT PAYMENT"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Vão confiscar 20,95% de cada compra no Pix?",
+   "params": {
+    "lines": [
+     "Vão *confiscar*",
+     "*20,95%* de cada",
+     "compra no *Pix*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... o vídeo diz até que, em 41 compras, cem reais viram zero. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Split payment vai tirar 20,95% de cada compra paga no Pix, no crédito ou no débito",
+    "who": "vídeo que viralizou nas redes",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "E esse boato só troca o número. Já foi 28%, já foi 20% do Pix... agora é 20,95%.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "05/12",
+      "text": "É falso que governo vai confiscar 20,95% de cada compra com split payment",
+      "cue": "troca"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "13/11",
+      "text": "É falso que split payment irá tributar o Pix",
+      "cue": "28"
+     },
+     {
+      "source": "Estadão Verifica",
+      "domain": "terra.com.br",
+      "date": "19/08",
+      "text": "Não se deixe enganar: 'split payment' não é novo imposto…",
+      "cue": "agora"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na nota oficial sobre o Pix, a Receita Federal é clara: não há tributação, nem monitoramento.",
+   "params": {
+    "name": "Receita Federal",
+    "role": "nota oficial sobre fake news do Pix · atualizada em 28/10",
+    "initials": "RF",
+    "color": "blue",
+    "quote": "…não há tributação, nem monitoramento de movimentações financeiras via PIX",
+    "source": "via gov.br/receitafederal"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Aí que tá: isso não é imposto novo. Só separa, na hora da venda, o imposto que a loja já paga.",
+   "params": {
+    "src": "assets/fotos/pix_pagamento.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil",
+    "text": "Não é imposto novo",
+    "cue": "novo"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o Pix pro amigo? Cem reais mandados pra alguém chegam inteiros. Sem retenção nenhuma.",
+   "params": {
+    "title": "Pix entre pessoas",
+    "big_text": "R$ 100 = R$ 100",
+    "sub_text": "SEM RETENÇÃO",
+    "color": "green",
+    "icon": "check",
+    "icon_color": "green",
+    "cue": "inteiros",
+    "sub_cue": "retenção"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "E tem calendário. Em 2027 é opcional, só entre empresas, e cartão fica de fora. Obrigatório mesmo... só em 2033.",
+   "params": {
+    "title": "O calendário real",
+    "cards": [
+     {
+      "big": "2027",
+      "small": "OPCIONAL, SÓ ENTRE EMPRESAS",
+      "color": "yellow",
+      "cue": "2027"
+     },
+     {
+      "big": "CARTÃO",
+      "small": "FORA DA 1ª ETAPA",
+      "color": "blue",
+      "cue": "cartão"
+     },
+     {
+      "big": "2033",
+      "small": "OBRIGATÓRIO",
+      "color": "red",
+      "cue": "2033"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desconfia de vídeo que manda sacar dinheiro vivo e não mostra a lei. Pesquisa o nome da medida junto com checagem.",
+   "voice2": "Se esse vídeo caiu no grupo da família... devolve com esse aqui.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "CADÊ A LEI?",
+    "sub_text": "PESQUISE: NOME DA MEDIDA + CHECAGEM",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "yellow",
+    "cue": "lei",
+    "sub_cue": "Pesquisa",
+    "text2": [
+     "Caiu no grupo",
+     "da família?",
+     "*Devolve com*",
+     "*esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Eu sou a Bia. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
+ "cta_yt": "Eu sou a Bia. Amanhã, à uma da tarde, tem outro Verdade ou mentira.",
+ "post": {
+  "tiktok_title": "Split payment confisca 20,95% do Pix? Verdade ou mentira #4",
+  "tiktok": "Split payment vai confiscar 20,95% de cada compra no Pix ou no cartão? É mentira. O sistema da reforma tributária não cria imposto: só separa, na hora da venda, o imposto que já é devido. Em 2027 é opcional e só entre empresas, cartão fica de fora, e Pix entre pessoas não tem retenção. Fonte: Boatos.org, Lupa, Estadão Verifica e Receita Federal. #verdadeoumentira #splitpayment #pix #fakenews #brasilem3"
+ }
+}
