@@ -237,5 +237,18 @@
   "metricool": {
    "youtube": 456272488
   }
+ },
+ {
+  "data": "2026-12-06",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/imposto",
+  "assunto": "13º sem Imposto de Renda para quem recebe até R$ 5 mil (primeiro ano da Lei 15.270/2025): num 13º de R$ 5 mil o IR era de ~R$ 313 e agora é zero; conta o valor do 13º; INSS continua; 2ª parcela até sexta, 18/12 (dia 20 cai no domingo)",
+  "spec": "specs/2026-12-06_12h.json",
+  "metricool": {
+   "instagram_tiktok": 456386225,
+   "youtube": 456386247
+  }
  }
 ]
