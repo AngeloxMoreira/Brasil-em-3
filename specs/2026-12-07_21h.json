@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-07_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Agência Senado · INCC/Gasa · Agência Brasil · CBF · Gazeta Esportiva · Bahia Notícias",
+ "keywords": [
+  "30%",
+  "100",
+  "bilhões",
+  "saúde",
+  "educação",
+  "dez",
+  "Pix",
+  "banco",
+  "29",
+  "pênaltis",
+  "quatro",
+  "juros",
+  "13,75%",
+  "quarta"
+ ],
+ "caption_fix": {
+  "Selique": "Selic",
+  "selique": "Selic",
+  "Celic": "Selic",
+  "celic": "Selic",
+  "PIX": "Pix",
+  "penaltes": "pênaltis",
+  "CELIC": "Selic"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o governo levou pro Senado o pacote de ajuste fiscal. Corta 30% das emendas dos parlamentares e dos gastos de custeio... saúde e educação ficam de fora. Na prática, o governo calcula economizar uns 100 bilhões por ano, só que ainda precisa passar no Congresso.",
+   "params": {
+    "items": [
+     {
+      "title": "Pacote fiscal",
+      "big": "-30%",
+      "line": "Emendas e custeio; saúde e educação fora",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Golpe digital",
+      "big": "1 EM 10",
+      "line": "Já perdeu dinheiro; avise o banco na hora",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Seleção Sub-17",
+      "big": "29 x 3",
+      "line": "Chutes... e deu Itália nos pênaltis",
+      "color": "green",
+      "cue": "futebol"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo, olha esse número: um em cada dez adultos já perdeu dinheiro com golpe digital. Caiu no golpe do Pix? Avisa o banco na hora e pede a devolução, tá? E no futebol... a Seleção Sub-17 chutou 29 vezes contra três da Itália e caiu nos pênaltis. O goleiro pegou três. Aí que tá: o Brasil errou quatro."
+  },
+  {
+   "type": "headline",
+   "voice": "E o mercado reagiu: o dólar fechou em queda, a 5,69... só que a Bolsa caiu quase 1%, puxada pelas ações dos bancos.",
+   "params": {
+    "source": "Dourados News (via g1)",
+    "text": "Dólar reduz queda e fecha a R$ 5,69 após pacote fiscal; Ibovespa cai",
+    "url": "douradosnews.com.br/noticias/economia/2026/12/07/dolar-reduz-queda-e-fecha-a-r-569-apos-pacote-fiscal-ibovespa-cai.html",
+    "date": "07/12/2026",
+    "mark": "R$ 5,69 Ibovespa cai",
+    "cue": "mercado"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O Banco Central começa a reunião que decide os juros.",
+   "voice2": "A Selic tá em 13,75%... e a decisão sai na quarta à noite. Juro alto pesa no cartão e no financiamento.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "COPOM",
+    "sub_text": "SELIC EM 13,75%",
+    "color": "gold",
+    "icon": "chart_up",
+    "icon_color": "white",
+    "cue": "Banco",
+    "text2": [
+     "DECISÃO NA",
+     "QUARTA À NOITE"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Manda o número aqui embaixo.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "MANDA O NÚMERO",
+    "options": [
+     {
+      "label": "Pacote fiscal",
+      "color": "blue"
+     },
+     {
+      "label": "Golpe digital",
+      "color": "yellow"
+     },
+     {
+      "label": "Seleção Sub-17",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "post": {
+  "tiktok_title": "O dia em 3: pacote fiscal, golpe digital e Seleção Sub-17",
+  "tiktok": "Os 3 assuntos de 7/12: governo leva ao Senado PEC do ajuste fiscal com corte de 30% em emendas e custeio (saúde e educação fora) e estimativa de R$ 100 bi por ano (dólar fechou em queda a R$ 5,69, Ibovespa -0,83%); 1 em cada 10 adultos já perdeu dinheiro com golpe digital — caiu no golpe do Pix, avise o banco e peça a devolução (MED); Seleção Sub-17 chuta 29 x 3 e cai para a Itália nos pênaltis. Amanhã começa o Copom (Selic em 13,75%, decisão na quarta). Fontes: Agência Senado, INCC/Gasa, Agência Brasil, CBF, Gazeta Esportiva. #brasilem3 #noticias #resumododia #golpedopix #selecaosub17"
+ }
+}

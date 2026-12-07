@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-07_carrossel",
+ "data": "SEG · 07/12/2026",
+ "items": [
+  {
+   "area": "Contas públicas",
+   "titulo": "Pacote fiscal chega ao Senado",
+   "big": "-30%",
+   "linhas": [
+    "Corte de 30% em emendas e no custeio; saúde e educação ficam de fora",
+    "Governo estima economizar R$ 100 bi por ano; ainda depende do Congresso"
+   ],
+   "fonte": "Agência Senado · 07/12",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Golpe já pegou 1 em 10",
+   "big": "1 EM 10",
+   "linhas": [
+    "Cerca de 16,5 milhões de adultos já perderam dinheiro com golpe",
+    "Caiu no golpe do Pix? Avise o banco na hora e peça a devolução (MED)"
+   ],
+   "fonte": "INCC/Gasa · Agência Brasil",
+   "cor": "yellow",
+   "icon": "alert"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Seleção Sub-17 cai nos pênaltis",
+   "big": "29 x 3",
+   "linhas": [
+    "Brasil chutou 29 vezes contra 3 e empatou em 0 a 0 com a Itália",
+    "Perdeu por 3 a 2 nos pênaltis e está fora do Mundial no Catar"
+   ],
+   "fonte": "CBF · Gazeta Esportiva",
+   "cor": "green",
+   "icon": "alert"
+  }
+ ]
+}
