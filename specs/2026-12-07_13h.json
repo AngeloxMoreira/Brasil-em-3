@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-07_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org · Brasil em Folhas · DOL · Lab J PUCRS · Lei 14.843/2024",
+ "keywords": [
+  "Mentira",
+  "50",
+  "18",
+  "2024",
+  "estudar",
+  "5.562",
+  "juiz"
+ ],
+ "caption_fix": {
+  "BOATOS PONTO ORG": "BOATOS.ORG",
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "50 mil presos soltos até o dia 18?",
+   "params": {
+    "lines": [
+     "*50 mil presos*",
+     "soltos até",
+     "o *dia 18*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Essa mensagem tá rodando forte no zap. Diz que é a última saidinha... e que muitos nem voltam. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "50 mil presos vão sair até 18 de dezembro, na última saidinha, e muitos não voltam",
+    "who": "mensagem que viralizou no WhatsApp e no Facebook",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "E não é de hoje, tá? A mesma mensagem roda desde 2024... só trocam a data.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Brasil em Folhas",
+      "domain": "brasilemfolhas.com.br",
+      "date": "02/12",
+      "text": "Mensagem sobre saída de 50 mil presos em dezembro é falsa",
+      "cue": "hoje"
+     },
+     {
+      "source": "DOL",
+      "domain": "dol.com.br",
+      "date": "02/12",
+      "text": "Mensagem sobre 50 mil presos na saidinha é falsa e circula desde 2024",
+      "cue": "2024"
+     },
+     {
+      "source": "Lab J · PUCRS",
+      "domain": "labjornalismo.pucrs.br",
+      "date": "11/12/2025",
+      "text": "Mensagem que anuncia a saída de 50 mil presos no fim do ano é falsa…",
+      "cue": "trocam"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Boatos ponto org checou ontem: não existe data única pro país. E o tal aviso dos delegados? Não diz onde, nem quando.",
+   "params": {
+    "name": "Boatos.org",
+    "role": "conclusão da checagem · 06/12",
+    "initials": "BO",
+    "color": "blue",
+    "quote": "É falso que 50 mil presos serão liberados em todo o Brasil…",
+    "source": "via boatos.org"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Aí que tá... desde abril de 2024, uma lei acabou com a saída pra visitar a família.",
+   "params": {
+    "src": "assets/fotos/planalto_fachada.jpg",
+    "credit": "Antonio Cruz/Agência Brasil",
+    "text": "Lei de 2024: fim da visita à família",
+    "cue": "lei"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "O que sobrou? Saída pra estudar, no semiaberto, com ordem do juiz. Crime violento tá fora. E, pro STJ, crime de antes da lei segue a regra antiga.",
+   "params": {
+    "title": "Como é hoje",
+    "cards": [
+     {
+      "big": "ESTUDO",
+      "small": "SEMIABERTO + JUIZ",
+      "color": "yellow",
+      "cue": "estudar"
+     },
+     {
+      "big": "VIOLENTO",
+      "small": "FICA FORA",
+      "color": "red",
+      "cue": "violento"
+     },
+     {
+      "big": "ANTES DE 2024",
+      "small": "REGRA ANTIGA",
+      "color": "blue",
+      "cue": "antiga"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o número de verdade? No Rio Grande do Sul, foram 5.562 saídas no primeiro semestre de 2025. E o mesmo preso conta mais de uma vez.",
+   "params": {
+    "title": "Caso real · RS",
+    "big_text": "5.562",
+    "sub_text": "SAÍDAS EM 6 MESES · 1º SEM. 2025",
+    "color": "yellow",
+    "icon": "chart_up",
+    "icon_color": "yellow",
+    "cue": "5.562",
+    "sub_cue": "semestre"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Número redondo, sem estado, sem data e sem nome de quem falou... desconfia.",
+   "voice2": "Mandaram no grupo do condomínio? Responde com esse vídeo... antes do dia 18.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "QUEM FALOU?",
+    "sub_text": "SEM ESTADO, DATA E NOME = DESCONFIE",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "yellow",
+    "cue": "redondo",
+    "sub_cue": "estado",
+    "text2": [
+     "Mandaram no grupo",
+     "do condomínio?",
+     "*Responde com*",
+     "*esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Saidinha de 50 mil presos até 18/12? Verdade ou mentira #5",
+  "tiktok": "Saidinha de 50 mil presos até 18 de dezembro? É mentira. A mensagem que roda no WhatsApp circula desde 2024 e só troca a data. Não existe saída nacional numa data única: quem autoriza é o juiz, caso a caso. E a lei de 2024 acabou com a saída para visitar a família; sobrou a saída para estudar, no semiaberto. Fonte: Boatos.org, Brasil em Folhas, DOL e Lab J PUCRS. #verdadeoumentira #saidinha #fakenews #brasilem3"
+ }
+}
