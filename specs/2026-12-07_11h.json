@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-07_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "INCC/Gasa · Agência Brasil · IstoÉ · Consumidor Moderno (4/12/2026)",
+ "keywords": [
+  "Golpe",
+  "dez",
+  "milhões",
+  "58",
+  "bilhões",
+  "1.287",
+  "296",
+  "salário",
+  "81%",
+  "banco",
+  "hora"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Um em cada dez adultos no Brasil já perdeu dinheiro com golpe digital.",
+   "params": {
+    "top_text": "GOLPE DIGITAL",
+    "big_text": "1 EM 10",
+    "bottom_text": "ADULTOS JÁ PERDEU DINHEIRO",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "O estudo saiu na sexta: os golpes podem custar até 58 bilhões à economia.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "04/12",
+      "text": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+      "cue": "estudo"
+     },
+     {
+      "source": "IstoÉ",
+      "domain": "istoe.com.br",
+      "date": "04/12",
+      "text": "Crimes digitais podem custar R$ 57,8 bilhões à economia brasileira, diz estudo",
+      "cue": "golpes"
+     },
+     {
+      "source": "Consumidor Moderno",
+      "domain": "consumidormoderno.com.br",
+      "date": "04/12",
+      "text": "O custo do cibercrime: golpes podem tirar até R$ 57,8 bilhões do PIB",
+      "cue": "58"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Na média, cada vítima perdeu 1.287 reais... metade, menos de 300.",
+   "params": {
+    "header": "Quanto cada vítima perdeu",
+    "items": [
+     {
+      "label": "Na média",
+      "value": 1287,
+      "display": "R$ 1.287",
+      "color": "red",
+      "cue": "média"
+     },
+     {
+      "label": "Metade perdeu até",
+      "value": 296,
+      "display": "R$ 296",
+      "color": "yellow",
+      "cue": "Metade"
+     }
+    ],
+    "max": 1400
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Parece pouco? Pra quem ganha um mínimo, faz falta na comida.",
+   "params": {
+    "name": "Renata Salvini",
+    "role": "diretora da Gasa no Brasil · 04/12",
+    "initials": "RS",
+    "color": "yellow",
+    "quote": "…perder R$ 300 representa não ter dinheiro para comprar comida",
+    "source": "à Agência Brasil"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "E 81% já sofreram tentativa de golpe.",
+   "params": {
+    "src": "assets/fotos/golpe_celular.jpg",
+    "credit": "Joedson Alves/Agência Brasil",
+    "text": "81% já sofreram tentativa",
+    "cue": "81%"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Caiu no golpe pelo Pix? Avisa o banco na hora e pede a devolução.",
+   "voice2": "Manda pra quem vive recebendo mensagem estranha.",
+   "params": {
+    "title": "Caiu no golpe do Pix?",
+    "big_text": "AVISA O BANCO",
+    "sub_text": "NA HORA · PEDE A DEVOLUÇÃO",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "banco",
+    "sub_cue": "devolução",
+    "text2": [
+     "Manda pra quem",
+     "vive recebendo",
+     "*mensagem estranha*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Golpe digital: 1 em cada 10 adultos no Brasil já perdeu dinheiro.\nSão cerca de 16,5 milhões de pessoas, segundo estudo do INCC com a Gasa divulgado na sexta (4/12). A perda média foi de R$ 1.287, e metade das vítimas perdeu até R$ 296. 81% dos adultos já sofreram tentativa de golpe. Somando empresas e consumidores, o estudo estima que o cibercrime pode tirar até R$ 57,8 bilhões do PIB (estimativa, não dado oficial).\nCaiu no golpe pelo Pix? Avise o banco na hora e peça a devolução pelo MED (Mecanismo Especial de Devolução). Registre também o boletim de ocorrência.\nJá tentaram te aplicar algum golpe?\nFonte: INCC/Gasa, via Agência Brasil, IstoÉ e Consumidor Moderno\n#brasilem3 #noticias #golpe #pix #cibercrime",
+  "tiktok_title": "Golpe digital: 1 em cada 10 adultos já perdeu dinheiro",
+  "tiktok": "Golpe digital: 16,5 milhões de brasileiros já perderam dinheiro, média de R$ 1.287 por vítima. Caiu no golpe do Pix? Avise o banco na hora e peça a devolução (MED). Fonte: INCC/Gasa via Agência Brasil. #brasilem3 #noticias #golpe #pix #cibercrime",
+  "youtube_title": "Golpe digital: 1 em cada 10 adultos já perdeu dinheiro #shorts",
+  "youtube_desc": "Golpe digital: 1 em cada 10 adultos no Brasil (cerca de 16,5 milhões de pessoas) já perdeu dinheiro com golpes, segundo o estudo \"Cibercrime no Brasil: do golpe ao impacto na economia\", do Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC), com a Global Anti-Scam Alliance (Gasa), divulgado em 4/12/2026. A pesquisa com 1.170 adultos (Opinium/Gasa) mostra perda média de R$ 1.287 e mediana de R$ 296; 81% já sofreram tentativa de golpe. Os golpes reduziram o consumo em R$ 16,2 bilhões em 12 meses, e o estudo estima perdas de até R$ 57,8 bilhões no PIB (estimativa dos pesquisadores, não dado oficial). \"Para quem está ganhando um salário mínimo, perder R$ 300 representa não ter dinheiro para comprar comida\", disse Renata Salvini, diretora do capítulo brasileiro da Gasa, à Agência Brasil.\nCaiu no golpe pelo Pix? Avise o banco na hora e peça a devolução pelo MED (Mecanismo Especial de Devolução).\nFontes: Agência Brasil, IstoÉ, Consumidor Moderno. Foto: Joedson Alves/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #golpe #shorts",
+  "youtube_tags": [
+   "golpe digital",
+   "golpe do Pix",
+   "cibercrime",
+   "INCC",
+   "segurança digital",
+   "notícias"
+  ],
+  "first_comment": "Já tentaram te aplicar algum golpe? Conta como foi 👇"
+ }
+}
