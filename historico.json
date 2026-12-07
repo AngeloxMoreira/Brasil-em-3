@@ -305,5 +305,19 @@
   "metricool": {
    "tiktok": 457910094
   }
+ },
+ {
+  "data": "2026-12-07",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "numero",
+  "area": "futebol",
+  "duracao": 38.2,
+  "assunto": "Seleção Sub-17 eliminada pela Itália nas quartas do Mundial (Doha): 0 a 0 e 3 a 2 nos pênaltis; Brasil chegou a 29 finalizações contra 3 (CBF); Werneck pegou três pênaltis, mas a Seleção desperdiçou quatro; vinha de 5 vitórias e 1 gol sofrido; 2º ano seguido que a Itália vence o Brasil nos pênaltis no Mundial Sub-17; Itália x França na semi, quinta (10)",
+  "spec": "specs/2026-12-07_18h.json",
+  "metricool": {
+   "instagram_tiktok": 458290425,
+   "youtube": 458290454
+  }
  }
 ]
