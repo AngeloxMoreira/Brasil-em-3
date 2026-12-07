@@ -2,6 +2,14 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 07/12/2026 — relatório da semana 1 (02 a 06/12)
+
+Números: TikTok 2.563 views em 19 vídeos (média 135, todos entre 43 e 208), 1 compartilhamento na semana; Instagram 311 views em 13 Reels; seguidores TikTok 5, Instagram 1, YouTube 593. Melhor vídeo: Botafogo e Inter na Série B (397 views somando as 3 redes). Melhor TikTok e único compartilhamento: Bolsa Família em 10/12 (208). Relatório: https://claude.ai/artifact/Vu44Z7tVnj2eRRdp6L8tVs
+
+1. **Instagram não entrega política nem lei.** 5 Reels tiveram 0 views (STF, PEC da Segurança, Escala 6x1, Ajuste fiscal, 13º sem IR) e Dosimetria/Bolsa Família tiveram 5 e 1; futebol teve média de 71. Provável limite do Instagram a conteúdo político de contas que a pessoa não segue. A partir de agora: o vídeo continua igual e neutro, mas **a legenda do Instagram** abre pelo efeito prático ("o que muda pra você") e **não usa** #politica, #stf, #lula, #congresso nem nome de partido. No 11h/12h de bolso, em empate no teste do amigo, prefira o assunto que não depende de lei nova (preço, golpe, saúde, consumidor, prazo).
+2. **Fim com destinatário concreto.** O único compartilhamento da semana veio do vídeo que dizia para quem mandar e por quê ("conhece alguém que recebia só no dia 14?"). Em todo vídeo principal, a última fala nomeia quem deve receber o vídeo e o motivo, com data ou valor. Proibido o genérico "manda pra alguém".
+3. **Primeira tela = nome conhecido + fato.** A taxa de pulo do Instagram voltou para 71–80% em 05–06/12 e o tempo médio do futebol caiu de 14,9 s para 5,0 s. Primeira tela e primeira fala com o nome que a pessoa reconhece (clube, jogador, benefício) e o resultado ou número, em até 8 palavras; nenhum contexto antes do fato. Em futebol: o placar ou a decisão.
+
 ## 06/12/2026 (tarde) — teste do futebol
 
 Futebol liderou o Instagram na primeira semana (3 Reels mais vistos), empate no TikTok. Teste aprovado pelo dono de 06/12 a 20/12: 18h com futebol primeiro quando houver assunto forte, 1 item de esporte no "O dia em 3". Tom de notícia, sem torcer por time. Conclusão no relatório de 21/12.

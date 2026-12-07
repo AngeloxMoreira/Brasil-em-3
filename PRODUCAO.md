@@ -34,6 +34,8 @@ O objetivo do canal é entrar nos programas de pagamento das três plataformas. 
 | TikTok | Programa de recompensas | 18+, **conta pessoal**, 10 mil seguidores, 100 mil views nos últimos 30 dias; só pagam vídeos originais **com mais de 1 minuto** e 1.000+ views no Para Você | 5 seguidores ❌ |
 | Instagram | Presentes nos Reels / Assinaturas | 500 seguidores (Presentes) / 10 mil (Assinaturas); não paga por visualização | 1 seguidor ❌ |
 
+Atualização de 07/12/2026: a partir de 01/02/2027, a receita de anúncios dos Shorts só vale para canais com 10 mi de views de Shorts em 90 dias (quem fica abaixo continua no programa e ganha com vídeos longos); o nível de fãs não muda. Fonte: [YouTube Blog, 10/08/2026](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/). Por isso as horas de vídeo longo (Edição do dia e A semana em 3) pesam ainda mais.
+
 Horas assistidas no feed dos Shorts **não** contam para as horas do YouTube: só vídeos longos (Edição do dia e A semana em 3).
 
 **Metas semanais (o relatório compara toda segunda)**
