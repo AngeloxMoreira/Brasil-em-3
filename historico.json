@@ -319,5 +319,39 @@
    "instagram_tiktok": 458290425,
    "youtube": 458290454
   }
+ },
+ {
+  "data": "2026-12-07",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 69.4,
+  "assunto": "O dia em 3: PEC do ajuste fiscal chega ao Senado (corte de 30% em emendas e custeio, saúde e educação fora, governo estima R$ 100 bi/ano; dólar R$ 5,69, Ibovespa -0,83%) — no lugar do 06h, que não saiu; golpe digital já pegou 1 em cada 10 adultos; Seleção Sub-17 chuta 29 x 3 e cai para a Itália nos pênaltis; amanhã começa o Copom (Selic 13,75%, decisão quarta)",
+  "spec": "specs/2026-12-07_21h.json",
+  "carrossel": "specs/2026-12-07_carrossel.json",
+  "metricool": {
+   "tiktok": 458587788,
+   "instagram_carrossel": 458587813
+  }
+ },
+ {
+  "data": "2026-12-07",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 07/12: golpe digital (11h), verdade ou mentira #5 da saidinha (13h), Seleção Sub-17 eliminada (18h); 06h não foi produzido",
+  "duracao": 155.6,
+  "spec": "specs/2026-12-07_edicao.json",
+  "video": "videos/semana/2026-12-07_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-07_11h",
+   "2026-12-07_13h",
+   "2026-12-07_18h"
+  ],
+  "metricool": {
+   "youtube": 458597280
+  }
  }
 ]
