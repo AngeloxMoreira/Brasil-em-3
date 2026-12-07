@@ -34,15 +34,17 @@ def wrap(text, size, maxw):
     if cur: lines.append(cur)
     return lines
 
+MARCA = {"sub": "A semana em 3", "t1": "A SEMANA", "t2": "EM 3"}  # Edição do dia: spec "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"}
+
 def brand(c):
     c.alpha_composite(R.logo_disc(110), (80, 60))
     place(c, txt("BRASIL EM 3", F_BLACK, 46, WHITE), 210, 100, anchor="l")
-    place(c, txt("A semana em 3", F_MED, 30, SOFT), 211, 145, anchor="l")
+    place(c, txt(MARCA["sub"], F_MED, 30, SOFT), 211, 145, anchor="l")
 
 def card_intro(spec):
     c = bg(); brand(c)
-    place(c, txt("A SEMANA", F_BLACK, 150, WHITE), HW / 2, 360)
-    place(c, txt("EM 3", F_BLACK, 190, YEL, stroke=8, scol=NAVY_D), HW / 2, 540)
+    place(c, txt(MARCA["t1"], F_BLACK, 150, WHITE), HW / 2, 360)
+    place(c, txt(MARCA["t2"], F_BLACK, 190, YEL, stroke=8, scol=NAVY_D), HW / 2, 540)
     place(c, stamp(spec["periodo"].upper(), 48, WHITE, NAVY_D, padx=34, pady=14), HW / 2, 720)
     caps = spec["capitulos"]
     place(c, fit_txt("  ·  ".join(f"{i + 1}. {ch.get('area', '').upper()}" for i, ch in enumerate(caps)), F_BOLD, 38, SOFT, 1700), HW / 2, 860)
@@ -92,12 +94,14 @@ def enc_chapter(png, video, out):
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", out], check=True)
 
 def main(spec_path):
-    spec = json.load(open(spec_path)); sid = spec["id"]; od = os.path.join(R.ROOT, "out", sid); os.makedirs(od, exist_ok=True)
+    spec = json.load(open(spec_path)); sid = spec["id"]; MARCA.update(spec.get("marca", {})); od = os.path.join(R.ROOT, "out", sid); os.makedirs(od, exist_ok=True)
     vozdir = f"{od}/voz"
     if not (os.path.exists(f"{vozdir}/intro.wav") and os.path.exists(f"{vozdir}/outro.wav")):
         import voice
         rep = voice.gen_lines([("intro", spec["intro"]), ("outro", spec["outro"])], vozdir)
         json.dump(rep, open(f"{vozdir}/voz.json", "w"), ensure_ascii=False, indent=1)
+        bad = {k: v["ratio"] for k, v in rep.items() if v["ratio"] < 0.8}
+        print("VOZ OK" if not bad else f"ATENCAO, falas com conferencia baixa: {bad}")
     parts = []
     card_intro(spec).convert("RGB").save(f"{od}/intro.png"); enc_still(f"{od}/intro.png", f"{vozdir}/intro.wav", f"{od}/p00.mp4"); parts.append(f"{od}/p00.mp4")
     caps = spec["capitulos"]

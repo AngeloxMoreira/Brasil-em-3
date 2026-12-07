@@ -170,7 +170,7 @@ Se algo travar, tentar resolver uma vez; se não der, avisar o erro e o que falt
 
 Feita na mesma sessão do "O dia em 3", depois dele.
 1. Capítulos = os vídeos de hoje em ordem (06h/09h, 11h/12h, 13h, 18h), usando os `_instagram_tiktok.mp4` de `videos/`.
-2. Spec `specs/AAAA-MM-DD_edicao.json` no formato do A semana em 3 (`periodo`: "edição de 06/12"), com `intro` do narrador (até 20 palavras, puxando o assunto mais forte do dia) e `outro` (até 20 palavras, com o motivo para se inscrever).
+2. Spec `specs/AAAA-MM-DD_edicao.json` no formato do A semana em 3 (`periodo`: "seg · 07/12/2026", `"marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"}` para a capa não dizer "A semana em 3"), com `intro` do narrador (até 20 palavras, puxando o assunto mais forte do dia) e `outro` (até 20 palavras, com o motivo para se inscrever).
 3. `python3 engine/semana.py specs/AAAA-MM-DD_edicao.json` → confira VOZ OK e quadros. Push em `videos/semana/`.
 4. Post YouTube às 21:30, `youtubeData` `{"title":"Brasil em 3 — edição de DD/MM: <3 assuntos>","type":"video","privacy":"public","madeForKids":false,"category":"NEWS_POLITICS","isAiGeneratedContent":true}`, descrição com resumo + capítulos de `capitulos.txt` + fontes.
 

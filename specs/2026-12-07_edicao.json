@@ -1,6 +1,7 @@
 {
   "id": "2026-12-07_edicao",
-  "periodo": "edição de 07/12",
+  "periodo": "seg · 07/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
   "intro": "Hoje: o golpe que já pegou um em cada dez adultos, o boato da saidinha e a Seleção Sub-17 eliminada.",
   "outro": "Se inscreve no canal: todo dia às nove e meia tem a edição completa com os assuntos do Brasil.",
   "capitulos": [
