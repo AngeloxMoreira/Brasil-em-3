@@ -19,7 +19,7 @@
  "scenes": [
   {
    "type": "hook_number",
-   "voice": "Um em cada dez adultos no Brasil já perdeu dinheiro com golpe digital.",
+   "voice": "Um em cada dez adultos já perdeu dinheiro com golpe.",
    "params": {
     "top_text": "GOLPE DIGITAL",
     "big_text": "1 EM 10",
@@ -110,7 +110,7 @@
   {
    "type": "big_fact",
    "voice": "Caiu no golpe pelo Pix? Avisa o banco na hora e pede a devolução.",
-   "voice2": "Manda pra quem vive recebendo mensagem estranha.",
+   "voice2": "Manda pra quem vive recebendo link estranho... antes de perder 300 reais.",
    "params": {
     "title": "Caiu no golpe do Pix?",
     "big_text": "AVISA O BANCO",
@@ -122,8 +122,8 @@
     "sub_cue": "devolução",
     "text2": [
      "Manda pra quem",
-     "vive recebendo",
-     "*mensagem estranha*"
+     "recebe *link estranho*",
+     "antes de perder *R$ 300*"
     ]
    },
    "legenda": false
