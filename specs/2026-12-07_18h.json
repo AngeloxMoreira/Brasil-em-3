@@ -1,0 +1,138 @@
+{
+ "id": "2026-12-07_18h",
+ "formato": "numero",
+ "assunto": 3,
+ "fonte": "CBF · Lance! · Gazeta Esportiva · A Tarde · Olimpíada Todo Dia",
+ "keywords": [
+  "29",
+  "três",
+  "Itália",
+  "pênaltis",
+  "Werneck",
+  "quatro",
+  "cinco",
+  "segundo",
+  "França",
+  "quinta"
+ ],
+ "caption_fix": {
+  "Italia": "Itália",
+  "italia": "Itália",
+  "Verneck": "Werneck",
+  "verneck": "Werneck",
+  "Vernek": "Werneck",
+  "Werneke": "Werneck"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "A Seleção Sub-17 chegou a 29 chutes contra três da Itália... e caiu fora.",
+   "legenda": false,
+   "params": {
+    "top_text": "SELEÇÃO SUB-17",
+    "big_text": "29 x 3",
+    "bottom_text": "CHUTES... E DEU ITÁLIA",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Zero a zero no Catar. Nos pênaltis, três a dois pra Itália.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Lance!",
+      "domain": "lance.com.br",
+      "date": "07/12",
+      "text": "…Brasil perde para a Itália e se despede da Copa do Mundo Sub-17",
+      "cue": "Zero"
+     },
+     {
+      "source": "Gazeta Esportiva",
+      "domain": "gazetaesportiva.com",
+      "date": "07/12",
+      "text": "Brasil perde para a Itália nos pênaltis e dá adeus ao Mundial sub-17",
+      "cue": "pênaltis"
+     },
+     {
+      "source": "A Tarde",
+      "domain": "atarde.com.br",
+      "date": "07/12",
+      "text": "Joia do Bahia perde pênalti e Brasil dá adeus à Copa do Mundo Sub-17",
+      "cue": "adeus"
+     }
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "Aí que tá: o goleiro Werneck pegou três pênaltis. Só que o Brasil errou quatro.",
+   "legenda": false,
+   "params": {
+    "source": "Olimpíada Todo Dia",
+    "text": "Gabriel Werneck pega três pênaltis, mas Brasil cai para a Itália no Sub-17",
+    "url": "olimpiadatododia.com.br/futebol/777381-brasil-italia-penaltis-copa-mundo-sub-17-2026",
+    "date": "07/12/2026",
+    "mark": "três pênaltis cai",
+    "cue": "Werneck"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na véspera, o técnico tava confiante: cinco vitórias seguidas, um gol sofrido.",
+   "legenda": false,
+   "params": {
+    "name": "Dudu Patetuci",
+    "role": "técnico da Seleção Sub-17 · na véspera, 06/12",
+    "initials": "DP",
+    "color": "yellow",
+    "quote": "Estamos preparados e confiantes pela campanha que estamos fazendo",
+    "source": "via CBF"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E é o segundo ano seguido que a Itália bate o Brasil nos pênaltis.",
+   "voice2": "Faltou pontaria ou sobrou goleiro? Manda pra quem acompanha a base: a Itália pega a França na quinta.",
+   "legenda": false,
+   "params": {
+    "title": "MUNDIAL SUB-17",
+    "big_text": "2º ANO SEGUIDO",
+    "sub_text": "ITÁLIA VENCE NOS PÊNALTIS",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "segundo",
+    "sub_cue": "pênaltis",
+    "text2": [
+     "Faltou *pontaria*",
+     "ou sobrou *goleiro*?",
+     "Itália x França",
+     "*quinta (10)*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Seleção Sub-17 fora do Mundial: 0 a 0 com a Itália e derrota por 3 a 2 nos pênaltis 🇧🇷\nO Brasil chegou a ter 29 finalizações contra 3 dos italianos (CBF) e o goleiro Gabriel Werneck defendeu três pênaltis, mas a Seleção desperdiçou quatro cobranças (Lance!). Era a campanha de cinco vitórias seguidas e um gol sofrido. É o segundo ano seguido que a Itália vence o Brasil nos pênaltis no Mundial Sub-17. A Itália pega a França na semifinal, quinta (10).\nFaltou pontaria ou sobrou goleiro?\nFonte: CBF, Lance!, Gazeta Esportiva, A Tarde, Olimpíada Todo Dia.\n#brasilem3 #noticias #selecaobrasileira #mundialsub17 #futebol",
+  "instagram_first_comment": "Faltou pontaria ou sobrou goleiro? ⚽ Quem desses meninos você quer ver no profissional?",
+  "tiktok_title": "Seleção Sub-17 eliminada pela Itália nos pênaltis",
+  "tiktok": "Seleção Sub-17 chuta 29 vezes, empata 0 a 0 e cai nos pênaltis (3 a 2) para a Itália nas quartas do Mundial; Werneck pegou três. Fonte: CBF, Lance!, Gazeta Esportiva. #brasilem3 #selecaobrasileira #mundialsub17 #futebol",
+  "youtube_title": "Seleção Sub-17 eliminada pela Itália nos pênaltis: 29 chutes e 0 a 0 #shorts",
+  "youtube_desc": "A Seleção Brasileira Sub-17 empatou por 0 a 0 com a Itália nesta segunda-feira (07/12), em Doha, no Catar, e perdeu por 3 a 2 nos pênaltis, sendo eliminada nas quartas de final da Copa do Mundo Sub-17. Segundo a CBF, o Brasil chegou a ter 29 finalizações contra três da Itália no segundo tempo. O goleiro Gabriel Werneck defendeu três cobranças, mas a Seleção desperdiçou quatro (Lance!). O Brasil vinha de cinco vitórias seguidas, com 13 gols marcados e um sofrido. Na véspera, o técnico Carlos Eduardo \"Dudu\" Patetuci disse à CBF: \"Estamos preparados e confiantes pela campanha que estamos fazendo\". Em 2025, a Itália também venceu o Brasil nos pênaltis, na disputa do terceiro lugar. A Itália enfrenta a França na semifinal, na quinta-feira (10).\n\nFontes: CBF (06/12 e 07/12), Lance! (07/12), Gazeta Esportiva (07/12), A Tarde (07/12), Olimpíada Todo Dia (07/12), Terra (07/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #selecaobrasileira #mundialsub17 #futebol #shorts",
+  "youtube_tags": [
+   "seleção sub-17",
+   "mundial sub-17",
+   "brasil x itália",
+   "copa do mundo sub-17 2026",
+   "gabriel werneck",
+   "seleção brasileira",
+   "brasil em 3"
+  ]
+ }
+}
