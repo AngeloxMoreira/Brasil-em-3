@@ -278,5 +278,19 @@
    "instagram_tiktok": 456863418,
    "youtube": 456863453
   }
+ },
+ {
+  "data": "2026-12-07",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/golpe",
+  "duracao": 38.5,
+  "assunto": "Golpe digital: 1 em cada 10 adultos já perdeu dinheiro (~16,5 mi de pessoas), perda média R$ 1.287 e mediana R$ 296; 81% já sofreram tentativa; estudo INCC/Gasa (4/12) estima até R$ 57,8 bi a menos no PIB; caiu no golpe do Pix, avise o banco na hora e peça a devolução (MED)",
+  "spec": "specs/2026-12-07_11h.json",
+  "metricool": {
+   "instagram_tiktok": 457654350,
+   "youtube": 457654375
+  }
  }
 ]
