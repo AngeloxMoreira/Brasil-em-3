@@ -1,0 +1,159 @@
+{
+ "id": "2026-12-08_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Estado de Minas · A Crítica · ICL Notícias/Folhapress · Agência Câmara (7/12/2026)",
+ "keywords": [
+  "prisão",
+  "quatro",
+  "hoje",
+  "investigado",
+  "proteção",
+  "escrito",
+  "cargo",
+  "sobrenome",
+  "lavagem",
+  "sanção",
+  "banco"
+ ],
+ "caption_fix": {
+  "FEBRABAN": "Febraban",
+  "febraban": "Febraban"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Negar conta só por ser político pode dar prisão. E o Senado pode votar hoje.",
+   "params": {
+    "lines": [
+     "Negar conta a *político*",
+     "pode dar *até 4 anos*",
+     "Senado pode votar *hoje*"
+    ],
+    "icon": "building",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... passou na Câmara em 2023, e vale também pra investigado.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Estado de Minas",
+      "domain": "em.com.br",
+      "date": "07/12",
+      "text": "Senado vota PL que pune bancos que negarem conta a políticos investigados",
+      "cue": "Olha"
+     },
+     {
+      "source": "A Crítica",
+      "domain": "acritica.net",
+      "date": "07/12",
+      "text": "Senado pode votar nesta terça prisão para banco que negar conta a político ou investigado",
+      "cue": "Câmara"
+     },
+     {
+      "source": "ICL Notícias",
+      "domain": "iclnoticias.com.br",
+      "date": "07/12",
+      "text": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
+      "cue": "investigado"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Político, parente e investigado ganham proteção. E o banco tem que explicar a recusa.",
+   "params": {
+    "header": "O que muda",
+    "left": {
+     "label": "Mais proteção",
+     "lines": [
+      "Políticos",
+      "e parentes",
+      "Investigados"
+     ],
+     "cue": "Político"
+    },
+    "right": {
+     "label": "Mais regra",
+     "lines": [
+      "Banco explica",
+      "por escrito",
+      "Multa R$ 10 mil/dia"
+     ],
+     "cue": "banco"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Quem defende diz que cargo ou sobrenome não pode bastar pra negar conta.",
+   "params": {
+    "name": "Cláudio Cajado",
+    "role": "deputado (PP-BA), relator na Câmara · 2023",
+    "initials": "CC",
+    "color": "blue",
+    "quote": "…o fato de ela ser parente de um político não é justificativa",
+    "source": "via Agência Câmara"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Já os bancos dizem que isso abre brecha pra lavagem de dinheiro.",
+   "params": {
+    "name": "Febraban e mais 5 entidades",
+    "role": "nota conjunta · 07/12",
+    "initials": "FB",
+    "color": "yellow",
+    "quote": "…ao invés de combater, fomenta o crime organizado e a lavagem de dinheiro",
+    "source": "via ICL Notícias/Folhapress"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Sem mudança, vai à sanção.",
+   "voice2": "Concorda? Manda pra quem trabalha em banco.",
+   "params": {
+    "title": "E agora?",
+    "big_text": "HOJE, 14H",
+    "sub_text": "SEM MUDANÇA, VAI À SANÇÃO",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "mudança",
+    "sub_cue": "sanção",
+    "text2": [
+     "Trabalha em banco?",
+     "*Manda esse vídeo*",
+     "*Você concorda?*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Banco que negar conta a alguém só por ser político pode virar crime, com até 4 anos de prisão.\nO Senado pode votar hoje (8/12) o PL 2.720/2023, aprovado pela Câmara em 2023 (252 a 163). O texto também protege parentes de políticos e pessoas investigadas ou que respondem a processo sem decisão final, e obriga o banco a justificar a recusa por escrito, com multa de R$ 10 mil por dia de atraso.\nQuem defende diz que o cargo ou o parentesco não podem bastar para negar conta ou crédito. A Febraban e mais cinco entidades dizem que o projeto abre brecha para a lavagem de dinheiro.\nVocê concorda com a mudança?\nFonte: Estado de Minas, A Crítica, ICL Notícias/Folhapress, Agência Câmara, Senado Federal\n#brasilem3 #noticias #bancos #contacorrente",
+  "instagram_first_comment": "Pra você: banco deveria poder recusar conta de político ou investigado sem explicar o motivo?",
+  "tiktok_title": "Negar conta a político pode virar crime; Senado pode votar",
+  "tiktok": "Banco que negar conta só por a pessoa ser política ou investigada pode ter pena de 2 a 4 anos de prisão. O PL 2.720/2023 está na pauta do Senado hoje. Febraban vê risco de lavagem de dinheiro. Fonte: Estado de Minas, A Crítica, Agência Câmara. #brasilem3 #noticias #bancos #senado",
+  "youtube_title": "Negar conta a político pode virar crime: Senado pode votar hoje #shorts",
+  "youtube_desc": "O Senado pode votar nesta terça (8/12/2026) o PL 2.720/2023, que torna crime negar conta corrente, crédito ou outro serviço financeiro a pessoa politicamente exposta, a parentes dela e a quem responde a investigação ou processo sem decisão final, quando esse for o único motivo. Pena: 2 a 4 anos de reclusão e multa. O banco teria de justificar a recusa por escrito, com multa de R$ 10 mil por dia de atraso. A Câmara aprovou o texto em junho de 2023, por 252 a 163. Quem defende diz que o cargo ou o parentesco não podem bastar para negar uma conta; Febraban, ABBC, Abecs, Abipag, Abranet e Zetta dizem, em nota, que o projeto favorece a lavagem de dinheiro e pedem mais debate. A votação depende da aprovação de um pedido de urgência. Se o Senado aprovar sem mudanças, o texto vai à sanção; se mudar, volta à Câmara.\nFontes: Estado de Minas, A Crítica, ICL Notícias/Folhapress, Agência Câmara, Senado Federal.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #bancos #shorts",
+  "youtube_tags": [
+   "PL 2720",
+   "bancos",
+   "conta bancária",
+   "pessoa politicamente exposta",
+   "Senado",
+   "Febraban",
+   "notícias"
+  ]
+ }
+}
