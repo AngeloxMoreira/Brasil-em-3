@@ -408,5 +408,40 @@
    "instagram_tiktok": 459813283,
    "youtube": 459813314
   }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 73.8,
+  "assunto": "O dia em 3: PL 2.720/2023 (crime negar conta só por ser politicamente exposto, parente ou investigado; 2 a 4 anos; Senado aprovou a urgência em 8/12, mérito ainda não votado; Febraban vê brecha para lavagem); salário mínimo 2027 deve ir a R$ 1.741 (+R$ 120), valor final após INPC de sexta (11/12); Palmeiras chega a Doha e estreia quarta (9), 14h, contra o Toluca; amanhã o Copom decide a Selic (13,75%), a partir das 18h30",
+  "spec": "specs/2026-12-08_21h.json",
+  "carrossel": "specs/2026-12-08_carrossel.json",
+  "metricool": {
+   "tiktok": 460076435,
+   "instagram_carrossel": 460076456
+  }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 08/12: PL 2.720 bancos e políticos (06h), salário mínimo 2027 (11h), verdade ou mentira #6 Mercado Livre (13h), Palmeiras no Catar (18h)",
+  "duracao": 185.9,
+  "spec": "specs/2026-12-08_edicao.json",
+  "video": "videos/semana/2026-12-08_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-08_06h",
+   "2026-12-08_11h",
+   "2026-12-08_13h",
+   "2026-12-08_18h"
+  ],
+  "metricool": {
+   "youtube": 460080825
+  }
  }
 ]
