@@ -394,5 +394,19 @@
   "metricool": {
    "tiktok": 459469764
   }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "futebol",
+  "duracao": 37.7,
+  "assunto": "Palmeiras chega a Doha (8/12) com um único treino antes de estrear na Copa Intercontinental contra o Toluca, quarta (9), 14h, Estádio Jassim Bin Hamad (Dérbi das Américas); ganhou a Copa do Brasil domingo e voou direto de Brasília; Toluca, eliminado no Mexicano pelo Cruz Azul no sábado (5), já tinha 12 jogadores treinando em Doha; Abel: \"Temos uma montanha do Everest para escalar\"; se passar, Mamelodi Sundowns em 12/12 e final contra o PSG em 16/12",
+  "spec": "specs/2026-12-08_18h.json",
+  "metricool": {
+   "instagram_tiktok": 459813283,
+   "youtube": 459813314
+  }
  }
 ]
