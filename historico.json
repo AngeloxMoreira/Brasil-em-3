@@ -381,5 +381,18 @@
    "instagram_tiktok": 459240166,
    "youtube": 459240195
   }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 71.8,
+  "area": "consumidor/checagem",
+  "assunto": "Verdade ou mentira #6: é falso que o Mercado Livre teve vazamento massivo de cartões, códigos de segurança e histórico de compras (post no X desde 3/12 sem arquivo nem amostra; nota da empresa em 4/12 diz que são falsas as informações; Boatos.org checou em 6/12; regra dos cartões proíbe guardar o CVV; vazamento real foi em 2022, ~300 mil usuários, sem senha nem cartão)",
+  "spec": "specs/2026-12-08_13h.json",
+  "metricool": {
+   "tiktok": 459469764
+  }
  }
 ]
