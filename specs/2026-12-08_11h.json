@@ -1,0 +1,128 @@
+{
+ "id": "2026-12-08_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Orçamento 2027 (PLOA) · Estadão Conteúdo via DGABC e A Crítica · Surgiu",
+ "keywords": [
+  "1.741",
+  "1.621",
+  "120",
+  "Moretti",
+  "inflação",
+  "sexta",
+  "aposentado"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Salário mínimo de 2027: a previsão é de 1.741 reais.",
+   "params": {
+    "top_text": "SALÁRIO MÍNIMO 2027",
+    "big_text": "1.741",
+    "bottom_text": "REAIS · PREVISÃO DO GOVERNO",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quiz",
+   "voice": "Hoje é 1.621. Chuta aí... quanto sobe?",
+   "voice2": "120 reais a mais por mês.",
+   "params": {
+    "title": "QUANTO SOBE POR MÊS?",
+    "options": [
+     "R$ 50",
+     "R$ 120",
+     "R$ 200"
+    ],
+    "correct": 1,
+    "reveal_stamp": "+ R$ 120"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Aí que tá: ontem saiu o pacote que segura os gastos... e a regra do mínimo não mudou.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "DGABC",
+      "domain": "dgabc.com.br",
+      "date": "07/12",
+      "text": "Moretti afirma que regra de reajuste do salário mínimo segue como já é hoje",
+      "cue": "pacote"
+     },
+     {
+      "source": "A Crítica",
+      "domain": "acritica.net",
+      "date": "07/12",
+      "text": "Pacote fiscal não muda regra do salário mínimo, que deve ser de R$ 1.741…",
+      "cue": "gastos"
+     },
+     {
+      "source": "Surgiu",
+      "domain": "surgiu.com.br",
+      "date": "07/12",
+      "text": "Salário mínimo de 2027: governo projeta R$ 1.741; veja o que muda…",
+      "cue": "regra"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Quem garantiu foi o ministro do Planejamento, Bruno Moretti.",
+   "params": {
+    "name": "Bruno Moretti",
+    "role": "ministro do Planejamento · 07/12",
+    "initials": "BM",
+    "color": "yellow",
+    "quote": "O salário mínimo é dado pelo limite que está lá na regra governamental do arcabouço.",
+    "source": "via DGABC (Estadão Conteúdo)"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O valor fechado sai depois da inflação de novembro, nesta sexta.",
+   "voice2": "Manda pro aposentado que ganha um mínimo: devem ser 120 reais a mais.",
+   "params": {
+    "title": "Valor final",
+    "big_text": "SEXTA (11)",
+    "sub_text": "SAI A INFLAÇÃO DE NOVEMBRO",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "valor",
+    "sub_cue": "inflação",
+    "text2": [
+     "Aposentado que",
+     "ganha *um mínimo*?",
+     "*+ R$ 120* em 2027"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Salário mínimo de 2027 deve ir a R$ 1.741: são R$ 120 a mais por mês.\nA previsão está no Orçamento de 2027 (hoje o mínimo é R$ 1.621). O pacote de contenção de gastos apresentado ontem (7/12) não muda a regra do reajuste, que soma a inflação (INPC) ao crescimento do PIB de dois anos antes, segundo o ministro do Planejamento, Bruno Moretti. O valor final depende do INPC de novembro, que o IBGE divulga nesta sexta (11/12), e sai por decreto.\nAposentadorias, pensões e o BPC de um salário mínimo acompanham o novo valor.\nO que você faria com R$ 120 a mais por mês?\nFonte: Orçamento 2027 (PLOA); Estadão Conteúdo via DGABC e A Crítica; Surgiu\n#brasilem3 #noticias #salariominimo #aposentadoria #inss",
+  "tiktok_title": "Salário mínimo 2027: previsão é de R$ 1.741",
+  "tiktok": "Salário mínimo de 2027 deve subir de R$ 1.621 para R$ 1.741 (R$ 120 a mais por mês), e o pacote de gastos não muda a regra do reajuste, diz o ministro do Planejamento. O valor final depende do INPC de novembro, que sai sexta (11). Fonte: Orçamento 2027, via DGABC e A Crítica. #brasilem3 #noticias #salariominimo #aposentadoria #inss",
+  "youtube_title": "Salário mínimo 2027: previsão é de R$ 1.741 e a regra não muda #shorts",
+  "youtube_desc": "Salário mínimo 2027: a previsão do governo no Orçamento de 2027 é de R$ 1.741, R$ 120 a mais que os R$ 1.621 de hoje. O pacote de contenção de gastos apresentado em 7/12/2026 limita o crescimento das despesas a 1,8% acima da inflação, mas não muda a regra de reajuste do mínimo (inflação pelo INPC mais o crescimento do PIB de dois anos antes, com ganho real limitado a 2,5%). \"O salário mínimo é dado pelo limite que está lá na regra governamental do arcabouço\", disse o ministro do Planejamento, Bruno Moretti, segundo o Estadão Conteúdo. O valor final depende do INPC de novembro, que o IBGE divulga na sexta (11/12), e é fixado por decreto. Aposentadorias, pensões e o BPC de um salário mínimo acompanham o novo valor.\nFontes: DGABC/Estadão Conteúdo, A Crítica, Surgiu, Gazeta Mercantil (agenda do IBGE).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #salariominimo #shorts",
+  "youtube_tags": [
+   "salário mínimo 2027",
+   "salário mínimo",
+   "aposentadoria",
+   "INSS",
+   "BPC",
+   "pacote fiscal",
+   "notícias"
+  ],
+  "first_comment": "O que você faria com R$ 120 a mais por mês? 👇"
+ }
+}
