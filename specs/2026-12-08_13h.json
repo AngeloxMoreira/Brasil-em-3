@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-08_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org · Exame · ND Mais · nota do Mercado Livre (04/12)",
+ "keywords": [
+  "Mentira",
+  "cartão",
+  "código",
+  "falsas",
+  "prova",
+  "2022",
+  "300",
+  "banco"
+ ],
+ "caption_fix": {
+  "BOATOS PONTO ORG": "BOATOS.ORG",
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O Mercado Livre vazou o seu cartão... com código de segurança e tudo?",
+   "params": {
+    "lines": [
+     "*Mercado Livre*",
+     "vazou seu *cartão*",
+     "com o *código*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Esse post rodou nas redes desde quinta. Diz que vazou tudo: cartão, código, histórico de compras... e que a empresa esconde. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Vazou tudo do Mercado Livre: cartão, código e compras",
+    "who": "post que viralizou no X e no Facebook",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... na sexta a empresa já tinha desmentido. E o Boatos ponto org checou no domingo.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "04/12",
+      "text": "Vazamento de dados no Mercado Livre? Empresa nega relatos nas redes: 'fake news'",
+      "cue": "sexta"
+     },
+     {
+      "source": "ND Mais",
+      "domain": "ndmais.com.br",
+      "date": "04/12",
+      "text": "Mercado Livre teve vazamento dados de clientes e empresas?…",
+      "cue": "desmentido"
+     },
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "06/12",
+      "text": "Não é verdade que Mercado Livre tenha tido vazamento massivo de dados de usuários",
+      "cue": "checou"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na nota, o Mercado Livre diz que são falsas as informações sobre um vazamento massivo.",
+   "params": {
+    "name": "Mercado Livre",
+    "role": "em nota oficial · 04/12",
+    "initials": "ML",
+    "color": "yellow",
+    "quote": "…são falsas as informações que circulam na mídia sobre um suposto vazamento massivo…",
+    "source": "via Exame e ND Mais"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "Teve gente relatando compra estranha no cartão, sim. Só que ninguém mostrou arquivo, amostra... nada que prove o vazamento.",
+   "params": {
+    "title": "O que apareceu",
+    "cards": [
+     {
+      "big": "COMPRAS",
+      "small": "SÓ RELATOS",
+      "color": "yellow",
+      "cue": "compra"
+     },
+     {
+      "big": "ARQUIVO",
+      "small": "NENHUM",
+      "color": "red",
+      "cue": "arquivo"
+     },
+     {
+      "big": "AMOSTRA",
+      "small": "NENHUMA",
+      "color": "red",
+      "cue": "amostra"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E o código de segurança? Aí que tá... a regra dos cartões proíbe guardar esse número depois da compra aprovada.",
+   "params": {
+    "src": "assets/fotos/golpe_celular.jpg",
+    "credit": "Joedson Alves/Agência Brasil",
+    "text": "Código do cartão não fica guardado",
+    "cue": "regra"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Vazamento de verdade teve em 2022: dados de uns 300 mil usuários e parte do código do site. Sem senha nem cartão, disse a empresa.",
+   "params": {
+    "title": "Caso real · 2022",
+    "big_text": "300 MIL",
+    "sub_text": "USUÁRIOS · SEM SENHA NEM CARTÃO",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "yellow",
+    "cue": "300",
+    "sub_cue": "senha"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Maior vazamento da história, sem uma prova... procura a nota no site da empresa.",
+   "voice2": "Apareceu compra que você não fez? Liga pro banco e bloqueia. E quem comprou lá essa semana e ficou com medo... manda esse vídeo.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "CADÊ A PROVA?",
+    "sub_text": "CONFIRA NO SITE OFICIAL DA EMPRESA",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "prova",
+    "sub_cue": "site",
+    "text2": [
+     "Compra que não fez?",
+     "*Liga pro banco*",
+     "Ficou com medo?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Vazamento no Mercado Livre? Verdade ou mentira #6",
+  "tiktok": "Vazamento de cartões e códigos de segurança no Mercado Livre? É mentira. O post que viralizou nas redes desde quinta (3) não mostrou nenhum arquivo nem amostra, e a empresa disse em nota que são falsas as informações sobre um vazamento massivo. O vazamento real foi em 2022: dados de cerca de 300 mil usuários, sem senha nem cartão, segundo a empresa. Apareceu compra que você não fez? Ligue para o banco e bloqueie o cartão. Fonte: Boatos.org, Exame, ND Mais e nota do Mercado Livre. #verdadeoumentira #mercadolivre #fakenews #golpe #brasilem3"
+ }
+}
