@@ -1,0 +1,172 @@
+{
+ "id": "2026-12-08_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "CNN Brasil · Terra · Exame · Flashscore · Tribuna de Jundiaí · Revista Fórum",
+ "keywords": [
+  "Palmeiras",
+  "Catar",
+  "amanhã",
+  "treino",
+  "Everest",
+  "Toluca",
+  "doze",
+  "Sundowns",
+  "PSG",
+  "16"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Toloca": "Toluca",
+  "toluca": "Toluca",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Ebereste": "Everest",
+  "Everesti": "Everest",
+  "Doa": "Doha",
+  "Abel.": "Abel"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Palmeiras chegou hoje no Catar... e já estreia amanhã, duas da tarde.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "*Palmeiras* no Catar:",
+     "estreia *amanhã, 14h*",
+     "de olho no *PSG*"
+    ],
+    "icon": "globe",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Ganhou a Copa do Brasil domingo, voou direto... e tem um treino só antes do jogo.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "08/12",
+      "text": "Palmeiras desembarca no Catar e projeta treino antes de estreia no Intercontinental…",
+      "cue": "Copa"
+     },
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "08/12",
+      "text": "Palmeiras no Catar: veja programação e relacionados para a Copa Intercontinental",
+      "cue": "voou"
+     },
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "08/12",
+      "text": "Abel Ferreira indica escalação do Palmeiras para Mundial",
+      "cue": "treino"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Abel resumiu assim: é uma montanha do Everest pra escalar.",
+   "legenda": false,
+   "params": {
+    "name": "Abel Ferreira",
+    "role": "técnico do Palmeiras · coletiva após a final, 06/12",
+    "initials": "AF",
+    "color": "green",
+    "quote": "Temos uma montanha do Everest para escalar… mentalmente estamos preparados",
+    "source": "via Tribuna de Jundiaí"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: o Toluca foi eliminado no México sábado... e já tinha doze jogadores em Doha.",
+   "legenda": false,
+   "params": {
+    "title": "O RIVAL CHEGOU ANTES",
+    "big_text": "12 JOGADORES",
+    "sub_text": "DO TOLUCA JÁ TREINAVAM EM DOHA",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "doze",
+    "sub_cue": "Doha"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Se passar, pega o Sundowns, da África do Sul, no sábado. E a final é contra o PSG, dia 16.",
+   "legenda": false,
+   "params": {
+    "title": "O caminho até a final",
+    "cards": [
+     {
+      "big": "9/12",
+      "small": "TOLUCA",
+      "color": "green",
+      "cue": "passar"
+     },
+     {
+      "big": "12/12",
+      "small": "SUNDOWNS",
+      "color": "yellow",
+      "cue": "Sundowns"
+     },
+     {
+      "big": "16/12",
+      "small": "FINAL x PSG",
+      "color": "gold",
+      "cue": "PSG"
+     }
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "Quem leva amanhã? Tem palmeirense no grupo? Manda pra ele: é duas da tarde.",
+   "legenda": false,
+   "params": {
+    "line1": "QUEM LEVA",
+    "line2": "AMANHÃ?",
+    "comment_cue": "palmeirense",
+    "comment_text": "MANDA PRO PALMEIRENSE",
+    "options": [
+     {
+      "label": "Palmeiras",
+      "color": "green"
+     },
+     {
+      "label": "Toluca",
+      "color": "red"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Palmeiras no Catar: estreia no Intercontinental é amanhã (9/12), às 14h, contra o Toluca ⚽\nO time ganhou a Copa do Brasil no domingo, voou direto de Brasília e chegou a Doha nesta terça, com um único treino antes do jogo (Terra, Exame). O Toluca, eliminado do Campeonato Mexicano no sábado, já tinha 12 jogadores treinando em Doha (Flashscore). Quem vencer pega o Mamelodi Sundowns em 12/12; a final contra o PSG é em 16/12.\nQuem leva amanhã?\nFonte: CNN Brasil, Terra, Exame, Flashscore, Tribuna de Jundiaí.\n#brasilem3 #noticias #palmeiras #intercontinental #futebol",
+  "instagram_first_comment": "Quem leva amanhã: Palmeiras ou Toluca? ⚽ Um treino só antes da estreia pesa ou não?",
+  "tiktok_title": "Palmeiras estreia no Intercontinental amanhã, 14h",
+  "tiktok": "Palmeiras chegou ao Catar com um treino só antes de enfrentar o Toluca, quarta (9), 14h; se passar, pega o Sundowns e pode chegar à final contra o PSG em 16/12. Fonte: CNN Brasil, Terra, Exame. #brasilem3 #palmeiras #intercontinental #futebol",
+  "youtube_title": "Palmeiras x Toluca: estreia no Intercontinental é amanhã, 14h #shorts",
+  "youtube_desc": "O Palmeiras, campeão da Libertadores e da Copa do Brasil, desembarcou em Doha, no Catar, na manhã desta terça-feira (08/12), depois de vencer o Grêmio na final da Copa do Brasil no domingo, em Brasília. O time tem um único treino antes de enfrentar o Toluca, do México, nesta quarta-feira (09/12), às 14h (de Brasília), no Estádio Jassim Bin Hamad, pelo Dérbi das Américas da Copa Intercontinental da Fifa (Terra, Exame). O Toluca foi eliminado do Campeonato Mexicano no sábado (05/12), pelo Cruz Azul, e já tinha 12 jogadores treinando em Doha (Flashscore). Após a final da Copa do Brasil, Abel Ferreira disse: \"Temos uma montanha do Everest para escalar\" e \"mentalmente estamos preparados\" (Tribuna de Jundiaí). Quem vencer enfrenta o Mamelodi Sundowns, da África do Sul, em 12/12; a final, contra o PSG, é em 16/12, às 13h.\n\nFontes: Terra (08/12), Exame (08/12), CNN Brasil (08/12), O Liberal/Estadão Conteúdo (08/12), Flashscore, Tribuna de Jundiaí (06/12), Revista Fórum (07/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #palmeiras #intercontinental #futebol #shorts",
+  "youtube_tags": [
+   "palmeiras",
+   "palmeiras x toluca",
+   "copa intercontinental 2026",
+   "dérbi das américas",
+   "abel ferreira",
+   "mundial de clubes",
+   "brasil em 3"
+  ]
+ }
+}
