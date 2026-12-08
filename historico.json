@@ -367,5 +367,19 @@
    "instagram_tiktok": 458941885,
    "youtube": 458941894
   }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/salário",
+  "duracao": 36.6,
+  "assunto": "Salário mínimo 2027: previsão do governo (PLOA) é de R$ 1.741, R$ 120 a mais que os R$ 1.621 de hoje; pacote fiscal de 7/12 (gastos limitados a 1,8% real) não muda a regra de reajuste (INPC + PIB de dois anos antes, ganho real até 2,5%), segundo o ministro do Planejamento, Bruno Moretti; valor final depende do INPC de novembro, divulgado sexta (11/12); aposentadorias, pensões e BPC de um mínimo acompanham",
+  "spec": "specs/2026-12-08_11h.json",
+  "metricool": {
+   "instagram_tiktok": 459240166,
+   "youtube": 459240195
+  }
  }
 ]
