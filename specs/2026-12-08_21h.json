@@ -1,0 +1,141 @@
+{
+ "id": "2026-12-08_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Agência Senado · O Globo · Orçamento 2027 (PLOA) · Estadão Conteúdo · CNN Brasil · Terra",
+ "keywords": [
+  "crime",
+  "quatro",
+  "Febraban",
+  "1.741",
+  "120",
+  "sexta",
+  "Palmeiras",
+  "Toluca",
+  "urgência",
+  "plenário",
+  "13,75%",
+  "18h30",
+  "aposentado"
+ ],
+ "caption_fix": {
+  "FEBRABAN": "Febraban",
+  "febraban": "Febraban",
+  "Palmeira": "Palmeiras",
+  "Toloca": "Toluca",
+  "toluca": "Toluca",
+  "Doa": "Doha",
+  "Selique": "Selic",
+  "selique": "Selic",
+  "Celic": "Selic",
+  "celic": "Selic",
+  "CELIC": "Selic"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Senado quer transformar em crime o banco negar conta só porque a pessoa é político, parente de político ou investigado. A pena vai de dois a quatro anos. Na prática, o banco vai ter que explicar a recusa por escrito... e a Febraban diz que isso abre brecha pra lavagem de dinheiro.",
+   "params": {
+    "items": [
+     {
+      "title": "Bancos e políticos",
+      "big": "CRIME",
+      "line": "Negar conta só pelo cargo; pena de 2 a 4 anos",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Salário mínimo 2027",
+      "big": "R$ 1.741",
+      "line": "R$ 120 a mais; valor fecha na sexta",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Palmeiras no Catar",
+      "big": "AMANHÃ 14H",
+      "line": "Um treino só antes de pegar o Toluca",
+      "color": "green",
+      "cue": "futebol"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo: o salário mínimo de 2027 deve ir pra 1.741 reais. São 120 a mais que hoje... e aposentadoria e BPC de um mínimo sobem junto, tá? O valor fechado sai depois da inflação de novembro, nesta sexta. E no futebol... o Palmeiras chegou hoje no Catar com um treino só. Amanhã, às duas da tarde, estreia contra o Toluca na Copa Intercontinental."
+  },
+  {
+   "type": "headline",
+   "voice": "Atualização da noite: o Senado aprovou a urgência do projeto dos bancos. Olha... agora ele pode ser votado direto no plenário.",
+   "params": {
+    "source": "O Globo (via InfoMoney)",
+    "text": "Senado aprova urgência de projeto que pune bancos que recusem políticos",
+    "url": "infomoney.com.br/politica/senado-aprova-urgencia-de-projeto-que-pune-bancos-que-recusem-politicos",
+    "date": "08/12/2026",
+    "mark": "aprova urgência",
+    "cue": "urgência"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Sai a decisão do Banco Central sobre os juros.",
+   "voice2": "A Selic tá em 13,75%... e o mercado aposta que fica assim. A decisão sai a partir das seis e meia da noite.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "SELIC",
+    "sub_text": "HOJE EM 13,75%",
+    "color": "gold",
+    "icon": "chart_up",
+    "icon_color": "white",
+    "cue": "Banco",
+    "text2": [
+     "DECISÃO A PARTIR",
+     "DAS 18H30"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pro aposentado que ganha um mínimo: são 120 reais a mais.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Bancos e políticos",
+      "color": "blue"
+     },
+     {
+      "label": "Salário mínimo",
+      "color": "yellow"
+     },
+     {
+      "label": "Palmeiras",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã a gente conta o que o Banco Central decidiu.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã a gente conta o que o Banco Central decidiu.",
+ "post": {
+  "tiktok_title": "O dia em 3: bancos e políticos, salário mínimo e Palmeiras",
+  "tiktok": "Os 3 assuntos de 8/12: Senado aprova urgência do PL 2.720/2023, que torna crime (2 a 4 anos) negar conta ou crédito só por a pessoa ser politicamente exposta, parente ou investigada — Febraban vê brecha para lavagem de dinheiro; salário mínimo de 2027 deve ir a R$ 1.741 (R$ 120 a mais), valor final depois do INPC de sexta (11/12); Palmeiras chega ao Catar e estreia na Copa Intercontinental amanhã, 14h, contra o Toluca. Amanhã o Copom decide a Selic (hoje 13,75%), a partir das 18h30. Fontes: Agência Senado, O Globo, Orçamento 2027, Estadão Conteúdo, CNN Brasil. #brasilem3 #noticias #resumododia #salariominimo #palmeiras"
+ }
+}

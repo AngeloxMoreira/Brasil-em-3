@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-08_edicao",
+  "periodo": "ter · 08/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: o projeto que pode punir bancos, o salário mínimo de 2027, o boato do Mercado Livre e o Palmeiras.",
+  "outro": "Se inscreve: amanhã às nove e meia tem a edição com a decisão dos juros e o jogo do Palmeiras.",
+  "capitulos": [
+    {"video": "videos/2026-12-08_06h_instagram_tiktok.mp4", "titulo": "Negar conta a político só pelo cargo pode virar crime", "area": "política", "dado": "2 A 4 ANOS", "cor": "blue"},
+    {"video": "videos/2026-12-08_11h_instagram_tiktok.mp4", "titulo": "Salário mínimo de 2027 deve ir a R$ 1.741", "area": "bolso", "dado": "R$ 1.741", "cor": "yellow"},
+    {"video": "videos/2026-12-08_13h_instagram_tiktok.mp4", "titulo": "É falso o vazamento massivo de cartões do Mercado Livre", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-08_18h_instagram_tiktok.mp4", "titulo": "Palmeiras chega ao Catar e estreia amanhã contra o Toluca", "area": "futebol", "dado": "QUA · 14H", "cor": "green"}
+  ]
+}

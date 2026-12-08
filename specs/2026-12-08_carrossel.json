@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-08_carrossel",
+ "data": "TER · 08/12/2026",
+ "items": [
+  {
+   "area": "Seu banco",
+   "titulo": "Negar conta só pelo cargo pode virar crime",
+   "big": "2 A 4 ANOS",
+   "linhas": [
+    "Vale para político, parente e investigado; banco terá de explicar a recusa",
+    "Senado aprovou a urgência hoje; Febraban vê risco de lavagem de dinheiro"
+   ],
+   "fonte": "Agência Senado · O Globo · 08/12",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Mínimo deve ir a R$ 1.741 em 2027",
+   "big": "+R$ 120",
+   "linhas": [
+    "Hoje são R$ 1.621; aposentadorias e BPC de um mínimo sobem junto",
+    "O valor final sai depois da inflação de novembro, nesta sexta (11/12)"
+   ],
+   "fonte": "Orçamento 2027 · Estadão Conteúdo",
+   "cor": "yellow",
+   "icon": "coin"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Palmeiras estreia amanhã no Catar",
+   "big": "QUA · 14H",
+   "linhas": [
+    "Chegou a Doha hoje e tem um único treino antes de pegar o Toluca",
+    "Se passar, enfrenta o Sundowns no sábado; a final contra o PSG é dia 16"
+   ],
+   "fonte": "CNN Brasil · Terra · Exame",
+   "cor": "green",
+   "icon": "clock"
+  }
+ ]
+}
