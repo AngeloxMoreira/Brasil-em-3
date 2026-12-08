@@ -353,5 +353,19 @@
   "metricool": {
    "youtube": 458597280
   }
+ },
+ {
+  "data": "2026-12-08",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política",
+  "duracao": 36.1,
+  "assunto": "PL 2.720/2023 na pauta do Senado hoje (8/12): torna crime (2 a 4 anos de reclusão) negar conta, crédito ou serviço bancário só por a pessoa ser politicamente exposta, parente ou investigada/ré sem decisão final; banco teria de justificar recusa por escrito (multa R$ 10 mil/dia); Câmara aprovou em 2023 por 252 a 163; relator na Câmara Cláudio Cajado defende; Febraban e mais 5 entidades veem brecha para lavagem de dinheiro; votação depende de urgência",
+  "spec": "specs/2026-12-08_06h.json",
+  "metricool": {
+   "instagram_tiktok": 458941885,
+   "youtube": 458941894
+  }
  }
 ]
