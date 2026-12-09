@@ -457,5 +457,19 @@
    "instagram_tiktok": 460416858,
    "youtube": 460416871
   }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/dívidas",
+  "duracao": 38.4,
+  "assunto": "Feirão Serasa Limpa Nome prorrogado até 18/12 (23h59): 44 mi de dívidas podem ser quitadas por até R$ 50, descontos de até 99%; ~36 mi de brasileiros têm oferta e não consultaram (1 em cada 6); 4,5 mi atendidos, 7,9 mi de dívidas negociadas, R$ 24 bi em descontos (+9,3%); grátis no site, app ou em 7 mil agências dos Correios com documento com foto; Aline Maciel (diretora da Serasa): prorrogação amplia o prazo para mais gente descobrir as condições",
+  "spec": "specs/2026-12-09_11h.json",
+  "metricool": {
+   "instagram_tiktok": 460756732,
+   "youtube": 460756771
+  }
  }
 ]
