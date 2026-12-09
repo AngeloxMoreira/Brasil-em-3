@@ -484,5 +484,19 @@
   "metricool": {
    "tiktok": 461025412
   }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "numero",
+  "area": "futebol",
+  "duracao": 35.1,
+  "assunto": "Palmeiras 2 x 1 Toluca (9/12, Doha, Estádio Jassim Bin Hamad), Copa Intercontinental: Flaco López abriu, Nicolás Castro empatou no 1º tempo, Ramón Sosa fez o da vitória na reta final após erro do Toluca; Palmeiras também leva o Dérbi das Américas; pega o Mamelodi Sundowns sábado (12/12), 14h; final contra o PSG em 16/12; Abel na véspera: \"PSG neste momento está longe\"",
+  "spec": "specs/2026-12-09_18h.json",
+  "metricool": {
+   "instagram_tiktok": 461352415,
+   "youtube": 461352436
+  }
  }
 ]
