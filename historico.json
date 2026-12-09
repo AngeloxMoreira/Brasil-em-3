@@ -471,5 +471,18 @@
    "instagram_tiktok": 460756732,
    "youtube": 460756771
   }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 72.2,
+  "area": "agro/checagem",
+  "assunto": "Verdade ou mentira #7: é falso que Lula assinou decreto para vender terras de pequenos agricultores à China (vídeo no Instagram, Facebook e TikTok, 61,8 mil views no Instagram; Lupa checou em 7/12; Incra em nota: desde 2023 não houve alteração nas regras de compra de terra por estrangeiros; Lei 5.709/1971 limita estrangeiros a 1/4 da área do município e mesma nacionalidade a 10%; advogado ouvido pela Lupa: decreto não pode ampliar o que a lei permite, só o Congresso; chineses tinham ~9.400 ha (0,0011% do território) em 2024, dados do Incra via Estadão Verifica; boato parecido desmentido em 2024 por Aos Fatos e Estadão Verifica)",
+  "spec": "specs/2026-12-09_13h.json",
+  "metricool": {
+   "tiktok": 461025412
+  }
  }
 ]
