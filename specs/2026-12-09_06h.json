@@ -1,0 +1,143 @@
+{
+ "id": "2026-12-09_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "CNN Brasil · TV Sim Brasil · O Tempo · Agenda do Poder (8/12/2026)",
+ "keywords": [
+  "hoje",
+  "plenário",
+  "acordo",
+  "urgência",
+  "1,8%",
+  "inflação",
+  "benefício",
+  "aposentadoria",
+  "saúde",
+  "bilhões",
+  "49",
+  "81"
+ ],
+ "caption_fix": {
+  "PEC": "PEC",
+  "SUS": "SUS"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Senado pode votar hoje a PEC do ajuste fiscal.",
+   "params": {
+    "lines": [
+     "Senado pode votar",
+     "*PEC do ajuste*",
+     "fiscal *hoje*"
+    ],
+    "icon": "building",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Foi acordo com o Alcolumbre... e a Câmara acelerou o resto do pacote.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "08/12",
+      "text": "Governo e Alcolumbre articulam votação de PEC do ajuste direto em plenário",
+      "cue": "acordo"
+     },
+     {
+      "source": "TV Sim Brasil",
+      "domain": "tvsimbrasil.com.br",
+      "date": "08/12",
+      "text": "PEC do ajuste fiscal vai a votação direta no Senado na quarta",
+      "cue": "Alcolumbre"
+     },
+     {
+      "source": "O Tempo",
+      "domain": "otempo.com.br",
+      "date": "08/12",
+      "text": "Câmara aprova urgência de projeto do pacote fiscal do governo",
+      "cue": "Câmara"
+     }
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Com a dívida subindo, o gasto só cresce 1,8% acima da inflação.",
+   "params": {
+    "src": "assets/fotos/congresso_ajuste.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "text": "Dívida em alta",
+    "cue": "dívida"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O governo diz: não corta benefício, aposentadoria nem o mínimo.",
+   "params": {
+    "name": "Ana Paula Lima",
+    "role": "deputada (PT-SC), vice-líder do governo",
+    "initials": "AL",
+    "color": "blue",
+    "quote": "Nada vai ser cortado, nenhum benefício, nenhuma aposentadoria, o reajuste do salário mínimo",
+    "source": "via TV Sim Brasil"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "A oposição diz que tem corte, sim: nove bilhões a menos na saúde.",
+   "params": {
+    "name": "Carlos Jordy",
+    "role": "deputado (PL-RJ), oposição",
+    "initials": "CJ",
+    "color": "yellow",
+    "quote": "Tem corte de gastos, sim, na saúde: R$ 9 bilhões de corte na saúde",
+    "source": "via TV Sim Brasil"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Pra passar: 49 dos 81 senadores, em dois turnos.",
+   "voice2": "Corta sem mexer na saúde? Manda pra quem trabalha no SUS.",
+   "params": {
+    "title": "Pra aprovar",
+    "big_text": "49 DE 81",
+    "sub_text": "SENADORES, EM DOIS TURNOS",
+    "color": "yellow",
+    "icon": "ballot",
+    "icon_color": "yellow",
+    "cue": "49",
+    "sub_cue": "turnos",
+    "text2": [
+     "Trabalha no SUS?",
+     "*Manda esse vídeo*",
+     "*Corta sem mexer na saúde?*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Às onze, tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Às onze, tem mais.",
+ "post": {
+  "instagram": "O governo quer travar o crescimento dos próprios gastos quando a dívida subir, e o Senado pode votar isso hoje (9/12).\nA PEC do ajuste fiscal vai direto ao plenário, sem passar pela CCJ, por acordo com o presidente do Senado. Pelo texto, com a dívida pública em alta, a despesa só pode crescer 1,8% acima da inflação por ano. O Ministério do Planejamento estima economia de cerca de R$ 100 bilhões por ano. Para aprovar, são precisos 49 dos 81 senadores, em dois turnos; depois o texto vai à Câmara. O tamanho do corte nas emendas parlamentares ainda está em negociação.\nO governo diz que não corta benefício, aposentadoria nem o reajuste do salário mínimo. A oposição diz que há corte de R$ 9 bilhões na saúde.\nDá pra cortar gasto sem mexer na saúde?\nFonte: CNN Brasil, TV Sim Brasil, O Tempo, Agenda do Poder\n#brasilem3 #noticias #economia #contaspublicas #orcamento",
+  "instagram_first_comment": "Pra você: dá pra equilibrar as contas do governo sem mexer em saúde e benefícios?",
+  "tiktok_title": "PEC do ajuste fiscal pode ser votada hoje no Senado",
+  "tiktok": "Senado pode votar hoje a PEC do ajuste fiscal, direto no plenário: com a dívida em alta, o gasto só sobe 1,8% acima da inflação. Governo diz que não corta benefício; oposição fala em R$ 9 bi a menos na saúde. Fonte: CNN Brasil, TV Sim Brasil, O Tempo. #brasilem3 #noticias #ajustefiscal #senado",
+  "youtube_title": "PEC do ajuste fiscal: Senado pode votar hoje, direto no plenário #shorts",
+  "youtube_desc": "O Senado pode votar nesta quarta-feira (9/12/2026) a PEC do ajuste fiscal, direto no plenário, sem passar pela CCJ, por acordo entre o governo e o presidente do Senado, Davi Alcolumbre. A PEC foi protocolada na terça (8/12) pelo senador Jaques Wagner (PT-BA); o relator é o senador Camilo Santana (PT-CE). Pelo texto, sempre que a dívida pública estiver crescendo, a despesa só pode subir 1,8% acima da inflação por ano. O Ministério do Planejamento estima economia de cerca de R$ 100 bilhões por ano. O tamanho do corte nas emendas parlamentares ainda está em negociação. Para aprovar uma PEC, são precisos 49 dos 81 senadores, em dois turnos; depois o texto vai à Câmara. Na Câmara, o projeto de lei que completa o pacote ganhou urgência na terça e pode ser votado hoje. A deputada Ana Paula Lima (PT-SC), vice-líder do governo, diz que nenhum benefício, aposentadoria ou o reajuste do salário mínimo será cortado; o deputado Carlos Jordy (PL-RJ), da oposição, diz que há corte de R$ 9 bilhões na saúde.\nFontes: CNN Brasil, TV Sim Brasil, O Tempo, Agenda do Poder, Sobral Online.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #ajustefiscal #shorts",
+  "youtube_tags": [
+   "PEC do ajuste fiscal",
+   "ajuste fiscal",
+   "Senado",
+   "contas públicas",
+   "orçamento 2027",
+   "notícias"
+  ]
+ }
+}
