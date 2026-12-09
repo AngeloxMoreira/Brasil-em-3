@@ -443,5 +443,19 @@
   "metricool": {
    "youtube": 460080825
   }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política",
+  "duracao": 36.5,
+  "assunto": "PEC do ajuste fiscal pode ser votada hoje (9/12) direto no plenário do Senado, sem CCJ, por acordo do governo com Alcolumbre (protocolada por Jaques Wagner, relator Camilo Santana); com a dívida em alta, gasto só cresce 1,8% acima da inflação; Planejamento estima ~R$ 100 bi/ano; precisa de 49 dos 81 senadores em dois turnos, depois vai à Câmara; Câmara aprovou urgência do PL do pacote; corte em emendas ainda em negociação; Ana Paula Lima (gov.) diz que nada de benefício, aposentadoria ou reajuste do mínimo será cortado; Carlos Jordy (oposição) fala em R$ 9 bi de corte na saúde",
+  "spec": "specs/2026-12-09_06h.json",
+  "metricool": {
+   "instagram_tiktok": 460416858,
+   "youtube": 460416871
+  }
  }
 ]
