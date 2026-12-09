@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-09_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Lupa (07/12) · nota do Incra · Aos Fatos e Estadão Verifica (2024) · Lei 5.709/1971",
+ "keywords": [
+  "Mentira",
+  "decreto",
+  "China",
+  "Incra",
+  "1971",
+  "Congresso",
+  "Diário",
+  "Oficial"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Saiu decreto pra vender terra de pequeno agricultor pra China?",
+   "params": {
+    "lines": [
+     "Decreto vende terra",
+     "de *pequeno agricultor*",
+     "pra *China*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Esse vídeo rodou no Instagram, Facebook e TikTok. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Lula assinou decreto para vender terras de pequenos agricultores à China",
+    "who": "vídeo que viralizou no Instagram, Facebook e TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Lupa checou na segunda e não achou decreto nenhum. Boato parecido já tinha caído em 2024.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "07/12/2026",
+      "text": "É falso que Lula assinou decreto para vender terras de pequenos agricultores à China",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "26/09/2024",
+      "text": "Lei não permite que governo entregue terras atingidas por queimadas à China",
+      "cue": "parecido"
+     },
+     {
+      "source": "Estadão Verifica",
+      "domain": "terra.com.br",
+      "date": "25/09/2024",
+      "text": "É falso que governo tenha vendido terras atingidas por queimadas para a China",
+      "cue": "caído"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Incra, em nota: desde 2023, nada mudou nas regras de compra de terra por estrangeiro.",
+   "params": {
+    "name": "Incra",
+    "role": "Instituto Nacional de Colonização e Reforma Agrária · nota à Lupa",
+    "initials": "IN",
+    "color": "yellow",
+    "quote": "…não houve alteração nas regras gerais que disciplinam a aquisição… de imóveis rurais por estrangeiros…",
+    "source": "via Lupa · 07/12"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E os chineses? Em 2024, pelo Incra, tinham uns 9.400 hectares... 0,0011% do território.",
+   "params": {
+    "src": "assets/fotos/agro_seg_alimentar.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "text": "Chineses: 0,0011% do território",
+    "cue": "hectares"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: pela lei de 1971, estrangeiro só pode ter um quarto da área de uma cidade... e gente do mesmo país, até 10%.",
+   "params": {
+    "title": "A regra é de 1971",
+    "big_text": "25%",
+    "sub_text": "LIMITE DE ESTRANGEIROS POR CIDADE",
+    "color": "yellow",
+    "icon": "leaf",
+    "icon_color": "yellow",
+    "cue": "quarto",
+    "sub_cue": "cidade"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "E um advogado ouvido pela Lupa explicou: decreto não pode ampliar o que a lei permite. Só o Congresso muda.",
+   "params": {
+    "name": "Pedro Puttini Mendes",
+    "role": "advogado, ouvido pela Lupa",
+    "initials": "PM",
+    "color": "blue",
+    "quote": "O decreto serve para regulamentar a lei, não pode ampliar o que ela permite",
+    "source": "via Lupa · 07/12"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Decreto de verdade sai no Diário Oficial, com número e data.",
+   "voice2": "Alguém da roça no grupo da família ficou assustado? Manda esse vídeo pra ele.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "CADÊ O NÚMERO?",
+    "sub_text": "DECRETO SAI NO DIÁRIO OFICIAL",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "Diário",
+    "sub_cue": "número",
+    "text2": [
+     "Alguém da roça",
+     "ficou assustado?",
+     "*Manda esse vídeo*",
+     "*pra ele*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Terra de agricultor para a China? Verdade ou mentira #7",
+  "tiktok": "Decreto para vender terras de pequenos agricultores à China? É mentira. A Lupa checou o vídeo que viralizou no Instagram, Facebook e TikTok e não encontrou decreto nenhum; em nota, o Incra disse que desde 2023 não houve alteração nas regras de compra de terra por estrangeiros. A Lei 5.709/1971 limita estrangeiros a um quarto da área de cada município, e só o Congresso pode mudar isso. Decreto de verdade sai no Diário Oficial, com número e data. Fonte: Lupa (07/12), nota do Incra, Aos Fatos e Estadão Verifica. #verdadeoumentira #fakenews #agricultura #china #brasilem3"
+ }
+}
