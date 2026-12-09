@@ -498,5 +498,40 @@
    "instagram_tiktok": 461352415,
    "youtube": 461352436
   }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 72.4,
+  "assunto": "O dia em 3: Senado pauta a PEC do ajuste fiscal direto no plenário em 9/12 (gasto só cresce 1,8% acima da inflação; governo diz que não corta benefício, oposição fala em corte na saúde; resultado da votação ainda não saíra às 20h); Feirão Serasa Limpa Nome prorrogado até 18/12 (dívidas por até R$ 50); Palmeiras 2 x 1 Toluca, pega o Sundowns sábado (12/12), 14h; atualização: Copom manteve a Selic em 13,75% (2ª vez seguida, unânime); amanhã (10/12) Bolsa Família de dezembro sai para todos os finais de NIS",
+  "spec": "specs/2026-12-09_21h.json",
+  "carrossel": "specs/2026-12-09_carrossel.json",
+  "metricool": {
+   "tiktok": 461636775,
+   "instagram_carrossel": 461636789
+  }
+ },
+ {
+  "data": "2026-12-09",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 09/12: PEC do ajuste fiscal no Senado (06h), Feirão Serasa até 18/12 (11h), verdade ou mentira #7 terras à China (13h), Palmeiras 2 x 1 Toluca (18h)",
+  "duracao": 184.0,
+  "spec": "specs/2026-12-09_edicao.json",
+  "video": "videos/semana/2026-12-09_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-09_06h",
+   "2026-12-09_11h",
+   "2026-12-09_13h",
+   "2026-12-09_18h"
+  ],
+  "metricool": {
+   "youtube": 461641510
+  }
  }
 ]
