@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-09_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Serasa · Agência Gov, Metrópoles, Agência Brasil, O Povo, Diário de Minas",
+ "keywords": [
+  "44",
+  "50",
+  "18",
+  "99",
+  "36",
+  "seis",
+  "graça",
+  "Correios"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Feirão da Serasa: 44 milhões de dívidas por até 50 reais.",
+   "params": {
+    "top_text": "FEIRÃO LIMPA NOME",
+    "big_text": "44 MI",
+    "bottom_text": "DÍVIDAS SAEM POR ATÉ R$ 50",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Prorrogaram: agora vai até 18 de dezembro.",
+   "params": {
+    "src": "assets/fotos/serasa_fachada.jpg",
+    "credit": "Rovena Rosa/Agência Brasil",
+    "text": "Até 18/12, 23h59",
+    "cue": "Prorrogaram"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quiz",
+   "voice": "Chuta aí... o desconto chega a quanto?",
+   "voice2": "Até 99 por cento.",
+   "params": {
+    "title": "O DESCONTO CHEGA A...",
+    "options": [
+     "50%",
+     "80%",
+     "99%"
+    ],
+    "correct": 2,
+    "reveal_stamp": "ATÉ 99%"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Detalhe: um em cada seis brasileiros tem oferta e nem olhou.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "07/12",
+      "text": "Após conceder R$ 24 bilhões em descontos, Serasa prorroga Feirão Limpa Nome",
+      "cue": "Detalhe"
+     },
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "08/12",
+      "text": "Serasa prorroga prazo para renegociação de dívidas",
+      "cue": "seis"
+     },
+     {
+      "source": "O Povo",
+      "domain": "opovo.com.br",
+      "date": "08/12",
+      "text": "Feirão Limpa Nome segue até 18 de dezembro nos Correios",
+      "cue": "oferta"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "A Serasa quer que mais gente descubra as condições.",
+   "params": {
+    "name": "Aline Maciel",
+    "role": "diretora da Serasa · 07/12",
+    "initials": "AM",
+    "color": "yellow",
+    "quote": "A prorrogação do Feirão amplia esse prazo e permite que ainda mais brasileiros descubram…",
+    "source": "via Diário de Minas e Tribuna Popular"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "De graça: no site ou nos Correios, com documento com foto.",
+   "voice2": "Conhece alguém de nome sujo? Manda pra ele: vai até dia 18.",
+   "params": {
+    "title": "Como negociar",
+    "big_text": "DE GRAÇA",
+    "sub_text": "SITE OU CORREIOS · DOC. COM FOTO",
+    "color": "green",
+    "icon": "check",
+    "icon_color": "white",
+    "cue": "graça",
+    "sub_cue": "Correios",
+    "text2": [
+     "Nome sujo?",
+     "Feirão até *18/12*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "post": {
+  "instagram": "Nome sujo? 44 milhões de dívidas podem ser quitadas por até R$ 50 no Feirão Limpa Nome.\nA Serasa prorrogou o feirão até 18 de dezembro (23h59), com descontos de até 99%. Segundo a Serasa, cerca de 36 milhões de brasileiros têm ofertas e ainda não consultaram. Até agora foram 7,9 milhões de dívidas negociadas e R$ 24 bilhões em descontos.\nComo fazer: de graça, no site serasalimpanome.com.br, no app da Serasa ou em mais de 7 mil agências dos Correios, levando documento oficial com foto.\nVocê vai usar o 13º pra limpar o nome?\nFonte: Serasa, via Agência Gov, Metrópoles, Agência Brasil e O Povo\n#brasilem3 #noticias #serasa #dividas #limpanome",
+  "tiktok_title": "Feirão Limpa Nome prorrogado: dívidas por até R$ 50",
+  "tiktok": "Feirão Serasa Limpa Nome vai até 18/12: 44 milhões de dívidas podem ser quitadas por até R$ 50 e o desconto chega a 99%. De graça, no site ou nos Correios. Fonte: Serasa, via Agência Gov e Metrópoles. #brasilem3 #noticias #serasa #dividas #limpanome",
+  "youtube_title": "Feirão Limpa Nome prorrogado até 18/12: dívidas por até R$ 50 #shorts",
+  "youtube_desc": "Feirão Serasa Limpa Nome prorrogado até 18 de dezembro de 2026 (23h59). Segundo a Serasa, 44 milhões de dívidas podem ser quitadas por até R$ 50, com descontos de até 99%, e cerca de 36 milhões de brasileiros têm ofertas que ainda não consultaram. Desde o início do feirão, em 3 de novembro, foram 4,5 milhões de pessoas atendidas, 7,9 milhões de dívidas negociadas e R$ 24 bilhões em descontos (9,3% a mais que no ano passado), com mais de 3,3 mil empresas parceiras. \"A prorrogação do Feirão amplia esse prazo e permite que ainda mais brasileiros descubram suas condições de negociação\", disse Aline Maciel, diretora da Serasa. A negociação é gratuita no site serasalimpanome.com.br, no app da Serasa ou em mais de 7 mil agências dos Correios, com documento oficial com foto.\nFontes: Agência Gov, Metrópoles, Agência Brasil (Radioagência Nacional), O Povo, Diário de Minas, Tribuna Popular.\nFoto: Rovena Rosa/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #serasa #dividas #shorts",
+  "youtube_tags": [
+   "Feirão Limpa Nome",
+   "Serasa",
+   "dívidas",
+   "nome sujo",
+   "renegociação de dívidas",
+   "13º salário",
+   "notícias"
+  ],
+  "first_comment": "Você vai usar o 13º pra limpar o nome? 👇"
+ }
+}
