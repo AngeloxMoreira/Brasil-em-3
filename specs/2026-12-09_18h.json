@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-09_18h",
+ "formato": "numero",
+ "assunto": 3,
+ "fonte": "Gazeta Esportiva · Bahia Notícias · Tribuna de Jundiaí · ESPN",
+ "keywords": [
+  "Palmeiras",
+  "Toluca",
+  "semifinal",
+  "Flaco",
+  "cansaço",
+  "Sosa",
+  "PSG",
+  "Sundowns",
+  "16",
+  "final"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Toloca": "Toluca",
+  "toluca": "Toluca",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Sossa": "Sosa",
+  "Flako": "Flaco",
+  "Abel.": "Abel"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Palmeiras dois a um no Toluca... e tá na semifinal do Intercontinental.",
+   "legenda": false,
+   "params": {
+    "top_text": "PALMEIRAS VENCE O TOLUCA",
+    "big_text": "2 x 1",
+    "bottom_text": "E VAI À SEMIFINAL",
+    "color": "green",
+    "icon": "check",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Flaco López abriu, o Toluca empatou... e no segundo tempo o cansaço pesou.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Gazeta Esportiva",
+      "domain": "gazetaesportiva.com",
+      "date": "09/12",
+      "text": "Palmeiras vence o Toluca com gol de Sosa e vai à semi do Intercontinental",
+      "cue": "Flaco"
+     },
+     {
+      "source": "Bahia Notícias",
+      "domain": "bahianoticias.com.br",
+      "date": "09/12",
+      "text": "Palmeiras vence Toluca por 2 a 1 e avança na Copa Intercontinental da Fifa",
+      "cue": "empatou"
+     },
+     {
+      "source": "Tribuna de Jundiaí",
+      "domain": "tribunadejundiai.com.br",
+      "date": "09/12",
+      "text": "Palmeiras vence o Toluca, conquista o Dérbi das Américas e avança no Intercontinental",
+      "cue": "cansaço"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: o gol da vitória veio no fim. Sosa.",
+   "legenda": false,
+   "params": {
+    "title": "QUEM DECIDIU",
+    "big_text": "SOSA",
+    "sub_text": "GOL NA RETA FINAL",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "Sosa",
+    "sub_cue": "fim"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na véspera, o Abel disse que o PSG tava longe... agora falta um jogo.",
+   "legenda": false,
+   "params": {
+    "name": "Abel Ferreira",
+    "role": "técnico do Palmeiras · coletiva em Doha, 08/12",
+    "initials": "AF",
+    "color": "green",
+    "quote": "PSG neste momento está longe… todo nosso foco é amanhã contra o Toluca",
+    "source": "via ESPN"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Sábado, duas da tarde, é o Sundowns. Passou? Final com o PSG, dia 16.",
+   "legenda": false,
+   "params": {
+    "title": "O que vem agora",
+    "cards": [
+     {
+      "big": "SÁB 12/12",
+      "small": "x SUNDOWNS · 14H",
+      "color": "yellow",
+      "cue": "Sundowns"
+     },
+     {
+      "big": "16/12",
+      "small": "FINAL x PSG",
+      "color": "gold",
+      "cue": "PSG"
+     }
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "Quem passa sábado? Manda pro palmeirense: falta uma vitória pra final.",
+   "legenda": false,
+   "params": {
+    "line1": "QUEM PASSA",
+    "line2": "SÁBADO?",
+    "comment_cue": "palmeirense",
+    "comment_text": "MANDA PRO PALMEIRENSE",
+    "options": [
+     {
+      "label": "Palmeiras",
+      "color": "green"
+     },
+     {
+      "label": "Sundowns",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Palmeiras 2 x 1 Toluca: Verdão vence em Doha e vai à semifinal do Intercontinental ⚽\nFlaco López abriu o placar, Nicolás Castro empatou para o Toluca ainda no primeiro tempo e Ramón Sosa fez o gol da vitória na reta final, depois de um erro do Toluca (Gazeta Esportiva, Bahia Notícias). Com a vitória, o Palmeiras também levou o Dérbi das Américas (Tribuna de Jundiaí).\nAgora é o Mamelodi Sundowns, da África do Sul, no sábado (12/12), às 14h. Quem passar enfrenta o PSG na final, em 16/12.\nQuem passa no sábado?\nFonte: Gazeta Esportiva, Bahia Notícias, Tribuna de Jundiaí, ESPN.\n#brasilem3 #noticias #palmeiras #intercontinental #futebol",
+  "instagram_first_comment": "Quem passa no sábado: Palmeiras ou Sundowns? ⚽ E na final contra o PSG, dá jogo?",
+  "tiktok_title": "Palmeiras 2 x 1 Toluca: Verdão na semi do Intercontinental",
+  "tiktok": "Palmeiras vence o Toluca por 2 a 1 em Doha, com gols de Flaco López e Ramón Sosa, e pega o Sundowns no sábado (12/12), 14h; a final contra o PSG é em 16/12. Fonte: Gazeta Esportiva, Bahia Notícias. #brasilem3 #palmeiras #intercontinental #futebol",
+  "youtube_title": "Palmeiras 2 x 1 Toluca: Verdão vai à semifinal do Intercontinental #shorts",
+  "youtube_desc": "Palmeiras venceu o Toluca, do México, por 2 a 1 nesta quarta-feira (09/12), no Estádio Jassim Bin Hamad, em Doha, no Catar, pela Copa Intercontinental da Fifa. Flaco López abriu o placar no primeiro tempo, Nicolás Castro empatou para o Toluca ainda na etapa inicial e Ramón Sosa marcou o gol da vitória na reta final, depois de um erro do Toluca (Gazeta Esportiva, Bahia Notícias). Com o resultado, o Palmeiras também conquistou o Dérbi das Américas (Tribuna de Jundiaí). Na véspera, em coletiva em Doha, Abel Ferreira disse que \"PSG neste momento está longe\" e que todo o foco era o Toluca (ESPN). O próximo adversário é o Mamelodi Sundowns, da África do Sul, no sábado (12/12), às 14h (de Brasília), na Copa Challenger; o vencedor enfrenta o PSG na final, em 16/12.\n\nFontes: Gazeta Esportiva (09/12), Bahia Notícias (09/12), Tribuna de Jundiaí (09/12), ESPN (08/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #palmeiras #intercontinental #futebol #shorts",
+  "youtube_tags": [
+   "palmeiras",
+   "palmeiras x toluca",
+   "copa intercontinental 2026",
+   "dérbi das américas",
+   "ramón sosa",
+   "abel ferreira",
+   "brasil em 3"
+  ]
+ }
+}
