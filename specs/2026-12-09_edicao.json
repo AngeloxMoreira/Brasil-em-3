@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-09_edicao",
+  "periodo": "qua · 09/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: a PEC do ajuste fiscal no Senado, o feirão da Serasa, o boato das terras e o Palmeiras.",
+  "outro": "Se inscreve: amanhã às nove e meia tem a edição com o resultado da PEC e o Bolsa Família.",
+  "capitulos": [
+    {"video": "videos/2026-12-09_06h_instagram_tiktok.mp4", "titulo": "Senado pode votar hoje a PEC do ajuste fiscal", "area": "política", "dado": "1,8%", "cor": "blue"},
+    {"video": "videos/2026-12-09_11h_instagram_tiktok.mp4", "titulo": "Feirão Serasa: dívidas por até R$ 50 até 18/12", "area": "bolso", "dado": "ATÉ R$ 50", "cor": "yellow"},
+    {"video": "videos/2026-12-09_13h_instagram_tiktok.mp4", "titulo": "É falso o decreto que venderia terras de agricultores à China", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-09_18h_instagram_tiktok.mp4", "titulo": "Palmeiras vence o Toluca e vai à semifinal do Intercontinental", "area": "futebol", "dado": "2 x 1", "cor": "green"}
+  ]
+}

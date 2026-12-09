@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-09_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "TV Senado · O Tempo · Serasa/Agência Brasil · Gazeta Esportiva · Agência Gov",
+ "keywords": [
+  "1,8%",
+  "Senado",
+  "Serasa",
+  "50",
+  "18",
+  "Palmeiras",
+  "Toluca",
+  "Sundowns",
+  "13,75%",
+  "Bolsa",
+  "Família",
+  "NIS",
+  "10"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Toloca": "Toluca",
+  "toluca": "Toluca",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Serasá": "Serasa",
+  "Selique": "Selic",
+  "selique": "Selic",
+  "Celic": "Selic",
+  "celic": "Selic",
+  "nís": "NIS",
+  "Nís": "NIS",
+  "Caixatem": "Caixa Tem",
+  "Tom Lucca": "Toluca",
+  "Lucca": "Toluca",
+  "Sundons": "Sundowns",
+  "Ferão": "Feirão",
+  "Qatar": "Catar",
+  "correios": "Correios"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Senado colocou pra votar hoje a PEC do ajuste fiscal, direto no plenário. Na prática, o gasto do governo só cresce 1,8% acima da inflação... o governo diz que não corta benefício, e a oposição fala em corte na saúde.",
+   "params": {
+    "items": [
+     {
+      "title": "Ajuste fiscal",
+      "big": "1,8%",
+      "line": "Teto de gasto acima da inflação; Senado vota hoje",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Feirão Serasa",
+      "big": "ATÉ 18/12",
+      "line": "Dívida por até R$ 50, de graça, no site ou nos Correios",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Palmeiras no Catar",
+      "big": "2 x 1",
+      "line": "Venceu o Toluca; sábado pega o Sundowns",
+      "color": "green",
+      "cue": "futebol"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo: o feirão da Serasa foi prorrogado até o dia 18. Tem dívida que dá pra quitar por até 50 reais, tá? É de graça, no site ou nos Correios. E no futebol... o Palmeiras ganhou do Toluca por dois a um, no Catar. Sábado, às duas da tarde, pega o Sundowns valendo vaga na final."
+  },
+  {
+   "type": "headline",
+   "voice": "Atualização da noite: o Banco Central manteve os juros em 13,75%, pela segunda vez seguida. Ou seja... empréstimo e cartão continuam caros.",
+   "params": {
+    "source": "O Tempo",
+    "text": "Em última reunião do ano, Copom mantém taxa Selic em 13,75%",
+    "url": "otempo.com.br/economia/2026/12/9/em-ultima-reuniao-do-ano-copom-mantem-taxa-selic-em-13-75",
+    "date": "09/12/2026",
+    "mark": "mantém taxa Selic",
+    "cue": "juros"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O Bolsa Família de dezembro cai pra todo mundo no mesmo dia.",
+   "voice2": "Qualquer final de NIS, tá? Antes ia até o dia 14... agora é tudo amanhã, e dá pra mexer no dinheiro pelo Caixa Tem.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "DIA 10",
+    "sub_text": "BOLSA FAMÍLIA PRA TODOS",
+    "color": "gold",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "Bolsa",
+    "text2": [
+     "TODOS OS FINAIS",
+     "DE NIS"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem recebe o Bolsa Família e esperava o dia 14: o dinheiro sai amanhã.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Ajuste fiscal",
+      "color": "blue"
+     },
+     {
+      "label": "Feirão Serasa",
+      "color": "yellow"
+     },
+     {
+      "label": "Palmeiras",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã a gente conta como terminou a votação da PEC.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã a gente conta como terminou a votação da PEC.",
+ "post": {
+  "tiktok_title": "O dia em 3: ajuste fiscal, Serasa e Palmeiras",
+  "tiktok": "Os 3 assuntos de 9/12: Senado pauta a PEC do ajuste fiscal direto no plenário (gasto só cresce 1,8% acima da inflação; governo diz que não corta benefício, oposição fala em corte na saúde); Feirão Serasa Limpa Nome prorrogado até 18/12, com dívidas por até R$ 50; Palmeiras vence o Toluca por 2 a 1 e pega o Sundowns no sábado (12/12), 14h. À noite, o Copom manteve a Selic em 13,75%. Amanhã (10/12), o Bolsa Família de dezembro sai para todos os finais de NIS. Fontes: TV Senado, O Tempo, Serasa, Gazeta Esportiva, Agência Gov. #brasilem3 #noticias #resumododia #bolsafamilia #palmeiras"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-09_carrossel",
+ "data": "QUA · 09/12/2026",
+ "items": [
+  {
+   "area": "Contas do governo",
+   "titulo": "Senado pauta a PEC do ajuste fiscal",
+   "big": "1,8%",
+   "linhas": [
+    "Gasto só cresce isso acima da inflação; saúde e educação ficam fora",
+    "Governo diz que não corta benefício; oposição fala em corte na saúde"
+   ],
+   "fonte": "TV Senado · O Tempo · 09/12",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Feirão Serasa vai até 18/12",
+   "big": "ATÉ R$ 50",
+   "linhas": [
+    "44 milhões de dívidas podem ser quitadas por até R$ 50, com até 99% de desconto",
+    "De graça: no site, no app ou nos Correios, com documento com foto"
+   ],
+   "fonte": "Serasa · Agência Brasil · Metrópoles",
+   "cor": "yellow",
+   "icon": "coin"
+  },
+  {
+   "area": "Esporte",
+   "titulo": "Palmeiras vence o Toluca no Catar",
+   "big": "2 x 1",
+   "linhas": [
+    "Flaco López abriu, o Toluca empatou e Ramón Sosa fez o da vitória no fim",
+    "Sábado (12/12), às 14h, pega o Sundowns; a final contra o PSG é dia 16"
+   ],
+   "fonte": "Gazeta Esportiva · Bahia Notícias",
+   "cor": "green",
+   "icon": "check"
+  }
+ ]
+}
