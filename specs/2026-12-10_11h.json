@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-10_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Decreto 13.200 · CNN Brasil, SBT News, Terra/Reuters, agência eixos",
+ "keywords": [
+  "31",
+  "89",
+  "19",
+  "posto",
+  "renova",
+  "zerado"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Gasolina e etanol: sem imposto federal até o dia 31.",
+   "params": {
+    "lines": [
+     "Gasolina e etanol",
+     "*sem imposto federal*",
+     "até *31/12*"
+    ],
+    "icon": "cart",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Era pra acabar ontem... o decreto de hoje esticou até o fim do ano.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "10/12",
+      "text": "Governo prorroga desoneração da gasolina e etanol até 31 de dezembro",
+      "cue": "acabar"
+     },
+     {
+      "source": "SBT News",
+      "domain": "sbtnews.sbt.com.br",
+      "date": "10/12",
+      "text": "Governo prorroga isenção de impostos sobre gasolina e etanol até 31/12",
+      "cue": "decreto"
+     },
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "10/12",
+      "text": "Governo prorroga até 31 de dezembro desoneração da gasolina e do etanol",
+      "cue": "esticou"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na gasolina pura, 89 centavos a menos por litro. No etanol, 19.",
+   "params": {
+    "title": "Imposto a menos por litro",
+    "big_text": "R$ 0,89",
+    "sub_text": "GASOLINA PURA · ETANOL: R$ 0,19",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "89",
+    "sub_cue": "etanol"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Detalhe: o preço na bomba... quem define é cada posto.",
+   "params": {
+    "src": "assets/fotos/posto_gasolina2.jpg",
+    "credit": "José Cruz/Agência Brasil",
+    "text": "Preço final: cada posto define",
+    "cue": "posto"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Por quê? A Fazenda diz que o risco no petróleo continua.",
+   "params": {
+    "name": "Ministério da Fazenda",
+    "role": "sobre a prorrogação · 10/12",
+    "initials": "MF",
+    "color": "yellow",
+    "quote": "A prorrogação se justifica pela persistência de riscos de oferta…",
+    "source": "via SBT News"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Depois do dia 31, o governo decide se renova.",
+   "voice2": "Conhece quem roda de aplicativo? Manda pra ele: até o fim do mês, segue zerado.",
+   "params": {
+    "title": "Imposto zerado",
+    "big_text": "ATÉ 31/12",
+    "sub_text": "DEPOIS: GOVERNO DECIDE SE RENOVA",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "31",
+    "sub_cue": "renova",
+    "text2": [
+     "Roda de app?",
+     "Zerado até *31/12*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "post": {
+  "instagram": "Gasolina e etanol continuam sem imposto federal até 31 de dezembro.\nO decreto publicado hoje (10/12) no Diário Oficial estica a desoneração, que acabaria ontem (9/12). Segundo o Ministério da Fazenda, são R$ 0,89 a menos de PIS/Cofins e Cide por litro de gasolina pura (antes da mistura com etanol) e R$ 0,19 por litro de etanol. O preço final na bomba depende de cada posto.\nVocê já viu diferença no posto da sua rua?\nFonte: Decreto 13.200, via CNN Brasil, SBT News, Terra/Reuters e agência eixos\n#brasilem3 #noticias #gasolina #etanol #combustivel",
+  "tiktok_title": "Gasolina e etanol: imposto federal zerado até 31/12",
+  "tiktok": "Gasolina e etanol seguem sem PIS/Cofins até 31/12: R$ 0,89 a menos por litro de gasolina pura e R$ 0,19 no etanol, segundo a Fazenda. Depois disso, o governo decide se renova. Fonte: Decreto 13.200, via CNN Brasil e SBT News. #brasilem3 #noticias #gasolina #etanol #combustivel",
+  "youtube_title": "Gasolina e etanol: imposto federal zerado até 31/12 #shorts",
+  "youtube_desc": "Gasolina e etanol seguem sem tributos federais até 31 de dezembro de 2026. O Decreto 13.200, assinado em 9/12 e publicado no Diário Oficial em 10/12, prorroga a desoneração que terminaria em 9/12: PIS/Pasep, Cofins e Cide zerados na gasolina (menos a de aviação) e PIS/Pasep e Cofins zerados no etanol hidratado. Segundo o Ministério da Fazenda, o efeito é de R$ 0,89 por litro de gasolina A (a gasolina pura, antes da mistura com etanol) e de R$ 0,19 por litro de etanol; a subvenção de R$ 0,428 por litro ao etanol também continua. \"A prorrogação se justifica pela persistência de riscos de oferta e pela exposição do mercado brasileiro\", disse a Fazenda, citada pelo SBT News. O preço final na bomba é definido por cada posto. Na véspera, o governo também abriu crédito extraordinário de R$ 15,4 bilhões para a subvenção ao diesel (MP 1.406). Depois de 31/12, cabe ao governo decidir se renova a medida.\nFontes: CNN Brasil, SBT News, Terra (Reuters), agência eixos, A Crítica, Atlas Público (Diário Oficial da União).\nFoto: José Cruz/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #gasolina #etanol #shorts",
+  "youtube_tags": [
+   "gasolina",
+   "etanol",
+   "imposto da gasolina",
+   "desoneração",
+   "preço da gasolina",
+   "combustível",
+   "notícias"
+  ],
+  "first_comment": "O preço caiu no posto da sua rua? Conta aqui 👇"
+ }
+}
