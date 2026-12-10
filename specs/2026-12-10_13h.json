@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-10_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (06/12) · Lupa (08/12) · Aos Fatos (09/12) · Senappen · Lei 14.843/2024",
+ "keywords": [
+  "Mentira",
+  "50",
+  "2024",
+  "semiaberto",
+  "estudar",
+  "4,4%",
+  "Senappen",
+  "estado"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "50 mil presos soltos na rua até o dia 18 de dezembro?",
+   "params": {
+    "lines": [
+     "*50 mil presos*",
+     "soltos até",
+     "*18 de dezembro*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse alerta rodou no WhatsApp, no Facebook e no TikTok, como se fosse aviso das polícias. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Polícias alertam: 50 mil presos serão liberados na \"última saidinha\", até 18/12",
+    "who": "alerta que viralizou no WhatsApp, Facebook e TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Três agências checaram. Nenhuma polícia soltou esse alerta... e o texto é praticamente o mesmo desde 2024.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "06/12/2026",
+      "text": "É falso que 50 mil presos serão liberados até 18 de dezembro…",
+      "cue": "Três"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "08/12/2026",
+      "text": "É falso que polícias emitiram alerta por ‘saidinhas’ de fim de ano",
+      "cue": "Nenhuma"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "09/12/2026",
+      "text": "É falso alerta sobre ‘saidinha de Natal’ de 50 mil presos",
+      "cue": "texto"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "A Secretaria de Segurança de Minas respondeu à Aos Fatos: esse número é de uma notícia falsa que roda desde 2024.",
+   "params": {
+    "name": "Sejusp-MG",
+    "role": "Secretaria de Justiça e Segurança Pública de Minas Gerais",
+    "initials": "MG",
+    "color": "yellow",
+    "quote": "…número faz parte de uma notícia falsa que circula nas redes sociais desde 2024…",
+    "source": "via Aos Fatos · 09/12"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E a tal saidinha? Aí que tá: uma lei de abril de 2024 acabou com a saída pra visitar a família.",
+   "params": {
+    "src": "assets/fotos/presidio_torre.jpg",
+    "credit": "Marcelo Camargo/Agência Brasil",
+    "text": "Desde 2024: sem visita à família",
+    "cue": "família"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na regra nova, só sai preso do semiaberto que vai estudar. Detalhe: quem cometeu o crime antes da lei ainda pode ter a saída antiga.",
+   "params": {
+    "title": "O que a lei deixa",
+    "big_text": "SÓ PRA ESTUDAR",
+    "sub_text": "PRESO DO SEMIABERTO",
+    "color": "yellow",
+    "icon": "book",
+    "icon_color": "yellow",
+    "cue": "estudar",
+    "sub_cue": "semiaberto"
+   },
+   "legenda": false
+  },
+  {
+   "type": "bars",
+   "voice": "E quem não volta? Pela Senappen, no segundo semestre de 2025 foram 123 mil saídas... e 4,4% não voltaram. Em 2023 eram 6,3%.",
+   "params": {
+    "header": "Não voltaram da saída",
+    "items": [
+     {
+      "label": "2º semestre 2025",
+      "value": 4.44,
+      "display": "4,4%",
+      "color": "yellow",
+      "cue": "123"
+     },
+     {
+      "label": "2º semestre 2024",
+      "value": 4.38,
+      "display": "4,4%",
+      "color": "yellow",
+      "cue": "voltaram"
+     },
+     {
+      "label": "2º semestre 2023",
+      "value": 6.32,
+      "display": "6,3%",
+      "color": "red",
+      "cue": "2023"
+     }
+    ],
+    "max": 8,
+    "decimals": 1
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Alerta de verdade diz qual polícia, qual estado e qual data. Esse não diz nada disso.",
+   "voice2": "Se esse alerta caiu no grupo da família... responde com esse vídeo.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "QUAL POLÍCIA?",
+    "sub_text": "ALERTA REAL TEM ESTADO E DATA",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "polícia",
+    "sub_cue": "estado",
+    "text2": [
+     "Caiu no grupo",
+     "da família?",
+     "*Responde com*",
+     "*esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Saidinha de 50 mil presos? Verdade ou mentira #8",
+  "tiktok": "Saidinha de 50 mil presos até 18 de dezembro, com alerta das polícias? É mentira. Boatos.org, Lupa e Aos Fatos checaram: nenhuma polícia emitiu esse aviso, e o texto circula quase igual desde 2024. A Lei 14.843/2024 acabou com a saída para visitar a família; na regra nova, só sai preso do semiaberto para estudar. Pela Senappen, 4,4% não voltaram no 2º semestre de 2025. Alerta de verdade diz qual polícia, qual estado e qual data. Fonte: Boatos.org, Lupa, Aos Fatos, Senappen. #verdadeoumentira #fakenews #saidinha #brasilem3"
+ }
+}
