@@ -533,5 +533,19 @@
   "metricool": {
    "youtube": 461641510
   }
+ },
+ {
+  "data": "2026-12-10",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política",
+  "duracao": 37.4,
+  "assunto": "Câmara aprova (9/12, 361 a 122, 2 abstenções) o PL 6.155/2026 do pacote fiscal: Cide-Digital de 5% sobre a receita das big techs no Brasil, CSLL dos bancos de 20% para 25%, IR de 5% em LCI/LCA/CRI/CRA novas; relator Claudio Cajado tirou o IR mínimo da renda alta do agro e o único destaque aprovado retirou a legalização dos vapes; vai ao Senado (se mudar, volta à Câmara); Paulo Pimenta (PT-RS, líder do governo): mira as grandes plataformas; Pedro Lupion (Republicanos-PR): governo quer tributar investimento",
+  "spec": "specs/2026-12-10_06h.json",
+  "metricool": {
+   "instagram_tiktok": 461981233,
+   "youtube": 461981241
+  }
  }
 ]
