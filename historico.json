@@ -547,5 +547,19 @@
    "instagram_tiktok": 461981233,
    "youtube": 461981241
   }
+ },
+ {
+  "data": "2026-12-10",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/combustível",
+  "duracao": 39.6,
+  "assunto": "Gasolina e etanol seguem sem tributos federais até 31/12: Decreto 13.200 (assinado 9/12, DOU 10/12) prorroga a desoneração que acabaria em 9/12 (PIS/Pasep, Cofins e Cide na gasolina; PIS/Pasep e Cofins no etanol hidratado); segundo a Fazenda, R$ 0,89 por litro de gasolina A (pura, antes da mistura) e R$ 0,19 no etanol; subvenção de R$ 0,428/l ao etanol mantida; Fazenda: \"A prorrogação se justifica pela persistência de riscos de oferta...\" (via SBT News); preço na bomba depende de cada posto; depois de 31/12 o governo decide se renova",
+  "spec": "specs/2026-12-10_11h.json",
+  "metricool": {
+   "instagram_tiktok": 462325664,
+   "youtube": 462325692
+  }
  }
 ]
