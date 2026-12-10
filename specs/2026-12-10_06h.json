@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-10_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Agência Brasil · Agência Senado · Exame (9 e 10/12/2026)",
+ "keywords": [
+  "imposto",
+  "361",
+  "Senado",
+  "bancos",
+  "plataformas",
+  "investimento",
+  "Câmara",
+  "LCI",
+  "LCA",
+  "Paga",
+  "Saiu",
+  "agro"
+ ],
+ "caption_fix": {
+  "lci": "LCI",
+  "lca": "LCA",
+  "LCi": "LCI",
+  "LCa": "LCA",
+  "bigtechs": "big techs",
+  "Bigtechs": "Big techs"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Big techs e bancos vão pagar mais imposto. A Câmara aprovou ontem.",
+   "params": {
+    "lines": [
+     "*Big* *techs* e *bancos*",
+     "vão pagar *mais* *imposto*",
+     "Câmara: *361* *a* *122*"
+    ],
+    "icon": "building",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... é o pacote fiscal do governo. Agora vai pro Senado.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "09/12",
+      "text": "Câmara aprova projeto de pacote fiscal do governo",
+      "cue": "Olha"
+     },
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "09/12",
+      "text": "Câmara aprova projeto do pacote fiscal que taxa big techs e bancos",
+      "cue": "pacote"
+     },
+     {
+      "source": "Agência Senado",
+      "domain": "senado.leg.br",
+      "date": "10/12",
+      "text": "Aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+      "cue": "Senado"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Paga mais: big techs, bancos e LCI ou LCA nova. Saiu o imposto mínimo do agro.",
+   "params": {
+    "header": "O que o texto muda",
+    "left": {
+     "label": "Ficou de fora",
+     "lines": [
+      "IR mínimo",
+      "do agro",
+      "Liberar vape"
+     ],
+     "cue": "Saiu",
+     "icon": "check"
+    },
+    "right": {
+     "label": "Paga mais",
+     "lines": [
+      "Big techs: 5%",
+      "Bancos: 20%→25%",
+      "LCI e LCA novas: 5%"
+     ],
+     "cue": "Paga",
+     "icon": "coin"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Pro líder do governo, o alvo são as grandes plataformas.",
+   "params": {
+    "name": "Paulo Pimenta",
+    "role": "deputado (PT-RS), líder do governo na Câmara",
+    "initials": "P",
+    "color": "blue",
+    "quote": "…grandes plataformas, que detêm um percentual enorme do comércio e dos serviços…",
+    "source": "via Exame · 09/12"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Quem critica diz que o governo tributa investimento.",
+   "params": {
+    "name": "Pedro Lupion",
+    "role": "deputado (Republicanos-PR), no plenário",
+    "initials": "L",
+    "color": "yellow",
+    "quote": "O mesmo governo que diz que precisa incentivar investimento quer tributar investimento.",
+    "source": "via Agência Brasil · 08/12"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Se o Senado mudar o texto, ele volta pra Câmara.",
+   "voice2": "Conhece alguém que investe em LCI ou LCA? Manda pra essa pessoa.",
+   "params": {
+    "title": "E agora?",
+    "big_text": "SENADO",
+    "sub_text": "SE MUDAR, VOLTA À CÂMARA",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "yellow",
+    "cue": "Senado",
+    "sub_cue": "volta",
+    "text2": [
+     "Investe em LCI ou LCA?",
+     "*Manda esse vídeo*",
+     "Novas: 5% de IR"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Investe em LCI ou LCA? As novas podem passar a pagar 5% de Imposto de Renda.\nA Câmara aprovou na noite de 9/12, por 361 votos a 122, o projeto do pacote fiscal (PL 6.155/2026): big techs pagam 5% sobre o que faturam no Brasil e a contribuição dos bancos (CSLL) sobe de 20% para 25%. O imposto mínimo para a renda alta do agro ficou de fora, e a liberação dos cigarros eletrônicos foi retirada do texto. Agora o projeto vai ao Senado.\nQuem defende diz que a conta vai para as grandes plataformas e os bancos; quem critica diz que o governo tributa investimento.\nVocê acha justo?\nFonte: Agência Brasil, Agência Senado, Exame\n#brasilem3 #noticias #impostos #investimentos #bigtechs",
+  "instagram_first_comment": "Pra você: taxar big techs e bancos é o caminho certo para fechar as contas?",
+  "tiktok_title": "Big techs e bancos: Câmara aprova mais imposto",
+  "tiktok": "A Câmara aprovou por 361 a 122 o projeto do pacote fiscal: 5% para big techs, CSLL dos bancos de 20% para 25% e 5% de IR em LCI e LCA novas. Agora vai ao Senado. Fonte: Agência Brasil, Agência Senado. #brasilem3 #noticias #impostos #bigtechs",
+  "youtube_title": "Big techs e bancos: Câmara aprova imposto maior por 361 a 122 #shorts",
+  "youtube_desc": "A Câmara dos Deputados aprovou na noite de quarta-feira (9/12/2026), por 361 votos a 122 e 2 abstenções, o projeto do pacote fiscal do governo (PL 6.155/2026), com relatoria de Claudio Cajado (PP-BA). O texto cria a Cide-Digital, de 5% sobre a receita bruta das grandes plataformas digitais no Brasil, eleva a CSLL dos bancos de 20% para 25% e cria Imposto de Renda de 5% sobre LCI, LCA, CRI e CRA emitidas depois da lei. O relator retirou o imposto mínimo sobre a renda alta de produtores rurais, e o único destaque aprovado tirou do texto a legalização dos cigarros eletrônicos. O projeto agora vai ao Senado; se for alterado, volta à Câmara.\nO líder do governo na Câmara, Paulo Pimenta (PT-RS), diz que o projeto mira as grandes plataformas; o deputado Pedro Lupion (Republicanos-PR) critica a tributação de investimentos.\nFontes: Agência Brasil, Agência Senado, Exame.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #impostos #shorts",
+  "youtube_tags": [
+   "pacote fiscal",
+   "big techs",
+   "bancos",
+   "CSLL",
+   "LCI",
+   "LCA",
+   "Câmara dos Deputados",
+   "notícias"
+  ]
+ }
+}
