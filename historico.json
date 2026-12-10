@@ -561,5 +561,18 @@
    "instagram_tiktok": 462325664,
    "youtube": 462325692
   }
+ },
+ {
+  "data": "2026-12-10",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 74.7,
+  "area": "segurança/checagem",
+  "assunto": "Verdade ou mentira #8: é falso o alerta de que as polícias avisaram que 50 mil presos serão liberados até 18/12 na \"última saidinha\" (WhatsApp, Facebook e TikTok; texto quase igual desde 2024); Boatos.org (06/12), Lupa (08/12) e Aos Fatos (09/12) checaram: nenhuma polícia emitiu o aviso; Sejusp-MG à Aos Fatos: número faz parte de notícia falsa que circula desde 2024; Lei 14.843/2024 acabou com a saída para visitar a família, na regra nova só sai preso do semiaberto para estudar, não retroage; Senappen: 2º semestre 2025, 123.428 saídas e 4,44% não voltaram (6,32% no 2º sem. 2023); dica: alerta real diz qual polícia, estado e data",
+  "spec": "specs/2026-12-10_13h.json",
+  "metricool": {
+   "tiktok": 462568946
+  }
  }
 ]
