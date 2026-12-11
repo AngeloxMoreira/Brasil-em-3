@@ -574,5 +574,22 @@
   "metricool": {
    "tiktok": 462568946
   }
+ },
+ {
+  "data": "2026-12-11",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 77.1,
+  "assunto": "O dia em 3 (sem vídeos 06h/11h/13h/18h hoje: assuntos escolhidos na sessão das 21h): Câmara aprova em 2º turno a PEC do ajuste fiscal, 362 a 121 (gasto só cresce até 1,8% acima da inflação quando a dívida sobe; -30% fundo eleitoral, -10% emendas); IPCA de novembro 0,36% (outubro 0,14%), tomate +43,36%, alimentação no domicílio +2,01%, 12 meses 4,82% acima do teto de 4,5%; jornada máxima de 42 h começa 16/12, PGR Paulo Gonet pediu ao STF para adiar a 1ª etapa, julgamento no plenário virtual 14–15/12; amanhã (12/12) 14h Palmeiras x Mamelodi Sundowns, semifinal do Intercontinental (final 16/12 contra o PSG)",
+  "spec": "specs/2026-12-11_21h.json",
+  "carrossel": "specs/2026-12-11_carrossel.json",
+  "video": "videos/2026-12-11_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 464642859,
+   "instagram_carrossel": 464642903
+  },
+  "obs": "Edição do dia 21h30 não produzida: não houve vídeos de 06h, 11h, 13h nem 18h em 11/12 (produção parada desde 10/12 à tarde)."
  }
 ]
