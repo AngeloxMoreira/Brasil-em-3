@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-11_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "aRede · BMC News · Agência Brasil · CartaCapital · Lance!",
+ "keywords": [
+  "362",
+  "1,8%",
+  "Câmara",
+  "0,36%",
+  "43%",
+  "tomate",
+  "42",
+  "horas",
+  "STF",
+  "Palmeiras",
+  "Sundowns",
+  "PSG"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Sundons": "Sundowns",
+  "Qatar": "Catar",
+  "Pesegê": "PSG",
+  "PSJ": "PSG",
+  "Gonê": "Gonet",
+  "Goné": "Gonet",
+  "IPC A": "IPCA"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: a Câmara aprovou a PEC do ajuste fiscal, por 362 a 121. Na prática... quando a dívida sobe, o gasto do governo só cresce até 1,8% acima da inflação. E corta 30% do fundo eleitoral e 10% das emendas.",
+   "params": {
+    "items": [
+     {
+      "title": "Ajuste fiscal",
+      "big": "362 x 121",
+      "line": "Câmara aprova; gasto só cresce até 1,8% acima da inflação",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Inflação de novembro",
+      "big": "0,36%",
+      "line": "Mais que dobrou; tomate subiu 43% no mês",
+      "color": "red",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Escala 6x1 no STF",
+      "big": "42 HORAS",
+      "line": "Começa quarta (16); PGR pediu pra adiar",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo: a inflação mais que dobrou em novembro, foi pra 0,36%. Olha... o tomate subiu 43% num mês só, e a comida em casa ficou 2% mais cara. E o terceiro: a jornada máxima de 42 horas começa na quarta, tá? Só que o procurador-geral pediu ao STF pra adiar... e o julgamento é segunda e terça."
+  },
+  {
+   "type": "quote",
+   "voice": "Aí que tá: o IBGE culpa o clima. O tomate demorou a amadurecer... e faltou na feira. Em doze meses, a inflação já tá em 4,82%, acima do teto da meta.",
+   "params": {
+    "name": "Fernando Gonçalves",
+    "role": "Gerente do IPCA no IBGE",
+    "quote": "O clima atrasou a maturação do tomate, reduzindo a oferta",
+    "source": "via Agência Brasil",
+    "initials": "FG",
+    "color": "red"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O Palmeiras pega o Sundowns, da África do Sul, às duas da tarde, lá no Catar.",
+   "voice2": "Vale vaga na final do Intercontinental... e quem passar enfrenta o PSG na quarta.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "14H",
+    "sub_text": "PALMEIRAS x SUNDOWNS",
+    "color": "green",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "Palmeiras",
+    "text2": [
+     "VAGA NA FINAL",
+     "CONTRA O PSG"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem trabalha seis por um: se o STF não adiar, a jornada de 42 horas começa quarta, dia 16.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Ajuste fiscal",
+      "color": "blue"
+     },
+     {
+      "label": "Inflação",
+      "color": "red"
+     },
+     {
+      "label": "Escala 6x1",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: ajuste fiscal, inflação e escala 6x1",
+  "tiktok": "Os 3 assuntos de 11/12: a Câmara aprovou em 2º turno a PEC do ajuste fiscal, por 362 a 121 (com a dívida em alta, o gasto só cresce até 1,8% acima da inflação; corte de 30% no fundo eleitoral e de 10% nas emendas); a inflação de novembro foi de 0,36%, mais que o dobro de outubro, com tomate +43% e 4,82% em 12 meses, acima do teto da meta; e a jornada máxima de 42 horas começa em 16/12, mas o PGR pediu ao STF para adiar a primeira etapa (julgamento no plenário virtual em 14 e 15/12). Amanhã (12/12), 14h, Palmeiras x Mamelodi Sundowns no Intercontinental. Fontes: aRede, BMC News, Agência Brasil/IBGE, CartaCapital, Lance!. #brasilem3 #noticias #resumododia #inflacao #escala6x1"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-11_carrossel",
+ "data": "SEX · 11/12/2026",
+ "items": [
+  {
+   "area": "Contas do governo",
+   "titulo": "Câmara aprova a PEC do ajuste fiscal",
+   "big": "362 x 121",
+   "linhas": [
+    "Com a dívida em alta, o gasto só cresce até 1,8% acima da inflação",
+    "Corta 30% do fundo eleitoral e 10% das emendas parlamentares"
+   ],
+   "fonte": "aRede · BMC News · 11/12",
+   "cor": "blue",
+   "icon": "building"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Inflação mais que dobra em novembro",
+   "big": "0,36%",
+   "linhas": [
+    "Tomate subiu 43% no mês e a comida em casa, 2%",
+    "Em 12 meses: 4,82%, acima do teto da meta (4,5%)"
+   ],
+   "fonte": "IBGE · Agência Brasil · 11/12",
+   "cor": "red",
+   "icon": "cart"
+  },
+  {
+   "area": "Trabalho",
+   "titulo": "Jornada de 42 horas começa quarta (16)",
+   "big": "42 HORAS",
+   "linhas": [
+    "O procurador-geral pediu ao STF para adiar a primeira etapa do fim da 6x1",
+    "O STF julga no plenário virtual na segunda (14) e na terça (15)"
+   ],
+   "fonte": "CartaCapital · 11/12",
+   "cor": "yellow",
+   "icon": "clock"
+  }
+ ]
+}
