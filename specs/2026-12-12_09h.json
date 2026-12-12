@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-12_09h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "Agência Senado · Estadão Conteúdo (Terra) · BPMoney · RIC · Mix Vale (11 e 12/12/2026)",
+ "keywords": [
+  "2015",
+  "Constituição",
+  "174",
+  "308",
+  "lei",
+  "Justiça",
+  "contra",
+  "favor"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Empresa pode voltar a doar pra campanha. Tava proibido desde 2015.",
+   "params": {
+    "lines": [
+     "Empresa pode voltar",
+     "a *doar pra campanha*",
+     "proibido desde *2015*"
+    ],
+    "icon": "ballot",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Entrou na Constituição ontem... junto com a PEC do ajuste fiscal.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Terra / Estadão Conteúdo",
+      "domain": "terra.com.br",
+      "date": "11/12",
+      "text": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
+      "cue": "Constituição"
+     },
+     {
+      "source": "BPMoney",
+      "domain": "bpmoney.com.br",
+      "date": "11/12",
+      "text": "Congresso promulga PEC do ajuste fiscal e autoriza volta da doação de empresa a campanha",
+      "cue": "PEC"
+     },
+     {
+      "source": "RIC",
+      "domain": "ric.com.br",
+      "date": "11/12",
+      "text": "Deputados aprovam volta de doações de empresas para campanhas políticas 11 anos após proibição",
+      "cue": "fiscal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Na Câmara, caiu o limite do Senado: 174 votos... precisava de 308.",
+   "params": {
+    "src": "assets/fotos/congresso_ajuste.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "text": "Limite do Senado caiu",
+    "cue": "174"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O relator, Mauro Benevides, diz que a Justiça Eleitoral já fixa limite.",
+   "params": {
+    "name": "Mauro Benevides Filho",
+    "role": "deputado (União-CE), relator na Câmara",
+    "initials": "MB",
+    "color": "blue",
+    "quote": "…quem fixa limite de gasto é o Tribunal Superior Eleitoral.",
+    "source": "via Estadão Conteúdo · 11/12"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O PT discordou. Rogério Correia não quer financiamento privado.",
+   "params": {
+    "name": "Rogério Correia",
+    "role": "deputado (PT-MG)",
+    "initials": "RC",
+    "color": "yellow",
+    "quote": "…a gente não tenha, inclusive, financiamento privado de campanha…",
+    "source": "via Estadão Conteúdo · 11/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Agora falta uma lei com as regras. Você é a favor ou contra?",
+   "voice2": "Conhece alguém que acha que é proibido? Manda pra ele.",
+   "params": {
+    "title": "E agora?",
+    "big_text": "FALTA A LEI",
+    "sub_text": "A FAVOR OU CONTRA?",
+    "color": "yellow",
+    "icon": "book",
+    "icon_color": "yellow",
+    "cue": "lei",
+    "sub_cue": "favor",
+    "text2": [
+     "Achava que",
+     "era proibido?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Empresas podem voltar a financiar campanhas eleitorais, algo proibido desde 2015.\nO Congresso promulgou na sexta (11/12) a PEC do ajuste fiscal, que volta a permitir na Constituição doações de empresas para campanhas. A Câmara derrubou o limite que o Senado tinha colocado: 174 deputados votaram para manter, mas eram necessários 308. Regras e limites ainda dependem de uma lei, que não foi votada.\nQuem defende diz que o TSE já fixa o limite de gasto; quem critica não quer financiamento privado de campanha.\nVocê é a favor ou contra?\nFonte: Agência Senado, Estadão Conteúdo (Terra), BPMoney, RIC\n#brasilem3 #noticias #eleicoes #campanha #constituicao",
+  "instagram_first_comment": "Empresa deve poder doar para campanha eleitoral? Conta aqui o que você acha.",
+  "tiktok_title": "Doação de empresa a campanha volta à Constituição",
+  "tiktok": "O Congresso promulgou em 11/12 a PEC do ajuste fiscal, que volta a permitir doações de empresas a campanhas, proibidas desde 2015. A Câmara derrubou o limite do Senado (174 votos, precisava de 308). Regras ainda dependem de lei. Fonte: Agência Senado, Estadão Conteúdo. #brasilem3 #noticias #eleicoes #campanha",
+  "youtube_title": "Doação de empresa para campanha volta: Congresso promulga PEC #shorts",
+  "youtube_desc": "O Congresso promulgou na sexta-feira (11/12/2026) a emenda constitucional que nasceu da PEC do ajuste fiscal (PEC 26/2026). Além das regras de contenção de gastos, o texto volta a permitir, nos termos de uma lei futura, doações de empresas para campanhas eleitorais, proibidas pelo STF desde 2015. A Câmara derrubou o limite que o Senado tinha incluído para essas doações: 174 deputados votaram para manter, 212 contra, e eram necessários 308 votos. Limites, transparência e fiscalização ainda dependem de uma lei, que não foi votada.\nO relator na Câmara, deputado Mauro Benevides Filho (União-CE), diz que quem fixa o limite de gasto é o Tribunal Superior Eleitoral. A bancada do PT orientou contra; o deputado Rogério Correia (PT-MG) disse que o partido não quer financiamento privado de campanha.\nFontes: Agência Senado, Estadão Conteúdo (Terra), BPMoney, RIC, Mix Vale.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #eleicoes #shorts",
+  "youtube_tags": [
+   "doação de empresas",
+   "financiamento de campanha",
+   "PEC do ajuste fiscal",
+   "Congresso",
+   "emenda constitucional",
+   "eleições",
+   "notícias"
+  ]
+ }
+}
