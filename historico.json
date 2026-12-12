@@ -633,5 +633,20 @@
   "metricool": {
    "tiktok": 465290322
   }
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "futebol",
+  "duracao": 32.9,
+  "assunto": "Palmeiras 0 x 0 Mamelodi Sundowns em 120 min (12/12, Doha, Estádio Jassim Bin Hamad), semifinal/Copa Challenger do Intercontinental: Sundowns vence 5 x 4 nos pênaltis; goleiro Ronwen Williams pegou as cobranças de Gustavo Gómez e Felipe Anderson (Carlos Miguel pegou a de Arthur Sales); Palmeiras acertou a trave duas vezes; final Sundowns x PSG quarta (16/12), 13h, Estádio Ahmad Bin Ali (Al Rayyan); Abel antes do jogo, ao ge (via Bola na Rede): 'Teremos mais uma montanha para escalar'; repercussão Placar, Jovem Pan, TMC; sem foto (só repercussão + fala)",
+  "spec": "specs/2026-12-12_18h.json",
+  "video": "videos/2026-12-12_18h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 465561791,
+   "youtube": 465561805
+  }
  }
 ]
