@@ -591,5 +591,19 @@
    "instagram_carrossel": 464642903
   },
   "obs": "Edição do dia 21h30 não produzida: não houve vídeos de 06h, 11h, 13h nem 18h em 11/12 (produção parada desde 10/12 à tarde)."
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "09h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política",
+  "duracao": 39.2,
+  "assunto": "Congresso promulga (11/12) a emenda da PEC do ajuste fiscal, que volta a permitir doação de empresas a campanhas eleitorais (proibida pelo STF desde 2015); Câmara derrubou o limite do Senado (174 votos para manter, 212 contra, precisava de 308); regras e limites ainda dependem de lei; relator Mauro Benevides Filho (União-CE): '…quem fixa limite de gasto é o Tribunal Superior Eleitoral'; PT orientou contra, Rogério Correia (PT-MG): '…a gente não tenha, inclusive, financiamento privado de campanha…' (via Estadão Conteúdo); repercussão Terra/Estadão Conteúdo, BPMoney, RIC; foto Congresso (Rafa Neddermeyer/Agência Brasil)",
+  "spec": "specs/2026-12-12_09h.json",
+  "metricool": {
+   "instagram_tiktok": 465038780,
+   "youtube": 465038801
+  }
  }
 ]
