@@ -605,5 +605,19 @@
    "instagram_tiktok": 465038780,
    "youtube": 465038801
   }
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/trabalho",
+  "duracao": 38.4,
+  "assunto": "13º salário: 2ª parcela tem que ser paga até sexta, 18/12, porque o prazo legal (20/12) cai num domingo e a Lei 4.749/1965 não prorroga para o dia útil seguinte; pagar dia 21 já é atraso (Ricardo Calcini e Leandro Bocchi de Moraes, ConJur, 10/12: 'Depositar na segunda-feira, dia 21, é pagar fora do prazo legal.'); 13º de até R$ 5 mil sem retenção de IR em 2026 (Lei 15.270/2025), INSS continua; Dieese: ~99,7 mi de pessoas recebem 13º em 2026, média R$ 3.720; se não cair, reclamar no sindicato ou no Ministério do Trabalho; repercussão ConJur, Diário do Nordeste, InvestNews; foto Marcello Casal Jr/Agência Brasil",
+  "spec": "specs/2026-12-12_12h.json",
+  "metricool": {
+   "instagram_tiktok": 465180061,
+   "youtube": 465180087
+  }
  }
 ]
