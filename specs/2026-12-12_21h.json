@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-12_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Agência Senado · Estadão Conteúdo · ConJur · Placar · Inmet via O Tempo e Estadão",
+ "keywords": [
+  "2015",
+  "lei",
+  "18",
+  "sexta",
+  "domingo",
+  "21",
+  "Palmeiras",
+  "Sundowns",
+  "PSG",
+  "pênaltis",
+  "imposto",
+  "INSS",
+  "tempestade",
+  "granizo",
+  "calor",
+  "carteira"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Sundauns": "Sundowns",
+  "Sundons": "Sundowns",
+  "Pesegê": "PSG",
+  "PSJ": "PSG",
+  "Calcine": "Calcini",
+  "Calcíni": "Calcini",
+  "Conjur": "ConJur",
+  "penalties": "pênaltis",
+  "penalty": "pênaltis",
+  "afinal": "a final",
+  "cesta": "sexta",
+  "PLI": "Piauí",
+  "leitoral": "eleitoral"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: empresa pode voltar a doar pra campanha eleitoral, tá? Tava proibido desde 2015. Na prática... ainda falta uma lei com as regras e os limites.",
+   "params": {
+    "items": [
+     {
+      "title": "Doação de empresas",
+      "big": "VOLTOU",
+      "line": "Proibida desde 2015; ainda falta a lei com os limites",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "13º salário",
+      "big": "ATÉ 18/12",
+      "line": "2ª parcela tem que cair até sexta",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Palmeiras fora",
+      "big": "4 x 5",
+      "line": "Cai nos pênaltis; Sundowns pega o PSG na final",
+      "color": "green",
+      "cue": "Palmeiras"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo: a segunda parcela do décimo terceiro tem que cair até sexta, dia 18... porque o dia 20 é domingo. E o terceiro: o Palmeiras caiu nos pênaltis pro Sundowns, cinco a quatro. Aí que tá... o goleiro deles pegou duas cobranças, e a final agora é Sundowns contra o PSG, na quarta."
+  },
+  {
+   "type": "quote",
+   "voice": "Voltando pro décimo terceiro: o advogado Ricardo Calcini avisa que segunda, dia 21... já é fora do prazo.",
+   "legenda": false,
+   "params": {
+    "name": "Ricardo Calcini",
+    "role": "advogado trabalhista, em artigo na ConJur · 10/12",
+    "initials": "RC",
+    "color": "yellow",
+    "quote": "Depositar na segunda-feira, dia 21, é pagar fora do prazo legal.",
+    "source": "ConJur, com Leandro Bocchi de Moraes"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "E olha: décimo terceiro de até cinco mil, esse ano, não tem imposto de renda. Só o INSS.",
+   "legenda": false,
+   "params": {
+    "title": "13º em 2026",
+    "cards": [
+     {
+      "big": "ATÉ R$ 5 MIL",
+      "small": "SEM IMPOSTO DE RENDA",
+      "color": "green",
+      "cue": "cinco"
+     },
+     {
+      "big": "INSS",
+      "small": "CONTINUA DESCONTANDO",
+      "color": "yellow",
+      "cue": "INSS"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã, domingo? Alerta laranja de tempestade no Sul... com granizo e vento de até cem quilômetros por hora.",
+   "voice2": "Já no Piauí e na Bahia, o alerta é vermelho... de calor.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "TEMPESTADE",
+    "sub_text": "ALERTA LARANJA NO SUL",
+    "sub_cue": "granizo",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "tempestade",
+    "text2": [
+     "PIAUÍ E BAHIA:",
+     "*ALERTA VERMELHO* DE CALOR"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem tem carteira assinada: o décimo terceiro tem que cair até sexta.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Doação de empresas",
+      "color": "blue"
+     },
+     {
+      "label": "13º salário",
+      "color": "yellow"
+     },
+     {
+      "label": "Palmeiras",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã às nove tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã às nove tem a próxima.",
+ "post": {
+  "tiktok_title": "O dia em 3: doação de empresas, 13º e Palmeiras",
+  "tiktok": "Os 3 assuntos de 12/12: o Congresso promulgou a emenda que volta a permitir doação de empresas a campanhas, proibida desde 2015 (regras e limites ainda dependem de lei); a 2ª parcela do 13º tem que cair até sexta, 18/12, porque o dia 20 é domingo (pagar dia 21 já é atraso; 13º de até R$ 5 mil sem IR em 2026); e o Palmeiras caiu nos pênaltis para o Mamelodi Sundowns, 5 x 4, no Intercontinental (final Sundowns x PSG na quarta, 16/12, 13h). Amanhã (13/12): alerta laranja de tempestade no Sul, com granizo e vento de até 100 km/h, e alerta vermelho de onda de calor no Piauí e na Bahia (Inmet). Fontes: Agência Senado, Estadão Conteúdo, ConJur, Placar, Inmet via O Tempo e Estadão. #brasilem3 #noticias #resumododia #13salario #palmeiras"
+ }
+}

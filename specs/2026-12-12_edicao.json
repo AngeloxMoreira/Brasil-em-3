@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-12_edicao",
+  "periodo": "sáb · 12/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: empresa pode voltar a doar pra campanha, o prazo do décimo terceiro, o boato do café e o Palmeiras.",
+  "outro": "Se inscreve: amanhã às nove e meia da noite tem a próxima edição, com os assuntos de domingo.",
+  "capitulos": [
+    {"video": "videos/2026-12-12_09h_instagram_tiktok.mp4", "titulo": "Empresas podem voltar a doar para campanhas", "area": "política", "dado": "DESDE 2015", "cor": "blue"},
+    {"video": "videos/2026-12-12_12h_instagram_tiktok.mp4", "titulo": "13º: 2ª parcela tem que cair até sexta, 18/12", "area": "bolso", "dado": "ATÉ 18/12", "cor": "yellow"},
+    {"video": "videos/2026-12-12_13h_instagram_tiktok.mp4", "titulo": "É falso que nova fórmula do café causa calvície", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-12_18h_instagram_tiktok.mp4", "titulo": "Palmeiras cai nos pênaltis para o Sundowns", "area": "futebol", "dado": "4 x 5", "cor": "green"}
+  ]
+}
