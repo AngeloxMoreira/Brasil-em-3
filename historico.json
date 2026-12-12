@@ -619,5 +619,19 @@
    "instagram_tiktok": 465180061,
    "youtube": 465180087
   }
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 71.8,
+  "area": "saúde/consumo/checagem",
+  "assunto": "Verdade ou mentira #9: é falso que uma \"nova fórmula\" do café aprovada pela Anvisa causa queda de cabelo/calvície (texto voltou a circular colado em legendas de vídeos no TikTok; Boatos.org checou em 11/12, Aos Fatos em 28/05 e Band em 06/07; nota da Anvisa de 02/07: '…NÃO houve… qualquer mudança na composição ou nos ingredientes do café vendido no Brasil'; texto inventa investigação secreta da Abin com o FBI que nenhum jornal publicou; Abic: café em 98% dos lares, 21,4 mi de sacas em 2025, ~1,4 mil xícaras por pessoa/ano, +2,44% jan–abr 2026; foto Marcelo Camargo/Agência Brasil; dica: desconfiar de 'investigação secreta' sem link, mudança real sai no site da Anvisa)",
+  "spec": "specs/2026-12-12_13h.json",
+  "video": "videos/2026-12-12_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 465290322
+  }
  }
 ]
