@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-12_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "Placar · Jovem Pan · TMC · Bola na Rede",
+ "keywords": [
+  "Palmeiras",
+  "Sundowns",
+  "pênaltis",
+  "trave",
+  "Williams",
+  "Abel",
+  "montanha",
+  "PSG",
+  "quarta",
+  "final"
+ ],
+ "caption_fix": {
+  "Palmeira": "Palmeiras",
+  "Sandowns": "Sundowns",
+  "Sundaus": "Sundowns",
+  "Sandauns": "Sundowns",
+  "Sundauns": "Sundowns",
+  "Wiliams": "Williams",
+  "Uilians": "Williams",
+  "Gomes": "Gómez",
+  "Abel.": "Abel"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Palmeiras fora da final do Intercontinental. Caiu nos pênaltis.",
+   "legenda": false,
+   "params": {
+    "top_text": "PALMEIRAS CAI NOS PÊNALTIS",
+    "big_text": "4 x 5",
+    "bottom_text": "SUNDOWNS VAI À FINAL",
+    "color": "red",
+    "icon": "cross",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Foram cento e vinte minutos sem gol... e o Palmeiras acertou a trave duas vezes.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Placar",
+      "domain": "placar.com.br",
+      "date": "12/12",
+      "text": "Mamelodi Sundowns supera Palmeiras nos pênaltis e avança na Copa Intercontinental",
+      "cue": "Foram"
+     },
+     {
+      "source": "Jovem Pan",
+      "domain": "jovempan.com.br",
+      "date": "12/12",
+      "text": "Palmeiras desperdiça chances, cai nos pênaltis e adia mais uma vez o sonho do Mundial",
+      "cue": "gol"
+     },
+     {
+      "source": "TMC",
+      "domain": "tmc.com.br",
+      "date": "12/12",
+      "text": "Palmeiras sucumbe a goleiro do Mamelodi e é eliminado do Mundial",
+      "cue": "trave"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: o goleiro Williams pegou dois pênaltis.",
+   "legenda": false,
+   "params": {
+    "title": "QUEM DECIDIU",
+    "big_text": "WILLIAMS",
+    "sub_text": "PEGOU 2 PÊNALTIS",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "white",
+    "cue": "Williams",
+    "sub_cue": "dois"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Antes do jogo, o Abel já tinha avisado: era mais uma montanha, com pouco tempo de descanso.",
+   "legenda": false,
+   "params": {
+    "name": "Abel Ferreira",
+    "role": "técnico do Palmeiras · antes da semifinal",
+    "initials": "AF",
+    "color": "green",
+    "quote": "Teremos mais uma montanha para escalar",
+    "source": "ao ge, via Bola na Rede"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Agora a final é Sundowns contra o PSG. Quarta, uma da tarde.",
+   "legenda": false,
+   "params": {
+    "title": "A final",
+    "cards": [
+     {
+      "big": "QUA 16/12",
+      "small": "13H DE BRASÍLIA",
+      "color": "yellow",
+      "cue": "Quarta"
+     },
+     {
+      "big": "PSG",
+      "small": "x SUNDOWNS",
+      "color": "gold",
+      "cue": "PSG"
+     }
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "Quem leva? Manda pra quem não viu o jogo: foi cinco a quatro nos pênaltis.",
+   "legenda": false,
+   "params": {
+    "line1": "QUEM LEVA",
+    "line2": "A FINAL?",
+    "comment_cue": "Manda",
+    "comment_text": "MANDA PRA QUEM NÃO VIU",
+    "options": [
+     {
+      "label": "PSG",
+      "color": "blue"
+     },
+     {
+      "label": "Sundowns",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Palmeiras cai nos pênaltis e está fora da final do Intercontinental ⚽\nDepois de 120 minutos de 0 x 0 em Doha, o Mamelodi Sundowns, da África do Sul, venceu por 5 x 4 nos pênaltis. O goleiro Ronwen Williams defendeu as cobranças de Gustavo Gómez e Felipe Anderson, e o Palmeiras acertou a trave duas vezes no jogo (Placar, Jovem Pan, TMC).\nA final é Sundowns x PSG, quarta (16/12), às 13h de Brasília.\nQuem leva a final?\nFonte: Placar, Jovem Pan, TMC, Bola na Rede.\n#brasilem3 #noticias #palmeiras #intercontinental #futebol",
+  "instagram_first_comment": "Quem leva a final de quarta: PSG ou Sundowns? ⚽",
+  "tiktok_title": "Palmeiras cai nos pênaltis para o Sundowns no Intercontinental",
+  "tiktok": "Palmeiras 0 x 0 Mamelodi Sundowns em 120 minutos; Sundowns vence por 5 x 4 nos pênaltis, com duas defesas do goleiro Ronwen Williams, e pega o PSG na final, quarta (16/12), 13h. Fonte: Placar, Jovem Pan, TMC. #brasilem3 #palmeiras #intercontinental #futebol",
+  "youtube_title": "Palmeiras eliminado nos pênaltis: Sundowns vai à final do Intercontinental #shorts",
+  "youtube_desc": "O Palmeiras está fora da final da Copa Intercontinental da Fifa. Neste sábado (12/12), no Estádio Jassim Bin Hamad, em Doha, no Catar, o time empatou por 0 x 0 com o Mamelodi Sundowns, da África do Sul, em 120 minutos e perdeu por 5 x 4 nos pênaltis (Placar, TMC). O goleiro Ronwen Williams defendeu as cobranças de Gustavo Gómez e Felipe Anderson; Carlos Miguel pegou a de Arthur Sales. No tempo normal e na prorrogação, o Palmeiras acertou a trave duas vezes (Jovem Pan). Antes do jogo, Abel Ferreira disse ao ge: \"Teremos mais uma montanha para escalar\", lembrando o pouco tempo de descanso (via Bola na Rede). A final é Mamelodi Sundowns x PSG, quarta-feira (16/12), às 13h de Brasília, no Estádio Ahmad Bin Ali, em Al Rayyan (Jovem Pan).\n\nFontes: Placar (12/12), Jovem Pan (12/12), TMC (12/12), Bola na Rede (12/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #palmeiras #intercontinental #futebol #shorts",
+  "youtube_tags": [
+   "palmeiras",
+   "palmeiras x mamelodi sundowns",
+   "copa intercontinental 2026",
+   "pênaltis",
+   "ronwen williams",
+   "abel ferreira",
+   "psg",
+   "brasil em 3"
+  ]
+ }
+}
