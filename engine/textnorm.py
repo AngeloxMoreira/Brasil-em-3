@@ -14,6 +14,7 @@ PRON = {
     r"\bPSOL\b": "pissól", r"\bPDT\b": "pê dê tê", r"\bABI\b": "a bê í", r"\bAGU\b": "a gê u",
     r"\bNIS\b": "nís", r"\bPP\b": "pê pê", r"\bBPC\b": "bê pê cê", r"\bMDS\b": "ême dê ésse", r"\bEl Niño\b": "El Ninho",
     r"\bsplit payment\b": "splíti pêiment",
+    r"\bAbin\b": "abín", r"\bFBI\b": "éfe bê í", r"\bAbic\b": "abíqui", r"\bBoatos\.org\b": "Boatos ponto órg",
     r"\bLCI\b": "éle cê í", r"\bLCA\b": "éle cê á", r"\bCSLL\b": "cê ésse éle éle", r"\bbig techs\b": "bíg téquis", r"\bBig techs\b": "Bíg téquis",
 }
 

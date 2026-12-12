@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-12_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (11/12) · Aos Fatos (28/05) · Band (06/07) · Anvisa (nota de 02/07) · Abic",
+ "keywords": [
+  "Mentira",
+  "Anvisa",
+  "98%",
+  "maio",
+  "julho",
+  "Abin",
+  "nada",
+  "link"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Café com fórmula nova, aprovada pela Anvisa, que faz o cabelo cair?",
+   "params": {
+    "lines": [
+     "*Café* com",
+     "fórmula nova",
+     "que dá *calvície*?"
+    ],
+    "icon": "alert"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse texto voltou a rodar no TikTok, colado na legenda de vídeo que não tem nada a ver. Verdade ou mentira?",
+   "voice2": "Mentira.",
+   "params": {
+    "claim": "Nova fórmula do café, aprovada pela Anvisa, faz o cabelo cair e causa calvície",
+    "who": "texto que viralizou em legendas de vídeos no TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O Boatos.org checou ontem. E nem é novo: a Aos Fatos já tinha desmentido em maio... e a Band, em julho.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "11/12/2026",
+      "text": "É falso que uma nova fórmula do café aprovada pela Anvisa cause calvície",
+      "cue": "checou"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "28/05/2026",
+      "text": "É falso que café vendido no Brasil terá fórmula que causa calvície",
+      "cue": "maio"
+     },
+     {
+      "source": "Band",
+      "domain": "band.com.br",
+      "date": "06/07/2026",
+      "text": "Fake news: café não causa calvície; Anvisa nega mudança na fórmula",
+      "cue": "julho"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "A Anvisa soltou nota: não mudou nada na composição nem nos ingredientes do café vendido no Brasil.",
+   "params": {
+    "name": "Anvisa",
+    "role": "Agência Nacional de Vigilância Sanitária",
+    "initials": "AN",
+    "color": "yellow",
+    "quote": "…NÃO houve… qualquer mudança na composição ou nos ingredientes do café vendido no Brasil.",
+    "source": "nota oficial · 02/07/2026"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E por que esse boato pega? Aí que tá: o café tá em 98% das casas do Brasil.",
+   "params": {
+    "src": "assets/fotos/cafe_consumo.jpg",
+    "credit": "Marcelo Camargo/Agência Brasil",
+    "text": "Café em 98% dos lares",
+    "cue": "98%"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "Em 2025 a gente tomou 21,4 milhões de sacas... umas mil e quatrocentas xícaras por pessoa. E em 2026 o consumo voltou a subir.",
+   "params": {
+    "title": "CAFÉ NO BRASIL (ABIC)",
+    "cards": [
+     {
+      "big": "21,4 mi",
+      "small": "sacas em 2025",
+      "color": "yellow",
+      "cue": "milhões"
+     },
+     {
+      "big": "1,4 mil",
+      "small": "xícaras por pessoa/ano",
+      "color": "gold",
+      "cue": "xícaras"
+     },
+     {
+      "big": "+2,44%",
+      "small": "jan–abr de 2026",
+      "color": "green",
+      "cue": "subir"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "O texto inventa até investigação secreta da Abin com o FBI. A Aos Fatos procurou nos jornais citados... nada.",
+   "params": {
+    "title": "O que o post inventa",
+    "big_text": "ABIN + FBI?",
+    "sub_text": "NENHUM JORNAL PUBLICOU",
+    "color": "red",
+    "icon": "cross",
+    "icon_color": "red",
+    "cue": "Abin",
+    "sub_cue": "nada"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desconfia de texto que fala em investigação secreta e não mostra nenhum link. Mudança de verdade sai no site da Anvisa.",
+   "voice2": "Tem alguém na família que largou o café por causa desse texto? Manda esse vídeo pra essa pessoa.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "CADÊ O LINK?",
+    "sub_text": "REGRA NOVA SAI NO SITE DA ANVISA",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "link",
+    "sub_cue": "site",
+    "text2": [
+     "Alguém largou",
+     "o café por isso?",
+     "*Manda esse*",
+     "*vídeo pra ele*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. O cafezinho tá liberado.",
+ "cta_yt": "Esse foi o Brasil em três. O cafezinho tá liberado.",
+ "post": {
+  "tiktok_title": "Café que dá calvície? Verdade ou mentira #9",
+  "tiktok": "Café com \"nova fórmula\" aprovada pela Anvisa que faz o cabelo cair? É mentira. O Boatos.org checou em 11/12, e a Aos Fatos (maio) e a Band (julho) já tinham desmentido. Em nota, a Anvisa disse que não houve mudança na composição nem nos ingredientes do café vendido no Brasil. O texto ainda inventa uma investigação secreta da Abin com o FBI que nenhum jornal publicou. Fonte: Boatos.org, Aos Fatos, Band, Anvisa, Abic. #verdadeoumentira #fakenews #cafe #anvisa #brasilem3"
+ }
+}
