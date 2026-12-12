@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-12_12h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Lei 4.749/1965 · Dieese · ConJur, InvestNews, Diário do Nordeste",
+ "keywords": [
+  "18",
+  "sexta",
+  "domingo",
+  "21",
+  "atraso",
+  "cinco",
+  "imposto",
+  "cem",
+  "sindicato"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Segunda parcela do décimo terceiro: o prazo acaba sexta, dia 18.",
+   "params": {
+    "top_text": "13º SALÁRIO · 2ª PARCELA",
+    "big_text": "18/12",
+    "bottom_text": "prazo acaba sexta",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Por quê? O dia 20 cai num domingo... e a lei não adia.",
+   "params": {
+    "src": "assets/fotos/decimo_terceiro.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil",
+    "text": "Dia 20 é domingo",
+    "cue": "domingo"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Ou seja: segunda, dia 21, já é atraso.",
+   "params": {
+    "name": "Ricardo Calcini",
+    "role": "advogado trabalhista, em artigo na ConJur · 10/12",
+    "initials": "RC",
+    "color": "yellow",
+    "quote": "Depositar na segunda-feira, dia 21, é pagar fora do prazo legal.",
+    "source": "ConJur, com Leandro Bocchi de Moraes"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Detalhe: décimo terceiro de até cinco mil... esse ano não tem imposto de renda.",
+   "params": {
+    "title": "Novidade de 2026",
+    "big_text": "IR ZERO",
+    "sub_text": "13º DE ATÉ R$ 5 MIL · INSS CONTINUA",
+    "color": "green",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "imposto",
+    "sub_cue": "renda"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Segundo o Dieese, quase cem milhões de pessoas recebem.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "ConJur",
+      "domain": "conjur.com.br",
+      "date": "10/12",
+      "text": "13º salário em 2026: pagar no dia 21 já é atraso",
+      "cue": "Segundo"
+     },
+     {
+      "source": "Diário do Nordeste",
+      "domain": "diariodonordeste.verdesmares.com.br",
+      "date": "04/12",
+      "text": "Segunda parcela do 13º salário: veja quando será paga em dezembro de 2026",
+      "cue": "cem"
+     },
+     {
+      "source": "InvestNews",
+      "domain": "investnews.com.br",
+      "date": "30/11",
+      "text": "Segunda parcela do 13º salário 2026: quando cai e quais são os descontos?",
+      "cue": "pessoas"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Não caiu? Reclama no sindicato ou no Ministério do Trabalho.",
+   "voice2": "Tem gente de carteira assinada na família? Manda esse vídeo: o prazo é sexta.",
+   "params": {
+    "title": "Não caiu até sexta?",
+    "big_text": "RECLAME",
+    "sub_text": "SINDICATO · MINISTÉRIO DO TRABALHO",
+    "color": "yellow",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "Reclama",
+    "sub_cue": "sindicato",
+    "text2": [
+     "Carteira assinada?",
+     "Prazo: *sexta, 18/12*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Às seis, tem mais.",
+ "post": {
+  "instagram": "13º salário: a segunda parcela tem que cair até sexta, 18 de dezembro.\nO prazo da lei é dia 20, mas este ano o dia 20 é domingo e a lei não empurra para o dia útil seguinte: pagar na segunda (21) já é atraso. Novidade de 2026: 13º de até R$ 5 mil não tem desconto de imposto de renda (Lei 15.270/2025), só o do INSS. Segundo o Dieese, quase 100 milhões de pessoas recebem 13º este ano, em média R$ 3.720.\nSeu 13º já caiu ou ainda está esperando?\nFonte: Lei 4.749/1965, Dieese, ConJur, InvestNews, Diário do Nordeste\n#brasilem3 #noticias #13salario #decimoterceiro #trabalho",
+  "tiktok_title": "13º salário: 2ª parcela tem que cair até sexta (18/12)",
+  "tiktok": "13º salário: a 2ª parcela vence sexta, 18/12, porque o dia 20 é domingo. Pagar dia 21 já é atraso. 13º de até R$ 5 mil sem IR em 2026, só INSS. Fonte: Dieese, ConJur, InvestNews. #brasilem3 #noticias #13salario #decimoterceiro #trabalho",
+  "youtube_title": "13º salário: 2ª parcela tem que cair até sexta, 18/12 #shorts",
+  "youtube_desc": "13º salário: a segunda parcela de 2026 tem que ser paga até sexta-feira, 18 de dezembro. A Lei 4.749/1965 fixa o prazo em 20 de dezembro, mas neste ano o dia 20 cai num domingo e a lei não prevê prorrogação para o dia útil seguinte, então o pagamento precisa sair no último dia útil antes. \"Depositar na segunda-feira, dia 21, é pagar fora do prazo legal\", escreveram os advogados Ricardo Calcini e Leandro Bocchi de Moraes na ConJur (10/12). A primeira parcela venceu em 30 de novembro. Na segunda parcela entram os descontos de INSS e, quando houver, imposto de renda; em 2026, pela Lei 15.270/2025, o 13º de até R$ 5 mil fica sem retenção de IR, com redução parcial até R$ 7.350. Segundo o Dieese, cerca de 99,7 milhões de brasileiros recebem 13º em 2026, em média R$ 3.720, somando R$ 399,1 bilhões no ano (aposentados e pensionistas do INSS seguem calendário próprio). Se não receber no prazo, o trabalhador pode procurar o RH, o sindicato, denunciar ao Ministério do Trabalho ou ir à Justiça do Trabalho; a empresa está sujeita a multa administrativa por empregado.\nFontes: ConJur, InvestNews, Diário do Nordeste, Dieese (nota à imprensa de 13/11/2026).\nFoto: Marcello Casal Jr/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #13salario #decimoterceiro #shorts",
+  "youtube_tags": [
+   "13º salário",
+   "décimo terceiro",
+   "segunda parcela do 13º",
+   "prazo 13º salário",
+   "imposto de renda 13º",
+   "carteira assinada",
+   "notícias"
+  ],
+  "first_comment": "Seu 13º já caiu ou ainda tá esperando? Conta aqui 👇"
+ }
+}
