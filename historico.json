@@ -648,5 +648,42 @@
    "instagram_tiktok": 465561791,
    "youtube": 465561805
   }
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 66.8,
+  "assunto": "O dia em 3: Congresso promulga emenda que volta a permitir doação de empresas a campanhas, proibida desde 2015 (regras e limites dependem de lei); 2ª parcela do 13º até sexta, 18/12, porque o dia 20 é domingo (dia 21 já é atraso — Ricardo Calcini, ConJur; 13º de até R$ 5 mil sem IR em 2026, INSS continua); Palmeiras 0 x 0 Mamelodi Sundowns, cai 4 x 5 nos pênaltis no Intercontinental (final Sundowns x PSG, quarta 16/12, 13h); amanhã (13/12): alerta laranja de tempestade no Sul (granizo, vento de até 100 km/h; RS com 481 cidades no domingo, O Tempo) e alerta vermelho de onda de calor no Piauí e na Bahia (Inmet via O Tempo, Estadão Conteúdo/Diario de Pernambuco, Brasil 61)",
+  "spec": "specs/2026-12-12_21h.json",
+  "carrossel": "specs/2026-12-12_carrossel.json",
+  "video": "videos/2026-12-12_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 465703560,
+   "instagram_carrossel": 465703572
+  },
+  "obs": "PSG acrescentado ao PRON do textnorm (antes saía 'Pizdi'); cue do item 3 do recap3 = 'Palmeiras' porque 'terceiro' casava com 'décimo terceiro'."
+ },
+ {
+  "data": "2026-12-12",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 12/12: doação de empresas a campanhas (09h), 2ª parcela do 13º até 18/12 (12h), verdade ou mentira #9 café e calvície (13h), Palmeiras cai nos pênaltis para o Sundowns (18h)",
+  "duracao": 184.9,
+  "spec": "specs/2026-12-12_edicao.json",
+  "video": "videos/semana/2026-12-12_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-12_09h",
+   "2026-12-12_12h",
+   "2026-12-12_13h",
+   "2026-12-12_18h"
+  ],
+  "metricool": {
+   "youtube": 465706526
+  }
  }
 ]
