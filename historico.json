@@ -685,5 +685,19 @@
   "metricool": {
    "youtube": 465706526
   }
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "09h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política/trabalho",
+  "duracao": 39.7,
+  "assunto": "Escala 5x2: STF julga em plenário virtual de segunda (14/12, 9h) a terça (15/12) as ADIs 8.041, 8.042, 8.051 e 8.052 (relator Flávio Dino) contra a 1ª etapa, que começa quarta (16/12): limite semanal de 44 para 42 horas, 2 folgas, sem redução de salário (40h em 16/12/2027); CNI, CNC e PGR (Paulo Gonet, parecer de 11/12) pedem mais prazo; AGU enviou no sábado (12/12) manifestação de Lula pela rejeição das ações; Ricardo Alban (CNI): 'Não houve tempo hábil para o setor produtivo se adequar às novas regras'; Lula em live: 'Não tem necessidade nenhuma de atrasar.' (via Correio Braziliense); foto fachada do STF (Fabio Rodrigues-Pozzebom/Agência Brasil/Arquivo)",
+  "spec": "specs/2026-12-13_09h.json",
+  "metricool": {
+   "instagram_tiktok": 466092355,
+   "youtube": 466092367
+  }
  }
 ]
