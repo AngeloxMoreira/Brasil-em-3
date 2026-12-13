@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-13_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Aos Fatos (11/12 e 09/12) · Estadão Verifica (03/09) · O Globo (11/12) · Exame (11/12) · Ministério do Planejamento",
+ "keywords": [
+  "Mentira",
+  "deepfake",
+  "outubro",
+  "1.743",
+  "122",
+  "Tralli",
+  "decreto"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "DIPFEIQUI": "DEEPFAKE",
+  "DIPFEIQUE": "DEEPFAKE",
+  "DEEP FAKE": "DEEPFAKE"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Salário mínimo de R$ 2.500 em 2027?",
+   "params": {
+    "lines": [
+     "*Salário mínimo*",
+     "de *R$ 2.500*",
+     "em 2027?"
+    ],
+    "icon": "coin",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Tem vídeo do Lula anunciando esse valor... mais de 90 mil visualizações no TikTok. Verdade ou mentira?",
+   "voice2": "Mentira. É deepfake, feito com inteligência artificial.",
+   "params": {
+    "claim": "Lula anunciou salário mínimo de R$ 2.500 para 2027",
+    "who": "vídeo que viralizou no TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Aos Fatos checou na sexta. Em setembro, o Estadão Verifica derrubou um parecido. E o Globo trouxe o valor real.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "11/12/2026",
+      "text": "É falso que Lula anunciou salário mínimo de R$ 2.500 para 2027",
+      "cue": "checou"
+     },
+     {
+      "source": "Estadão Verifica",
+      "domain": "terra.com.br",
+      "date": "03/09/2026",
+      "text": "Salário mínimo não será reajustado para R$ 2,2 mil em setembro…",
+      "cue": "setembro"
+     },
+     {
+      "source": "O Globo",
+      "domain": "oglobo.globo.com",
+      "date": "11/12/2026",
+      "text": "Governo confirma salário mínimo de R$ 1.743 em 2027",
+      "cue": "Globo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Olha... a Aos Fatos achou o original: um vídeo de outubro, sobre o fim da escala 6x1.",
+   "params": {
+    "name": "Aos Fatos",
+    "role": "agência de checagem",
+    "initials": "AF",
+    "color": "yellow",
+    "quote": "O conteúdo foi produzido a partir de imagens de outubro deste ano…",
+    "source": "checagem de 11/12/2026"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E o valor de verdade? O Ministério do Planejamento confirmou: R$ 1.743 a partir de janeiro.",
+   "params": {
+    "src": "assets/fotos/salario_minimo.jpg",
+    "credit": "José Cruz/Agência Brasil/Arquivo",
+    "text": "R$ 1.743 em 2027",
+    "cue": "confirmou"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "Pela lei: inflação de 4,89% mais o PIB, 2,5%. São 122 reais a mais.",
+   "params": {
+    "title": "A CONTA DO MÍNIMO",
+    "cards": [
+     {
+      "big": "4,89%",
+      "small": "inflação (INPC) em 12 meses",
+      "color": "yellow",
+      "cue": "inflação"
+     },
+     {
+      "big": "+2,5%",
+      "small": "crescimento do PIB",
+      "color": "gold",
+      "cue": "PIB"
+     },
+     {
+      "big": "+R$ 122",
+      "small": "de R$ 1.621 para R$ 1.743",
+      "color": "green",
+      "cue": "reais"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na quarta, outro vídeo falso botou o César Tralli, do Jornal Nacional, falando em R$ 2.200.",
+   "params": {
+    "title": "Na mesma semana",
+    "big_text": "R$ 2.200?",
+    "sub_text": "TRALLI FALSO · 290 MIL VIEWS",
+    "color": "red",
+    "icon": "cross",
+    "icon_color": "red",
+    "cue": "Nacional",
+    "sub_cue": "falando"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Repara na boca: no deepfake, ela não acompanha a fala. E salário mínimo sai em decreto, não em vídeo.",
+   "voice2": "Alguém aí esperando R$ 2.500 em janeiro? Manda esse vídeo pra ele.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "SAI EM DECRETO",
+    "sub_text": "NÃO EM VÍDEO DE REDE SOCIAL",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "decreto",
+    "sub_cue": "vídeo",
+    "text2": [
+     "Alguém esperando",
+     "com R$ 2.500?",
+     "*Manda esse*",
+     "*vídeo pra ele*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "post": {
+  "tiktok_title": "Salário mínimo de R$ 2.500? Verdade ou mentira #10",
+  "tiktok": "Salário mínimo de R$ 2.500 em 2027 anunciado por Lula? É mentira: o vídeo é deepfake feito com IA a partir de imagens de outubro sobre o fim da escala 6x1 (Aos Fatos, 11/12). O valor confirmado pelo Ministério do Planejamento é R$ 1.743 a partir de janeiro, ainda a ser oficializado por decreto. Na mesma semana, outro deepfake com César Tralli falava em R$ 2.200 (Aos Fatos, 9/12). Fonte: Aos Fatos, Estadão Verifica, O Globo, Exame. #salariominimo #verdadeoumentira #deepfake #fakenews #brasilem3"
+ }
+}
