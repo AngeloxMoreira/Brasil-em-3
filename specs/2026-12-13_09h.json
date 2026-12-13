@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-13_09h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Agência Brasil · Correio Braziliense · SBT News (11 a 13/12/2026)",
+ "keywords": [
+  "5x2",
+  "quarta",
+  "amanhã",
+  "prazo",
+  "dezesseis",
+  "atrasar",
+  "adaptar",
+  "segunda",
+  "terça",
+  "salário",
+  "42",
+  "44"
+ ],
+ "caption_fix": {
+  "5 por 2": "5x2",
+  "cinco por dois": "5x2",
+  "6 por 1": "6x1",
+  "seis por um": "6x1"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Escala 5x2: começa quarta ou atrasa? O STF julga a partir de amanhã.",
+   "params": {
+    "lines": [
+     "*Escala* *5x2*",
+     "começa quarta?",
+     "STF julga *amanhã*"
+    ],
+    "icon": "clock",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Indústria, comércio e Procuradoria pedem mais prazo. Governo quer o dia dezesseis.",
+   "params": {
+    "header": "Quem pede o quê",
+    "left": {
+     "label": "Adiar",
+     "lines": [
+      "CNI e CNC",
+      "PGR",
+      "sem data nova"
+     ],
+     "color": "gold",
+     "icon": "factory",
+     "cue": "Indústria"
+    },
+    "right": {
+     "label": "Manter 16/12",
+     "lines": [
+      "Governo Lula",
+      "AGU",
+      "42 horas"
+     ],
+     "color": "blue",
+     "icon": "building",
+     "cue": "governo"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "O presidente da CNI diz que não deu tempo de se adaptar.",
+   "params": {
+    "name": "Ricardo Alban",
+    "role": "presidente da CNI (indústria)",
+    "initials": "RA",
+    "color": "yellow",
+    "quote": "Não houve tempo hábil para o setor produtivo se adequar às novas regras",
+    "source": "via Correio Braziliense · 11/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "quote",
+   "voice": "Já o Lula, numa live, disse que não precisa atrasar.",
+   "params": {
+    "name": "Luiz Inácio Lula da Silva",
+    "role": "presidente da República, em live",
+    "initials": "L",
+    "color": "blue",
+    "quote": "Não tem necessidade nenhuma de atrasar.",
+    "source": "via Correio Braziliense · 12/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "photo",
+   "voice": "Votação até terça. Se mantiver, o limite cai de 44 pra 42 horas.",
+   "params": {
+    "src": "assets/fotos/stf_fachada.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil/Arquivo",
+    "cue": "Votação"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na prática: duas folgas, sem cortar salário. Adiar ou manter?",
+   "voice2": "Conhece alguém na seis por um? Manda pra ela antes de quarta.",
+   "params": {
+    "title": "Se começar quarta",
+    "big_text": "2 FOLGAS",
+    "sub_text": "−2 HORAS, SEM CORTE NO SALÁRIO",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "folgas",
+    "sub_cue": "salário",
+    "text2": [
+     "Trabalha 6x1?",
+     "*Manda esse vídeo*",
+     "Muda na quarta (16)"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Escala 5x2: sua jornada muda na quarta (16) ou vai atrasar?\nO STF julga de segunda (14) a terça (15) as ações contra o início da nova jornada. Se a data for mantida, o máximo cai de 44 para 42 horas por semana, com duas folgas e sem redução de salário.\nIndústria (CNI), comércio (CNC) e a Procuradoria-Geral da República pedem mais prazo para as empresas; o governo pede que o STF mantenha o dia 16.\nVocê adiaria ou manteria?\nFonte: Agência Brasil, Correio Braziliense, SBT News\n#brasilem3 #noticias #escala5x2 #fimda6x1 #trabalho",
+  "instagram_first_comment": "Na sua empresa já falaram como vai ficar a escala a partir de quarta?",
+  "tiktok_title": "Escala 5x2: STF decide se começa na quarta",
+  "tiktok": "O STF julga segunda e terça se a escala 5x2 começa mesmo na quarta (16): jornada máxima de 44 para 42 horas, com duas folgas. CNI, CNC e PGR pedem mais prazo; o governo quer manter a data. Fonte: Agência Brasil, Correio Braziliense. #brasilem3 #noticias #escala5x2 #fimda6x1",
+  "youtube_title": "Escala 5x2: STF decide se começa quarta ou atrasa #shorts",
+  "youtube_desc": "O Supremo Tribunal Federal julga em sessão virtual extraordinária, das 9h de segunda-feira (14/12/2026) até terça-feira (15/12), as ações (ADIs 8.041, 8.042, 8.051 e 8.052, relator Flávio Dino) que contestam a primeira etapa da nova jornada de trabalho. Pela Emenda Constitucional 141/2026, a partir de quarta-feira (16/12) o limite semanal cai de 44 para 42 horas, com dois dias de descanso remunerado e sem redução de salário; as 40 horas começam em 16/12/2027.\nNa sexta (11), o procurador-geral da República, Paulo Gonet, defendeu adiar a primeira etapa, sem propor nova data. O presidente da CNI, Ricardo Alban, disse que \"não houve tempo hábil para o setor produtivo se adequar às novas regras\". No sábado (12), a AGU enviou ao STF manifestação do presidente pela rejeição das ações, e Lula disse em live que \"não tem necessidade nenhuma de atrasar\".\nFontes: Agência Brasil, Correio Braziliense, SBT News.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #escala5x2 #shorts",
+  "youtube_tags": [
+   "escala 5x2",
+   "fim da escala 6x1",
+   "jornada de trabalho",
+   "STF",
+   "42 horas",
+   "CNI",
+   "notícias"
+  ]
+ }
+}
