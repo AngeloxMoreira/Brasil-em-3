@@ -699,5 +699,20 @@
    "instagram_tiktok": 466092355,
    "youtube": 466092367
   }
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "10h",
+  "formato": "semana",
+  "redes": "youtube",
+  "area": "resumo semanal",
+  "assunto": "A semana em 3 (6 a 12 de dezembro): Palmeiras penta da Copa do Brasil; gasolina e etanol sem imposto federal até 31/12; 2ª parcela do 13º até 18/12; empresas podem voltar a doar para campanhas; falso vazamento no Mercado Livre; Seleção Sub-17 eliminada pela Itália; Feirão Limpa Nome até 18/12 (salário mínimo e PL das LCI/LCA ficaram fora por estarem desatualizados)",
+  "duracao": 297.2,
+  "spec": "specs/2026-12-13_semana.json",
+  "video": "videos/semana/2026-12-13_semana_youtube.mp4",
+  "metricool_ids": {
+   "youtube": 466110198
+  },
+  "uuid": "9185836931668594475"
  }
 ]
