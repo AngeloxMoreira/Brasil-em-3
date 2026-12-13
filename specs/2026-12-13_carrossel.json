@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-13_carrossel",
+ "data": "DOM · 13/12/2026",
+ "items": [
+  {
+   "area": "Trabalho",
+   "titulo": "Escala 5x2: Dino vota para manter a quarta",
+   "big": "16/12",
+   "linhas": [
+    "Relator no STF, ele manteve 42 horas por semana e duas folgas",
+    "Os outros ministros votam de segunda (14), às 9h, até terça (15)"
+   ],
+   "fonte": "CNN Brasil · Metrópoles · Estadão · 13/12",
+   "cor": "blue",
+   "icon": "clock"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Golpe nas compras de Natal",
+   "big": "22%",
+   "linhas": [
+    "Já receberam tentativa de golpe ligada às compras deste Natal",
+    "Pix só no nome da loja; caiu, acione o banco na hora"
+   ],
+   "fonte": "Serasa Experian · Procon-SP via Agência Brasil",
+   "cor": "red",
+   "icon": "alert"
+  },
+  {
+   "area": "Futebol",
+   "titulo": "Santos reelege Teixeira; e o Neymar?",
+   "big": "31/12",
+   "linhas": [
+    "Marcelo Teixeira teve 6.061 votos, mais que o dobro do 2º colocado",
+    "O contrato do Neymar acaba dia 31 e a renovação não foi assinada"
+   ],
+   "fonte": "CNN Brasil · ESPN · Lance! · 12 e 13/12",
+   "cor": "green",
+   "icon": "check"
+  }
+ ]
+}

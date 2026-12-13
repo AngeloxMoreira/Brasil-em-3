@@ -1,0 +1,208 @@
+{
+ "id": "2026-12-13_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "CNN Brasil · Metrópoles · Estadão Conteúdo · Serasa Experian · Agência Brasil · ESPN · Lance!",
+ "keywords": [
+  "5x2",
+  "quarta",
+  "16",
+  "42",
+  "folgas",
+  "domingo",
+  "22%",
+  "Pix",
+  "loja",
+  "155",
+  "20",
+  "Santos",
+  "Teixeira",
+  "Neymar",
+  "31",
+  "amanhã",
+  "terça",
+  "6.061",
+  "dobro",
+  "renovado"
+ ],
+ "caption_fix": {
+  "5 por 2": "5x2",
+  "cinco por dois": "5x2",
+  "6 por 1": "6x1",
+  "seis por um": "6x1",
+  "Teixera": "Teixeira",
+  "Neimar": "Neymar",
+  "Nei Mar": "Neymar",
+  "Santo ": "Santos ",
+  "Dinho": "Dino",
+  "Pics": "Pix",
+  "Pixe": "Pix",
+  "voltou": "votou",
+  "pique": "Pix",
+  "Pique": "Pix"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: a escala cinco por dois. Hoje o ministro Flávio Dino votou pra manter o começo na quarta, dia 16, tá? Na prática... quarenta e duas horas por semana, com duas folgas.",
+   "params": {
+    "items": [
+     {
+      "title": "Escala 5x2",
+      "big": "QUARTA, 16/12",
+      "line": "Dino votou para manter a data: 42 horas e 2 folgas",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Golpe de Natal",
+      "big": "22%",
+      "line": "já receberam tentativa: Pix só no nome da loja",
+      "color": "red",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Santos",
+      "big": "31/12",
+      "line": "Teixeira reeleito; contrato do Neymar acaba e não foi renovado",
+      "color": "green",
+      "cue": "Santos"
+     }
+    ],
+    "pausa": 0.3
+   },
+   "voice2": "Segundo: golpe nas compras de Natal. Vinte e dois por cento já receberam tentativa... então Pix só no nome da loja. E o terceiro: o Santos reelegeu o Marcelo Teixeira."
+  },
+  {
+   "type": "quote",
+   "voice": "Voltando pra cinco por dois: no voto, o Dino quer as duas folgas na mesma semana... uma delas, de preferência, no domingo.",
+   "legenda": false,
+   "params": {
+    "name": "Flávio Dino",
+    "role": "ministro do STF, relator · voto de 13/12",
+    "initials": "FD",
+    "color": "blue",
+    "quote": "…usufruídos na mesma semana, um deles preferencialmente aos domingos",
+    "source": "via Estadão Conteúdo e Metrópoles"
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "E sobre o golpe, olha: no Natal passado foram cento e cinquenta e cinco mil tentativas de fraude. A maioria... até o dia 20.",
+   "legenda": false,
+   "params": {
+    "title": "Golpe no Natal de 2025",
+    "cards": [
+     {
+      "big": "155 MIL",
+      "small": "TENTATIVAS DE FRAUDE",
+      "color": "red",
+      "cue": "cinquenta"
+     },
+     {
+      "big": "ATÉ DIA 20",
+      "small": "3 EM CADA 4",
+      "color": "yellow",
+      "cue": "maioria"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "legenda": false,
+   "voice": "No Santos, o Teixeira teve seis mil e sessenta e um votos... mais que o dobro do segundo. Aí que tá: o contrato do Neymar acaba dia trinta e um, e ainda não foi renovado.",
+   "params": {
+    "header": "Eleição no Santos · votos",
+    "items": [
+     {
+      "label": "Teixeira",
+      "value": 6061,
+      "display": "6.061",
+      "color": "yellow",
+      "cue": "Teixeira"
+     },
+     {
+      "label": "Luduvice",
+      "value": 2732,
+      "display": "2.732",
+      "color": "grey",
+      "cue": "dobro"
+     },
+     {
+      "label": "Maruca",
+      "value": 1281,
+      "display": "1.281",
+      "color": "grey",
+      "cue": "segundo"
+     }
+    ],
+    "max": 6500,
+    "decimals": 0
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Às nove da manhã, os outros ministros do STF começam a votar a cinco por dois.",
+   "voice2": "A votação vai até terça à noite... e a mudança tá marcada pra quarta.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "STF VOTA",
+    "sub_text": "A PARTIR DAS 9H",
+    "sub_cue": "nove",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "white",
+    "cue": "ministros",
+    "text2": [
+     "VOTAÇÃO ATÉ TERÇA",
+     "*QUARTA:* 42 HORAS"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem trabalha na seis por um: a votação começa amanhã cedo.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Escala 5x2",
+      "color": "blue"
+     },
+     {
+      "label": "Golpe de Natal",
+      "color": "red"
+     },
+     {
+      "label": "Santos e Neymar",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "post": {
+  "tiktok_title": "O dia em 3: escala 5x2, golpe de Natal e Neymar",
+  "tiktok": "Os 3 assuntos de 13/12: o ministro Flávio Dino, relator no STF, votou para manter o início da escala 5x2 na quarta (16/12) — 42 horas por semana e duas folgas, que no voto dele devem ser na mesma semana; 22% já receberam tentativa de golpe nas compras de Natal (Serasa) — Pix só no nome da loja; e o Santos reelegeu Marcelo Teixeira, enquanto o contrato do Neymar acaba em 31/12 sem renovação assinada. Amanhã (14/12), a partir das 9h, os outros ministros do STF votam no plenário virtual, até terça (15). Fontes: CNN Brasil, Metrópoles, Estadão Conteúdo, Serasa Experian, Agência Brasil, ESPN, Lance!. #brasilem3 #noticias #resumododia #escala5x2 #neymar"
+ }
+}

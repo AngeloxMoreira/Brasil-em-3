@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-13_edicao",
+  "periodo": "dom · 13/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: a escala cinco por dois no STF, o golpe das compras de Natal, o falso salário mínimo e o Santos.",
+  "outro": "Se inscreve: amanhã às nove e meia da noite tem a edição de segunda, com o voto dos ministros.",
+  "capitulos": [
+    {"video": "videos/2026-12-13_09h_instagram_tiktok.mp4", "titulo": "Escala 5x2: STF julga se começa na quarta", "area": "política", "dado": "42 HORAS", "cor": "blue"},
+    {"video": "videos/2026-12-13_12h_instagram_tiktok.mp4", "titulo": "Golpe de Natal: 22% já receberam tentativa", "area": "bolso", "dado": "22%", "cor": "red"},
+    {"video": "videos/2026-12-13_13h_instagram_tiktok.mp4", "titulo": "É falso que Lula anunciou mínimo de R$ 2.500", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-13_18h_instagram_tiktok.mp4", "titulo": "Santos reelege Teixeira; contrato do Neymar acaba dia 31", "area": "futebol", "dado": "6.061 VOTOS", "cor": "green"}
+  ]
+}
