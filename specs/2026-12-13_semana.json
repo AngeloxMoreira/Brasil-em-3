@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-13_semana",
+  "periodo": "6 a 12 de dezembro",
+  "intro": "Olha... essa semana teve Palmeiras penta, gasolina sem imposto e prazo do décimo terceiro. Sete assuntos, tá?",
+  "outro": "Beleza? Se inscreve aí: todo dia, às nove e meia da noite, tem a edição do dia aqui no canal.",
+  "capitulos": [
+    {"video": "videos/2026-12-06_18h_instagram_tiktok.mp4", "titulo": "Palmeiras é penta da Copa do Brasil", "area": "futebol", "dado": "2 x 1", "cor": "green"},
+    {"video": "videos/2026-12-10_11h_instagram_tiktok.mp4", "titulo": "Gasolina e etanol sem imposto federal até 31/12", "area": "combustível", "dado": "ATÉ 31/12", "cor": "yellow"},
+    {"video": "videos/2026-12-12_12h_instagram_tiktok.mp4", "titulo": "13º: 2ª parcela tem que cair até sexta, 18/12", "area": "trabalho", "dado": "ATÉ 18/12", "cor": "gold"},
+    {"video": "videos/2026-12-12_09h_instagram_tiktok.mp4", "titulo": "Empresas podem voltar a doar para campanhas", "area": "política", "dado": "DESDE 2015", "cor": "blue"},
+    {"video": "videos/2026-12-08_13h_instagram_tiktok.mp4", "titulo": "É falso o vazamento de cartões no Mercado Livre", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-07_18h_instagram_tiktok.mp4", "titulo": "Seleção Sub-17 cai para a Itália nos pênaltis", "area": "seleção", "dado": "29 CHUTES", "cor": "white"},
+    {"video": "videos/2026-12-09_11h_instagram_tiktok.mp4", "titulo": "Feirão Limpa Nome vai até 18/12", "area": "dívidas", "dado": "ATÉ R$ 50", "cor": "green"}
+  ]
+}
