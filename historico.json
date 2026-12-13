@@ -714,5 +714,20 @@
    "youtube": 466110198
   },
   "uuid": "9185836931668594475"
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/consumidor",
+  "duracao": 37.2,
+  "assunto": "Golpe nas compras de Natal: pesquisa Serasa Experian (nov/2026) — 22% já receberam tentativa de golpe ligada às compras deste Natal, 11% suspeitam ter sido vítimas; dez/2025: mais de 155 mil tentativas de fraude no e-commerce, 73,7% nos primeiros 20 dias; dica: Pix só no nome da loja, nunca de pessoa física (Evandro Teruel, Senac); Luiz Orsatti (Procon-SP) à Agência Brasil: 'Se ele fez através de Pix, que acione imediatamente o banco…' (pedir MED e fazer B.O.); repercussão Agência Brasil, Regional Notícia, aRede (12/12); foto Marcello Casal Jr/Agência Brasil/Arquivo; fim: manda pra quem deixa presente pra última hora, antes do dia 20",
+  "spec": "specs/2026-12-13_12h.json",
+  "video": "videos/2026-12-13_12h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 466232705,
+   "youtube": 466232731
+  }
  }
 ]
