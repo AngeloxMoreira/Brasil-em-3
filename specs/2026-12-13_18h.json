@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-13_18h",
+ "formato": "numero",
+ "assunto": 3,
+ "fonte": "CNN Brasil · ESPN · Lance! · CartaCapital/UOL · BNews",
+ "keywords": [
+  "Santos",
+  "Teixeira",
+  "seis",
+  "dobro",
+  "Neymar",
+  "dívidas",
+  "trinta",
+  "renovado",
+  "santista"
+ ],
+ "caption_fix": {
+  "Teixera": "Teixeira",
+  "Neimar": "Neymar",
+  "Nei Mar": "Neymar",
+  "Santo ": "Santos ",
+  "ci í ôu": "CEO",
+  "CI": "CEO"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Marcelo Teixeira foi reeleito no Santos... com seis em cada dez votos.",
+   "legenda": false,
+   "params": {
+    "top_text": "SANTOS REELEGE TEIXEIRA",
+    "big_text": "59%",
+    "bottom_text": "DOS VOTOS DOS SÓCIOS",
+    "color": "yellow",
+    "icon": "ballot",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Ele teve 6.061 votos... mais que o dobro do segundo colocado.",
+   "params": {
+    "header": "Votos na eleição do Santos",
+    "items": [
+     {
+      "label": "Teixeira",
+      "value": 6061,
+      "display": "6.061",
+      "color": "yellow",
+      "cue": "teve"
+     },
+     {
+      "label": "Luduvice",
+      "value": 2732,
+      "display": "2.732",
+      "color": "grey",
+      "cue": "dobro"
+     },
+     {
+      "label": "Maruca",
+      "value": 1281,
+      "display": "1.281",
+      "color": "grey",
+      "cue": "segundo"
+     }
+    ],
+    "max": 6500,
+    "decimals": 0
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Detalhe: teve o apoio do Neymar pai, que é o CEO do clube.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "12/12",
+      "text": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
+      "cue": "Detalhe"
+     },
+     {
+      "source": "ESPN",
+      "domain": "espn.com.br",
+      "date": "12/12",
+      "text": "Marcelo Teixeira é reeleito presidente do Santos e deve seguir com Neymar pai…",
+      "cue": "apoio"
+     },
+     {
+      "source": "Lance!",
+      "domain": "lance.com.br",
+      "date": "13/12",
+      "text": "Com eleição definida, Santos inicia de fato a busca por reforços e renovações para 2027",
+      "cue": "clube"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E o presidente já disse qual é o problema número um.",
+   "legenda": false,
+   "params": {
+    "name": "Marcelo Teixeira",
+    "role": "presidente reeleito do Santos · discurso na Vila Belmiro, 12/12",
+    "initials": "MT",
+    "color": "yellow",
+    "quote": "O maior desafio continuará sendo equacionar as nossas dívidas.",
+    "source": "via BNews e TV Sim Brasil"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: o contrato do Neymar acaba dia trinta e um. E ainda não foi renovado.",
+   "legenda": false,
+   "params": {
+    "title": "NEYMAR NO SANTOS",
+    "big_text": "31/12",
+    "sub_text": "FIM DO CONTRATO · AINDA SEM RENOVAÇÃO",
+    "color": "red",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "contrato",
+    "sub_cue": "renovado"
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "Neymar fica? Manda pro amigo santista: o contrato acaba esse mês.",
+   "legenda": false,
+   "params": {
+    "line1": "NEYMAR FICA",
+    "line2": "EM 2027?",
+    "comment_cue": "Manda",
+    "comment_text": "MANDA PRO AMIGO SANTISTA",
+    "options": [
+     {
+      "label": "Fica",
+      "color": "green"
+     },
+     {
+      "label": "Sai",
+      "color": "red"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Santos reelege Marcelo Teixeira, e o contrato do Neymar acaba dia 31 ⚽\nTeixeira teve 6.061 votos dos cerca de 10 mil sócios que votaram neste sábado (12/12), mais que o dobro de Ivan Luduvice (2.732); Maurício Maruca teve 1.281. Mandato vai até 2029, com apoio declarado de Neymar pai, que é CEO do clube (CNN Brasil, ESPN, CartaCapital).\nA renovação do Neymar está encaminhada, mas ainda não foi assinada (ESPN, Lance!).\nNeymar fica em 2027?\nFonte: CNN Brasil, ESPN, Lance!, CartaCapital, BNews.\n#brasilem3 #noticias #santos #neymar #futebol",
+  "instagram_first_comment": "Neymar fica no Santos em 2027? Fica ou sai? ⚽",
+  "tiktok_title": "Santos reelege Marcelo Teixeira: e o Neymar?",
+  "tiktok": "Santos reelegeu Marcelo Teixeira com 6.061 votos (12/12), com apoio de Neymar pai. O contrato do Neymar acaba dia 31 e a renovação ainda não foi assinada. Fonte: CNN Brasil, ESPN, Lance!. #brasilem3 #santos #neymar #futebol",
+  "youtube_title": "Santos reelege Marcelo Teixeira: e o contrato do Neymar? #shorts",
+  "youtube_desc": "Marcelo Teixeira foi reeleito presidente do Santos neste sábado (12/12) para o triênio 2027-2029. Ele teve 6.061 votos; Ivan Luduvice teve 2.732 e Maurício Maruca, 1.281. Cerca de 10.190 associados votaram, presencialmente na Vila Belmiro ou pela internet (CartaCapital, citando o UOL; A Crítica). Teixeira teve o apoio declarado de Neymar pai, CEO do clube, que deve seguir na nova gestão (CNN Brasil, ESPN). No discurso após o resultado, na Vila Belmiro, o presidente disse: \"O maior desafio continuará sendo equacionar as nossas dívidas.\" (BNews, TV Sim Brasil). Os contratos de Neymar, Philippe Coutinho, Arthur e Everton Cebolinha acabam neste mês; segundo a ESPN, a renovação do camisa 10 por mais uma temporada está encaminhada, mas ainda não foi assinada. Com a eleição definida, o clube começa a buscar reforços e renovações para 2027 (Lance!).\n\nFontes: CNN Brasil (12/12), ESPN (12/12), Lance! (13/12), CartaCapital (12/12), BNews (12/12), TV Sim Brasil (12/12), A Crítica (12/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #santos #neymar #futebol #shorts",
+  "youtube_tags": [
+   "santos",
+   "eleição santos",
+   "marcelo teixeira",
+   "neymar",
+   "neymar pai",
+   "santos 2027",
+   "vila belmiro",
+   "brasil em 3"
+  ]
+ }
+}
