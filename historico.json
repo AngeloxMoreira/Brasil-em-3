@@ -742,5 +742,20 @@
   "video": "videos/2026-12-13_13h_instagram_tiktok.mp4",
   "metricool_id": 466351883,
   "metricool_uuid": "7049034156257068850"
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "numero",
+  "area": "futebol",
+  "duracao": 34.6,
+  "assunto": "Santos reelege Marcelo Teixeira (12/12) para 2027-2029: 6.061 votos (~59% de 10.190 votantes), contra 2.732 de Ivan Luduvice e 1.281 de Maurício Maruca; apoio declarado de Neymar pai, CEO do clube (CNN Brasil, ESPN); Teixeira no discurso na Vila Belmiro: 'O maior desafio continuará sendo equacionar as nossas dívidas.' (BNews, TV Sim Brasil); contrato de Neymar (e Coutinho, Arthur, Cebolinha) acaba em 31/12, renovação encaminhada mas não assinada (ESPN, Lance!); repercussão CNN Brasil, ESPN, Lance!; sem foto (Agência Brasil sem foto da Vila Belmiro); enquete 'Neymar fica em 2027?'",
+  "spec": "specs/2026-12-13_18h.json",
+  "video": "videos/2026-12-13_18h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 466615999,
+   "youtube": 466616041
+  }
  }
 ]
