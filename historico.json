@@ -729,5 +729,18 @@
    "instagram_tiktok": 466232705,
    "youtube": 466232731
   }
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 74.3,
+  "area": "bolso/checagem",
+  "assunto": "Verdade ou mentira #10: é falso que Lula anunciou salário mínimo de R$ 2.500 para 2027 (deepfake no TikTok, 90 mil views; feito com imagens de outubro sobre o fim da escala 6x1 — Aos Fatos, 11/12; Estadão Verifica derrubou um parecido de R$ 2,2 mil em 03/09); valor confirmado pelo Ministério do Planejamento: R$ 1.743 a partir de janeiro (INPC 4,89% + PIB 2,5%, +R$ 122; falta decreto); na mesma semana, deepfake de César Tralli com R$ 2.200 (290 mil views, Aos Fatos 09/12); dica: salário mínimo sai em decreto, não em vídeo",
+  "spec": "specs/2026-12-13_13h.json",
+  "video": "videos/2026-12-13_13h_instagram_tiktok.mp4",
+  "metricool_id": 466351883,
+  "metricool_uuid": "7049034156257068850"
  }
 ]
