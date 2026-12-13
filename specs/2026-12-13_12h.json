@@ -1,0 +1,139 @@
+{
+ "id": "2026-12-13_12h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Serasa Experian · Agência Brasil · Procon-SP",
+ "keywords": [
+  "22%",
+  "155",
+  "mil",
+  "20",
+  "loja",
+  "pessoa",
+  "banco",
+  "celular",
+  "maioria"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Golpe de Natal: 22% já receberam uma tentativa.",
+   "params": {
+    "top_text": "COMPRAS DE NATAL",
+    "big_text": "22%",
+    "bottom_text": "já receberam tentativa de golpe",
+    "color": "red",
+    "icon": "alert",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "No Natal passado foram 155 mil tentativas... a maioria até o dia 20.",
+   "params": {
+    "src": "assets/fotos/golpe_natal.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil/Arquivo",
+    "text": "3 em cada 4 até o dia 20",
+    "cue": "maioria"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Esse alerta tá em todo canto. Primeiro sinal? Desconto bom demais.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "12/12",
+      "text": "Compras de Natal de última hora exigem atenção contra golpes online",
+      "cue": "alerta"
+     },
+     {
+      "source": "Regional Notícia",
+      "domain": "regionalnoticia.com",
+      "date": "12/12",
+      "text": "Golpe de Natal: 22% já receberam tentativa de fraude nas compras online…",
+      "cue": "canto"
+     },
+     {
+      "source": "aRede",
+      "domain": "arede.info",
+      "date": "12/12",
+      "text": "Especialistas alertam para golpes nas compras de Natal pela internet",
+      "cue": "sinal"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na prática: Pix só no nome da loja. Nome de pessoa? Desconfia.",
+   "params": {
+    "title": "Antes de pagar o Pix",
+    "big_text": "NOME DA LOJA",
+    "sub_text": "NUNCA DE PESSOA FÍSICA",
+    "color": "yellow",
+    "icon": "cart",
+    "icon_color": "white",
+    "cue": "loja",
+    "sub_cue": "pessoa"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Caiu? Liga pro banco na hora e pede a devolução.",
+   "params": {
+    "name": "Luiz Orsatti",
+    "role": "diretor executivo do Procon-SP · 12/12",
+    "initials": "LO",
+    "color": "yellow",
+    "quote": "Se ele fez através de Pix, que acione imediatamente o banco…",
+    "source": "à Agência Brasil"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Vale pra quem compra pelo celular.",
+   "voice2": "Conhece alguém deixando tudo pra última hora? Manda esse vídeo antes do dia 20.",
+   "params": {
+    "title": "Vale pra quem compra",
+    "big_text": "PELO CELULAR",
+    "color": "green",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "celular",
+    "text2": [
+     "Deixou presente",
+     "pra última hora?",
+     "*Manda antes*",
+     "*do dia 20*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Compra com calma.",
+ "cta_yt": "Esse foi o Brasil em três. Compra com calma.",
+ "post": {
+  "instagram": "Golpe de Natal: Pix só no nome da loja, nunca de pessoa física.\nSegundo a Serasa Experian, 22% dos entrevistados já receberam uma tentativa de golpe ligada às compras deste Natal. Em dezembro de 2025 foram mais de 155 mil tentativas de fraude no comércio online, 73,7% delas nos primeiros 20 dias do mês.\nCaiu? O Procon-SP orienta acionar o banco na hora, pedir a devolução pelo MED (Mecanismo Especial de Devolução do Pix) e registrar boletim de ocorrência.\nJá te mandaram alguma oferta boa demais este mês?\nFonte: Serasa Experian, Agência Brasil, Procon-SP\n#brasilem3 #noticias #golpe #natal #pix",
+  "tiktok_title": "Golpe de Natal: 22% já receberam tentativa nas compras",
+  "tiktok": "Golpe nas compras de Natal: 22% já receberam tentativa, segundo a Serasa. Em dez/2025 foram 155 mil tentativas no comércio online, 3 em cada 4 até o dia 20. Pix só no nome da loja; caiu, aciona o banco na hora. Fonte: Serasa Experian, Agência Brasil, Procon-SP. #brasilem3 #noticias #golpe #natal #pix",
+  "youtube_title": "Golpe de Natal: 22% já receberam tentativa nas compras online #shorts",
+  "youtube_desc": "Golpe nas compras de Natal: segundo pesquisa da Serasa Experian feita em novembro de 2026, 22% dos entrevistados já receberam uma tentativa de golpe ligada às compras ou presentes deste Natal, e outros 11% suspeitam ter sido vítimas. Em dezembro de 2025, a Serasa registrou mais de 155 mil tentativas de fraude no comércio eletrônico, 73,7% delas nos primeiros 20 dias do mês. Especialistas ouvidos pela Agência Brasil (12/12) recomendam desconfiar de descontos altos demais, comprar por aplicativos e sites oficiais, usar cartão virtual temporário, conferir o CNPJ da loja no site da Receita Federal e só pagar Pix em nome da loja, nunca de pessoa física. \"Se for passar Pix numa loja, tem que ser no nome da loja, não de uma pessoa física\", disse Evandro Carlos Teruel (Senac). Quem caiu num golpe deve acionar o banco imediatamente e pedir a devolução pelo MED (Mecanismo Especial de Devolução do Pix), além de registrar boletim de ocorrência, orienta Luiz Orsatti, diretor executivo do Procon-SP.\nFontes: Agência Brasil (Vitor Abdala, 12/12/2026), Serasa Experian, Regional Notícia, aRede.\nFoto: Marcello Casal Jr/Agência Brasil/Arquivo.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #golpe #natal #shorts",
+  "youtube_tags": [
+   "golpe de natal",
+   "golpe pix",
+   "compras de natal",
+   "compra online",
+   "Serasa",
+   "Procon",
+   "notícias"
+  ],
+  "first_comment": "Já te mandaram alguma oferta boa demais esse mês? Conta aqui 👇"
+ }
+}
