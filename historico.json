@@ -757,5 +757,42 @@
    "instagram_tiktok": 466615999,
    "youtube": 466616041
   }
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 76.7,
+  "assunto": "O dia em 3: escala 5x2 — relator Flávio Dino votou (13/12) para manter o início na quarta 16/12, 42 h e duas folgas na mesma semana, uma de preferência no domingo (CNN Brasil, Metrópoles, Estadão Conteúdo/Terra); golpe de Natal — 22% já receberam tentativa (Serasa), Pix só no nome da loja, 155 mil tentativas em dez/2025, 3 em cada 4 até o dia 20; Santos reelege Marcelo Teixeira (6.061 x 2.732 x 1.281) e contrato do Neymar acaba em 31/12 sem renovação assinada; amanhã (14/12): plenário virtual do STF vota a 5x2 a partir das 9h, até terça (15/12)",
+  "spec": "specs/2026-12-13_21h.json",
+  "carrossel": "specs/2026-12-13_carrossel.json",
+  "video": "videos/2026-12-13_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 466853817,
+   "instagram_carrossel": 466853844
+  },
+  "obs": "1ª tentativa de voz morta por falta de memória (fala longa no voice2 do recap3, ~50 palavras): encurtar voice2 para ~30 palavras e levar o detalhe para outra cena (bars). caption_fix: 'voltou'→'votou', 'pique'→'Pix'."
+ },
+ {
+  "data": "2026-12-13",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 13/12: escala 5x2 no STF (09h), golpe de Natal 22% (12h), verdade ou mentira #10 salário mínimo de R$ 2.500 (13h), Santos reelege Teixeira/contrato do Neymar (18h)",
+  "duracao": 188.3,
+  "spec": "specs/2026-12-13_edicao.json",
+  "video": "videos/semana/2026-12-13_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-13_09h",
+   "2026-12-13_12h",
+   "2026-12-13_13h",
+   "2026-12-13_18h"
+  ],
+  "metricool": {
+   "youtube": 466853983
+  }
  }
 ]
