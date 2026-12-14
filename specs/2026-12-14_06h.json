@@ -1,0 +1,136 @@
+{
+ "id": "2026-12-14_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "Agência Brasil · Gazeta do Povo · O Tempo (08 e 13/12/2026)",
+ "keywords": [
+  "16",
+  "qualquer",
+  "22",
+  "308",
+  "separado",
+  "amanhã",
+  "grave"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Maioridade penal aos 16... pra qualquer crime.",
+   "params": {
+    "lines": [
+     "*Maioridade penal*",
+     "aos *16 anos*",
+     "pra *qualquer crime*"
+    ],
+    "icon": "ballot",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Passou na comissão: 22 votos a 7. Amanhã, Hugo Motta decide se vota.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "08/12",
+      "text": "Comissão aprova redução da maioridade penal para 16 anos",
+      "cue": "comissão"
+     },
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "13/12",
+      "text": "Motta pode pautar redução da maioridade penal na última semana de votações da Câmara",
+      "cue": "Amanhã"
+     },
+     {
+      "source": "O Tempo",
+      "domain": "otempo.com.br",
+      "date": "13/12",
+      "text": "…e Motta decide se pauta maioridade penal",
+      "cue": "Motta"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O relator, Mendonça Filho, diz que segue as melhores práticas do mundo.",
+   "params": {
+    "name": "Mendonça Filho",
+    "role": "deputado (PL-PE), relator da PEC",
+    "initials": "MF",
+    "color": "blue",
+    "quote": "…Sintoniza com as melhores práticas do mundo.",
+    "source": "via Agência Brasil · 08/12"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Pra passar: 308 votos... três de cada cinco deputados.",
+   "params": {
+    "src": "assets/fotos/congresso_ajuste.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "text": "308 de 513 votos",
+    "cue": "308"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Talíria Petrone, do PSOL, é contra: diz que mexer no ECA é grave.",
+   "params": {
+    "name": "Talíria Petrone",
+    "role": "deputada (PSOL-RJ)",
+    "initials": "TP",
+    "color": "yellow",
+    "quote": "Dar um passo atrás nesse estatuto é muito grave.",
+    "source": "via Agência Brasil · 08/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Quem tem 16 ou 17 cumpre pena separado. Você votaria a favor?",
+   "voice2": "Conhece pai ou mãe de adolescente? Manda: a decisão é amanhã.",
+   "params": {
+    "title": "Na prática",
+    "big_text": "PENA SEPARADA",
+    "sub_text": "VOCÊ VOTARIA A FAVOR?",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "yellow",
+    "cue": "separado",
+    "sub_cue": "favor",
+    "text2": [
+     "Pai ou mãe",
+     "de adolescente?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Adolescente de 16 anos pode passar a responder por qualquer crime, cumprindo pena separado dos adultos.\nA PEC da maioridade penal passou na comissão especial da Câmara por 22 votos a 7 (08/12). Nesta terça (15/12), Hugo Motta decide com os líderes se leva ao plenário. Para passar, são 308 dos 513 deputados em dois turnos, e depois 49 senadores.\nO relator, Mendonça Filho, diz que o texto sintoniza com as melhores práticas do mundo; a deputada Talíria Petrone diz que dar um passo atrás no ECA é muito grave.\nVocê votaria sim ou não?\nFonte: Agência Brasil, Gazeta do Povo, O Tempo\n#brasilem3 #noticias #maioridadepenal #eca #adolescentes",
+  "instagram_first_comment": "Para você, 16 anos deveria valer para qualquer crime ou só para os mais graves?",
+  "tiktok_title": "Maioridade penal aos 16: Câmara decide terça",
+  "tiktok": "A PEC que reduz a maioridade penal para 16 anos em qualquer crime passou na comissão especial por 22 a 7. Nesta terça (15/12), Hugo Motta decide se leva ao plenário; precisa de 308 votos em dois turnos. Fonte: Agência Brasil, Gazeta do Povo, O Tempo. #brasilem3 #noticias #maioridadepenal #camara",
+  "youtube_title": "Maioridade penal aos 16 anos: Câmara decide nesta terça se vota a PEC #shorts",
+  "youtube_desc": "A PEC da maioridade penal (PEC 32/2015) reduz de 18 para 16 anos a idade de responsabilidade penal para todos os tipos de crime. Jovens de 16 e 17 anos cumpririam pena em estabelecimentos separados dos adultos, com tratamento menos gravoso; os detalhes dependem de uma lei a ser votada em até 180 dias. A comissão especial da Câmara aprovou o parecer do relator, deputado Mendonça Filho (PL-PE), por 22 votos a 7 em 08/12. O presidente da Câmara, Hugo Motta (Republicanos-PB), deve decidir nesta terça (15/12), em reunião com os líderes, se leva a proposta ao plenário. Para ser aprovada, precisa de pelo menos 308 dos 513 deputados em dois turnos e, depois, de 49 dos 81 senadores, também em dois turnos.\nO relator diz que o texto \"sintoniza com as melhores práticas do mundo\". A deputada Talíria Petrone (PSOL-RJ), contrária, diz que \"dar um passo atrás nesse estatuto é muito grave\". O PT votou contra na comissão; em outubro, Lula defendeu a redução apenas para crimes hediondos.\nFontes: Agência Brasil, Gazeta do Povo, O Tempo, CartaCapital.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #maioridadepenal #shorts",
+  "youtube_tags": [
+   "maioridade penal",
+   "PEC da maioridade penal",
+   "16 anos",
+   "Câmara dos Deputados",
+   "Hugo Motta",
+   "ECA",
+   "notícias"
+  ]
+ }
+}
