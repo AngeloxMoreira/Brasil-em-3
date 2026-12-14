@@ -844,5 +844,21 @@
   "metricool_uuid": "-3866947477965550407",
   "agendado": "2026-12-14T13:00:00-03:00",
   "obs": "Re-render sem refazer voz (render.py preview/render + audio.py) para trocar sub_text da última cena; poucas checagens de 12–14/12 nas agências (Lupa sem nada após 11/12)."
+ },
+ {
+  "data": "2026-12-14",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "futebol",
+  "duracao": 32.7,
+  "assunto": "Flamengo tem técnico novo: o uruguaio Joaquín Papa, 40 anos (CNN Brasil), anunciado em 11/12 com contrato de dois anos, no lugar de Leonardo Jardim, que decidiu sair após o título brasileiro (CNN Brasil, ESPN); tríplice coroa inédita no Independiente del Valle em 2026 (ESPN); último jogo pelo Del Valle no domingo 13/12 (1 x 1 Barcelona de Guayaquil, Lance!); Zico em 13/12, à Coluna do Fla via Lance!: 'Tá chegando por méritos, pelo que ele fez lá no Del Valle, né?'; primeira decisão: Supercopa x Palmeiras prevista para 24/01/2027 (Revista Oeste, Correio da Manhã; local não confirmado, fora do vídeo); repercussão CNN Brasil, ESPN, Lance!; sem foto; enquete 'O Papa dá certo no Flamengo?' + 'manda pro flamenguista'",
+  "spec": "specs/2026-12-14_18h.json",
+  "video": "videos/2026-12-14_18h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 468299203,
+   "youtube": 468299240
+  },
+  "obs": "Sem jogo forte de clube brasileiro em 13-14/12; escolhido o fato novo de 13/12 (despedida do Del Valle + aval do Zico) sobre a contratação. 1ª versão com 97 palavras deu 41,9 s e cenas longas: cortado para 70 palavras (32,7 s). Voz: 'uruguaio' saiu como 'Uruguay' na transcrição — tirado da fala (fica só na tela)."
  }
 ]
