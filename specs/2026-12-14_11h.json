@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-14_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Fecomércio PR · FecomercioSP · InfoPrice · RIC, TV Sim Brasil, Agrimídia",
+ "keywords": [
+  "cebola",
+  "tomate",
+  "dobro",
+  "bacalhau",
+  "porco",
+  "Azeite",
+  "frango",
+  "pernil",
+  "metade",
+  "24"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Ceia de Natal: cebola e tomate custam mais que o dobro do ano passado.",
+   "params": {
+    "top_text": "CEIA DE NATAL · CEBOLA E TOMATE",
+    "big_text": "2X",
+    "bottom_text": "MAIS QUE O DOBRO DE 2025",
+    "color": "red",
+    "icon": "cart",
+    "icon_color": "white"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "O motivo? Plantaram menos... aí o preço foi lá pra cima.",
+   "params": {
+    "name": "Lucas Dezordi",
+    "role": "assessor econômico da Fecomércio PR",
+    "initials": "LD",
+    "color": "red",
+    "quote": "O impacto foi de aumento expressivo nos preços, pois houve redução da área plantada",
+    "source": "via RIC · 08/12"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "E o bacalhau lidera a alta. Já a carne de porco... caiu.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "TV Sim Brasil",
+      "domain": "tvsimbrasil.com.br",
+      "date": "06/12",
+      "text": "Ceia de Natal mais cara divide pesquisas, mas bacalhau lidera alta",
+      "cue": "bacalhau"
+     },
+     {
+      "source": "RIC",
+      "domain": "ric.com.br",
+      "date": "08/12",
+      "text": "Ceia de Natal fica mais cara em Curitiba; cebola e tomate lideram altas",
+      "cue": "alta"
+     },
+     {
+      "source": "Agrimídia",
+      "domain": "agrimidia.com.br",
+      "date": "14/12",
+      "text": "Carne suína fica mais barata e ganha espaço na ceia de Natal…",
+      "cue": "porco"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "voice": "Agora você: qual desses também ficou mais barato?",
+   "voice2": "Azeite. E o frango também caiu.",
+   "params": {
+    "title": "QUAL FICOU MAIS BARATO?",
+    "options": [
+     "Bacalhau",
+     "Azeite",
+     "Cebola"
+    ],
+    "correct": 1,
+    "reveal_stamp": "AZEITE CAIU"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Na prática: o pernil sai pela metade do preço do bacalhau.",
+   "params": {
+    "src": "assets/fotos/ceia_alimentos.jpg",
+    "credit": "Fernando Frazão/Agência Brasil",
+    "text": "Pernil: metade do bacalhau",
+    "cue": "pernil"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Alguém aí fazendo a lista da ceia? Manda esse vídeo antes do dia 24.",
+   "params": {
+    "title": "Mais barato este ano",
+    "big_text": "PERNIL",
+    "sub_text": "FRANGO · AZEITE · CARNE DE PORCO",
+    "color": "green",
+    "icon": "cart",
+    "icon_color": "white",
+    "cue": "lista",
+    "sub_cue": "vídeo",
+    "text2": [
+     "Lista da ceia?",
+     "Manda *antes das compras*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Ceia de Natal: cebola e tomate estão custando mais que o dobro do ano passado.\nNa pesquisa da Fecomércio PR (Curitiba e região), a cebola subiu 146% e o tomate, 107%; o motivo é a menor área plantada. O bacalhau lidera as altas nas pesquisas de preço. Já azeite, carne de porco e frango ficaram mais baratos. Numa ceia para quatro pessoas em São Paulo, o pernil sai por cerca de R$ 97 e o bacalhau por R$ 197 (InfoPrice, via Gazeta do Povo). O total da ceia muda de pesquisa para pesquisa, por isso não entrou no vídeo.\nNa sua ceia vai ter bacalhau ou pernil?\nFonte: Fecomércio PR, FecomercioSP, InfoPrice, Neogrid; RIC, TV Sim Brasil, Agrimídia, Gazeta do Povo\n#brasilem3 #noticias #ceiadenatal #natal #precos",
+  "tiktok_title": "Ceia de Natal: cebola e tomate mais que dobraram de preço",
+  "tiktok": "Ceia de Natal 2026: cebola e tomate custam mais que o dobro do ano passado e o bacalhau lidera as altas. Azeite, carne de porco e frango ficaram mais baratos. Fonte: Fecomércio PR, InfoPrice, RIC, TV Sim Brasil. #brasilem3 #noticias #ceiadenatal #natal #precos",
+  "youtube_title": "Ceia de Natal: cebola e tomate mais que dobraram de preço #shorts",
+  "youtube_desc": "Ceia de Natal 2026: cebola e tomate estão custando mais que o dobro do ano passado. Na pesquisa da Fecomércio PR para Curitiba e região (com base no IPCA-15 do IBGE), a cebola subiu 146,47% e o tomate, 107,40%, enquanto a cesta de produtos natalinos subiu 4,62%. \"O impacto foi de aumento expressivo nos preços, pois houve redução da área plantada\", disse Lucas Dezordi, assessor econômico da Fecomércio PR, ao RIC. O bacalhau lidera as altas nas pesquisas de preço (subiu entre 12,7% na FecomercioSP e 19,4% na InfoPrice, no Brasil). No sentido contrário, azeite, carne de porco e frango ficaram mais baratos: na Fecomércio PR, azeite -16,56%, frango inteiro -8,21% e carne suína -8,06%; na InfoPrice, azeite -8,7%. Numa ceia ilustrativa para quatro pessoas em São Paulo, a InfoPrice calculou o pernil em R$ 97 e o bacalhau em R$ 197 (via Gazeta do Povo; não é média nacional). O aumento total da ceia varia muito entre as pesquisas (de queda de 2,2% na Neogrid a alta de 7,27% na FecomercioSP), por isso não usamos um número único.\nFontes: RIC (08/12), TV Sim Brasil (06/12), Agrimídia (14/12), Gazeta do Povo (08/12), Viva (08/12).\nFoto: Fernando Frazão/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #ceiadenatal #natal #shorts",
+  "youtube_tags": [
+   "ceia de Natal",
+   "preço da ceia de Natal",
+   "cebola",
+   "tomate",
+   "bacalhau",
+   "inflação dos alimentos",
+   "notícias"
+  ],
+  "first_comment": "Na sua ceia vai ter bacalhau ou pernil? Conta aqui 👇"
+ },
+ "caption_fix": {
+  "seia": "ceia",
+  "Pernil": "pernil"
+ }
+}
