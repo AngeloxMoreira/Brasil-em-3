@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-14_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "CNN Brasil · ESPN · Lance! · Fecomércio PR · InfoPrice · Agência Brasil · Migalhas · Agora RN",
+ "keywords": [
+  "Flamengo",
+  "Papa",
+  "Zico",
+  "mérito",
+  "Supercopa",
+  "cebola",
+  "tomate",
+  "dobro",
+  "146%",
+  "107%",
+  "pernil",
+  "metade",
+  "16",
+  "qualquer",
+  "22",
+  "amanhã",
+  "líderes",
+  "Motta",
+  "5x2",
+  "3 a 0",
+  "quarta",
+  "ceia"
+ ],
+ "caption_fix": {
+  "Joaquim": "Joaquín",
+  "Del Vale": "Del Valle",
+  "del Vale": "Del Valle",
+  "Delvale": "Del Valle",
+  "Zíco": "Zico",
+  "Super Copa": "Supercopa",
+  "supercopa": "Supercopa",
+  "seia": "ceia",
+  "Seia": "Ceia",
+  "Pernil": "pernil",
+  "5 por 2": "5x2",
+  "cinco por dois": "5x2",
+  "Mota": "Motta",
+  "Talíria": "Talíria",
+  "Mendonsa": "Mendonça",
+  "maioria": "maioridade"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Flamengo campeão tem técnico novo, o Joaquín Papa, de quarenta anos. Pro torcedor... a primeira decisão dele já é contra o Palmeiras, em janeiro.",
+   "voice2": "Segundo: a ceia ficou mais cara. Cebola e tomate custam mais que o dobro do ano passado, tá? E o terceiro: a maioridade penal aos dezesseis anos, pra qualquer crime.",
+   "params": {
+    "items": [
+     {
+      "title": "Flamengo",
+      "big": "JOAQUÍN PAPA",
+      "line": "técnico novo, contrato de 2 anos",
+      "color": "red",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Ceia de Natal",
+      "big": "2X",
+      "line": "cebola e tomate dobraram de preço",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Maioridade penal",
+      "big": "16 ANOS",
+      "line": "PEC passou na comissão por 22 a 7",
+      "color": "blue",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Do Flamengo, olha: o Zico já aprovou. Disse que o Papa chega por mérito, pelo que fez no Del Valle.",
+   "params": {
+    "name": "Zico",
+    "role": "maior ídolo do Flamengo · 13/12",
+    "initials": "Z",
+    "color": "red",
+    "quote": "Tá chegando por méritos, pelo que ele fez lá no Del Valle, né?",
+    "source": "à Coluna do Fla, via Lance!"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Na ceia, a pesquisa da Fecomércio do Paraná: cebola subiu cento e quarenta e seis por cento. Tomate, cento e sete.",
+   "params": {
+    "title": "Ceia mais cara · Fecomércio PR",
+    "cards": [
+     {
+      "big": "+146%",
+      "small": "CEBOLA",
+      "color": "red",
+      "cue": "cebola"
+     },
+     {
+      "big": "+107%",
+      "small": "TOMATE",
+      "color": "yellow",
+      "cue": "Tomate"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Na prática... o pernil sai pela metade do preço do bacalhau. Pra quatro pessoas, em São Paulo.",
+   "params": {
+    "title": "PRA ECONOMIZAR",
+    "big_text": "PERNIL",
+    "sub_text": "R$ 97 x BACALHAU R$ 197",
+    "sub_cue": "metade",
+    "color": "yellow",
+    "icon": "cart",
+    "icon_color": "white",
+    "cue": "pernil"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "E na maioridade penal: o relator, Mendonça Filho, diz que segue as melhores práticas do mundo. A deputada Talíria Petrone diz que mexer no ECA é muito grave.",
+   "params": {
+    "header": "Maioridade penal aos 16",
+    "left": {
+     "label": "Relator",
+     "lines": [
+      "Mendonça",
+      "Filho, PL-PE",
+      "\"melhores práticas\""
+     ],
+     "color": "blue",
+     "cue": "relator"
+    },
+    "right": {
+     "label": "Contra",
+     "lines": [
+      "Talíria",
+      "Petrone, PSOL-RJ",
+      "\"muito grave\""
+     ],
+     "color": "gold",
+     "cue": "Talíria"
+    },
+    "vs_text": "X"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Os líderes da Câmara decidem com o Hugo Motta se a maioridade penal vai a votação ainda este ano.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "TERÇA, 15/12",
+    "sub_text": "LÍDERES DECIDEM SE PEC VAI A VOTO",
+    "sub_cue": "líderes",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "white",
+    "cue": "amanhã"
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem tá fazendo a lista da ceia: cebola e tomate dobraram.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Flamengo",
+      "color": "red"
+     },
+     {
+      "label": "Ceia mais cara",
+      "color": "yellow"
+     },
+     {
+      "label": "Maioridade penal",
+      "color": "blue"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Terça às seis tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Terça às seis tem a próxima.",
+ "post": {
+  "tiktok_title": "O dia em 3: Flamengo, ceia mais cara e maioridade penal",
+  "tiktok": "Os 3 assuntos de 14/12: o Flamengo anunciou o técnico Joaquín Papa, 40 anos, com contrato de dois anos — e o Zico aprovou (Lance!); na ceia, cebola e tomate custam mais que o dobro do ano passado (Fecomércio PR: +146% e +107%) e o pernil sai pela metade do preço do bacalhau (InfoPrice); e a PEC que reduz a maioridade penal para 16 anos, para qualquer crime, passou na comissão por 22 a 7. Amanhã (15/12), os líderes da Câmara decidem com Hugo Motta se a PEC vai ao plenário, e termina no STF a votação da escala 5x2 (3 a 0 para começar na quarta). Fontes: CNN Brasil, ESPN, Lance!, Fecomércio PR, InfoPrice, Agência Brasil, O Antagonista, Migalhas. #brasilem3 #noticias #resumododia #flamengo #ceiadenatal"
+ }
+}

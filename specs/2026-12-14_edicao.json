@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-14_edicao",
+  "periodo": "seg · 14/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: a maioridade penal aos dezesseis, a ceia mais cara, o falso Roberto Carlos e o técnico novo do Flamengo.",
+  "outro": "Se inscreve: amanhã, nove e meia da noite, tem a edição de terça, com a decisão da maioridade penal.",
+  "capitulos": [
+    {"video": "videos/2026-12-14_06h_instagram_tiktok.mp4", "titulo": "Maioridade penal aos 16: Câmara decide terça", "area": "política", "dado": "22 A 7", "cor": "blue"},
+    {"video": "videos/2026-12-14_11h_instagram_tiktok.mp4", "titulo": "Ceia de Natal: cebola e tomate dobraram de preço", "area": "bolso", "dado": "2X", "cor": "yellow"},
+    {"video": "videos/2026-12-14_13h_instagram_tiktok.mp4", "titulo": "É falso que Roberto Carlos vai dar dinheiro a fãs", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-14_18h_instagram_tiktok.mp4", "titulo": "Flamengo anuncia Joaquín Papa como técnico", "area": "futebol", "dado": "2 ANOS", "cor": "red"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-14_carrossel",
+ "data": "SEG · 14/12/2026",
+ "items": [
+  {
+   "area": "Futebol",
+   "titulo": "Flamengo tem técnico novo: Joaquín Papa",
+   "big": "2 ANOS",
+   "linhas": [
+    "Uruguaio de 40 anos, no lugar de Leonardo Jardim, que saiu após o título",
+    "Zico aprovou; 1ª decisão: Supercopa x Palmeiras, prevista para 24/01"
+   ],
+   "fonte": "CNN Brasil · ESPN · Lance! · 11 a 13/12",
+   "cor": "red",
+   "icon": "check"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "Ceia de Natal: cebola e tomate dobraram",
+   "big": "+146%",
+   "linhas": [
+    "Cebola subiu 146% e tomate 107% em Curitiba, por menor área plantada",
+    "Pernil sai pela metade do bacalhau: R$ 97 x R$ 197 (ceia para 4, SP)"
+   ],
+   "fonte": "Fecomércio PR · InfoPrice via Gazeta do Povo",
+   "cor": "yellow",
+   "icon": "cart"
+  },
+  {
+   "area": "Segurança",
+   "titulo": "Maioridade penal aos 16 para qualquer crime",
+   "big": "22 A 7",
+   "linhas": [
+    "A PEC passou na comissão especial da Câmara; pena em local separado",
+    "Terça (15), líderes decidem se vai ao plenário: precisa de 308 votos"
+   ],
+   "fonte": "Agência Brasil · O Antagonista · 08 e 14/12",
+   "cor": "blue",
+   "icon": "ballot"
+  }
+ ]
+}
