@@ -860,5 +860,52 @@
    "youtube": 468299240
   },
   "obs": "Sem jogo forte de clube brasileiro em 13-14/12; escolhido o fato novo de 13/12 (despedida do Del Valle + aval do Zico) sobre a contratação. 1ª versão com 97 palavras deu 41,9 s e cenas longas: cortado para 70 palavras (32,7 s). Voz: 'uruguaio' saiu como 'Uruguay' na transcrição — tirado da fala (fica só na tela)."
+ },
+ {
+  "data": "2026-12-14",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 74.3,
+  "assunto": "O dia em 3: Flamengo anuncia o técnico Joaquín Papa, 40 anos, contrato de 2 anos; Zico: 'Tá chegando por méritos' (CNN Brasil, ESPN, Lance!) — futebol primeiro; ceia de Natal: cebola +146% e tomate +107% (Fecomércio PR), pernil R$ 97 x bacalhau R$ 197 para 4 em SP (InfoPrice via Gazeta do Povo); PEC da maioridade penal aos 16 para qualquer crime, 22 a 7 na comissão, Mendonça Filho x Talíria Petrone (Agência Brasil); amanhã: terça (15/12) líderes da Câmara decidem com Hugo Motta se a PEC vai ao plenário (O Antagonista, PNBA, O Imparcial, 14/12); enquete 'Qual desses te afetou mais?' + manda pra quem tá fazendo a lista da ceia",
+  "spec": "specs/2026-12-14_21h.json",
+  "video": "videos/2026-12-14_21h_instagram_tiktok.mp4",
+  "carrossel": {
+   "spec": "specs/2026-12-14_carrossel.json",
+   "imagens": [
+    "videos/carrosseis/2026-12-14_carrossel_slide_1.jpg",
+    "videos/carrosseis/2026-12-14_carrossel_slide_2.jpg",
+    "videos/carrosseis/2026-12-14_carrossel_slide_3.jpg",
+    "videos/carrosseis/2026-12-14_carrossel_slide_4.jpg",
+    "videos/carrosseis/2026-12-14_carrossel_slide_5.jpg"
+   ]
+  },
+  "metricool": {
+   "tiktok": 468610287,
+   "instagram_carrossel": 468610304
+  },
+  "metricool_uuid": {
+   "tiktok": "-4034743127658905136",
+   "instagram_carrossel": "-7435633227705335608"
+  },
+  "agendado": "2026-12-14T21:00:00-03:00",
+  "obs": "1ª versão deu 81,7 s com a fala extra do STF (5x2 termina terça 23h59, 3 a 0 — Migalhas, Agora RN); removida a voice2 do 'O que vem amanhã' (s6b tirado do voz.json) e re-render sem refazer voz: 74,3 s. Versus: nomes quebrados em duas linhas para não ficar sob o X. Voz: 'maioridade penal' às vezes transcrita como 'maioria penal' (caption_fix 'maioria'→'maioridade'). Carrossel: linhas encurtadas para caber em 2 linhas."
+ },
+ {
+  "data": "2026-12-14",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 14/12: maioridade penal aos 16 (06h), ceia de Natal com cebola e tomate em dobro (11h), verdade ou mentira #11 Roberto Carlos (13h), Flamengo anuncia Joaquín Papa (18h)",
+  "duracao": 180.0,
+  "spec": "specs/2026-12-14_edicao.json",
+  "video": "videos/semana/2026-12-14_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 468614449
+  },
+  "metricool_uuid": "-4723913225446471484",
+  "agendado": "2026-12-14T21:30:00-03:00"
  }
 ]
