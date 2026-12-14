@@ -2,6 +2,14 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 14/12/2026 — relatório da semana 2 (07 a 13/12)
+
+Números: TikTok 2.687 views em 26 vídeos (média 103, contra 135 na semana 1), 2 compartilhamentos; Instagram 261 views em 16 Reels, **7 com 0 view** (todos sobre governo, Congresso ou lei, inclusive bolso: salário mínimo, gasolina, 13º); YouTube Shorts 2.935 views até 10/12, Edições do dia com 1–2 views. Seguidores: TikTok 9, Instagram 1, YouTube 598. Melhor vídeo: Palmeiras 2 x 1 Toluca (1.089 views nas 3 redes). Pior: PL 2.720, bancos e políticos (19 no TikTok). Teste do futebol, semana 1: futebol +43% no TikTok, 9 vezes no Instagram, 5,5 vezes no YouTube, mas 0 compartilhamento. Vídeos de mais de 1 minuto (13h e 21h): 86–89 views, contra 113 dos de 30–40 s. Relatório: https://claude.ai/artifact/5nVhyoXgoGwXWForoirqy6
+
+1. **Política abre pelo efeito com data, nunca pela votação.** Primeira frase no molde "sua jornada muda na quarta (16)": o que muda, para quem, quando. "Pode votar hoje", "chega ao Senado" e "Congresso promulga" não servem de gancho. Se o assunto político do dia só tem tramitação, escolha outro com efeito mais próximo para quem assiste. Escala 5x2 (efeito + data) fez 158 no TikTok e 45 no Instagram; os de tramitação fizeram 19 a 59 e 0.
+2. **Futebol: resultado ou jogo com data, e destinatário no fim.** Primeira tela com o nome do clube e o placar ou o horário do jogo. Bastidor (eleição, contrato, diretoria) só quando houver decisão tomada — a eleição do Santos foi o pior de futebol (83 no TikTok, 8 no Instagram). A última fala nomeia quem deve receber o vídeo, sem provocar torcida ("manda pro palmeirense que não viu os pênaltis"): futebol liderou em views, mas teve 0 compartilhamento.
+3. **13h e 21h: os primeiros 30 s são um vídeo completo.** No Verdade ou mentira, boato e resposta até 10 s; a informação extra (como não cair, o caso real, o que diz a lei) vem depois. Prefira boato com marca, benefício ou dinheiro em jogo (Mercado Livre 126 e terras para a China 103, contra café 73 e deepfake do salário 58). No O dia em 3, o assunto mais forte vem primeiro no `recap3` (futebol, quando houver).
+
 ## 07/12/2026 — relatório da semana 1 (02 a 06/12)
 
 Números: TikTok 2.563 views em 19 vídeos (média 135, todos entre 43 e 208), 1 compartilhamento na semana; Instagram 311 views em 13 Reels; seguidores TikTok 5, Instagram 1, YouTube 593. Melhor vídeo: Botafogo e Inter na Série B (397 views somando as 3 redes). Melhor TikTok e único compartilhamento: Bolsa Família em 10/12 (208). Relatório: https://claude.ai/artifact/Vu44Z7tVnj2eRRdp6L8tVs
