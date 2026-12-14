@@ -810,5 +810,22 @@
    "youtube": 467234698
   },
   "agendado": "2026-12-14T06:00:00-03:00"
+ },
+ {
+  "data": "2026-12-14",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/consumidor",
+  "duracao": 36.3,
+  "assunto": "Ceia de Natal: cebola e tomate mais que dobraram de preço (Fecomércio PR/Curitiba: cebola +146,47%, tomate +107,40%; G1 via Agrimídia: +138,85% e +161,30%; FecomercioSP: cebola 'mais do que dobrou'); motivo: menor área plantada — Lucas Dezordi (Fecomércio PR) ao RIC: 'O impacto foi de aumento expressivo nos preços, pois houve redução da área plantada'; bacalhau lidera a alta; azeite, carne de porco e frango caíram (quiz 'qual ficou mais barato?' → azeite); ceia p/ 4 em SP: pernil R$ 97 x bacalhau R$ 197 (InfoPrice via Gazeta do Povo); total da ceia ficou fora (pesquisas divergem: Neogrid -2,2% a FecomercioSP +7,27%); repercussão TV Sim Brasil, RIC, Agrimídia (14/12); foto Fernando Frazão/Agência Brasil (hortifrúti, sem pessoas); fim: manda pra quem tá fazendo a lista da ceia, antes do dia 24",
+  "spec": "specs/2026-12-14_11h.json",
+  "video": "videos/2026-12-14_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 467583426,
+   "youtube": 467583460
+  },
+  "agendado": "2026-12-14T11:00:00-03:00",
+  "obs": "raw.githubusercontent com 'Brasil-em-3' (maiúsculas) deu 404 por alguns minutos após o push; a URL em minúsculas ('brasil-em-3') já servia. caption_fix 'seia'→'ceia'."
  }
 ]
