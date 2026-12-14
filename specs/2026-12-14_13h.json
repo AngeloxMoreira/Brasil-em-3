@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-14_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (13/12/2026) · Metrópoles (20/07/2026) · Estado de Minas (21/07/2026) · Instagram de Roberto Carlos",
+ "keywords": [
+  "Mentira",
+  "inteligência",
+  "julho",
+  "tratamento",
+  "oficial",
+  "verificado",
+  "golpe"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Roberto Carlos vai dar dinheiro pros fãs?",
+   "params": {
+    "lines": [
+     "*Roberto Carlos*",
+     "vai dar *dinheiro*",
+     "pros fãs?"
+    ],
+    "icon": "coin",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Tem vídeo no TikTok com a voz dele prometendo ajudar fã que tá passando aperto. Verdade ou mentira?",
+   "voice2": "Mentira. A voz foi feita com inteligência artificial.",
+   "params": {
+    "claim": "Roberto Carlos vai escolher fãs para ajudar com dinheiro",
+    "who": "vídeo que circula no TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Quem checou foi o Boatos.org, no domingo. E nem é a primeira vez: em julho, o Metrópoles e o Estado de Minas já mostravam outro golpe com a voz dele.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "13/12/2026",
+      "text": "É falso que Roberto Carlos tenha anunciado que vai ajudar financeiramente seus fãs",
+      "cue": "checou"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "20/07/2026",
+      "text": "Roberto Carlos denuncia vídeos falsos que citam cantor para dar golpes",
+      "cue": "Metrópoles"
+     },
+     {
+      "source": "Estado de Minas",
+      "domain": "em.com.br",
+      "date": "21/07/2026",
+      "text": "Roberto Carlos alerta sobre golpe com IA que usa sua imagem e voz",
+      "cue": "Minas"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na época, o próprio Roberto escreveu no Instagram: nunca gravei esse vídeo.",
+   "params": {
+    "name": "Roberto Carlos",
+    "role": "cantor",
+    "initials": "RC",
+    "color": "yellow",
+    "quote": "Nunca gravei esse vídeo, não autorizei o uso da minha imagem ou da minha voz",
+    "source": "no Instagram, 20/07/2026 (sobre o vídeo falso de julho)"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aquele vídeo de julho vendia um tratamento de saúde... com um suposto médico. Ou seja: a voz dele virou isca.",
+   "params": {
+    "title": "O golpe de julho",
+    "big_text": "TRATAMENTO FALSO",
+    "sub_text": "VOZ IMITADA PRA VENDER",
+    "color": "red",
+    "icon": "cross",
+    "icon_color": "red",
+    "cue": "tratamento",
+    "sub_cue": "isca"
+   },
+   "legenda": false
+  },
+  {
+   "type": "icons",
+   "voice": "E esse de agora? Imagens antigas, narração de máquina, muita fé no texto... e no fim, a pergunta: qual é a sua dificuldade?",
+   "params": {
+    "card_text": "COMO FIZERAM O VÍDEO",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Imagens antigas",
+      "color": "white",
+      "cue": "antigas"
+     },
+     {
+      "icon": "alert",
+      "label": "Voz de IA",
+      "color": "red",
+      "cue": "máquina"
+     },
+     {
+      "icon": "heart",
+      "label": "Apelo à fé",
+      "color": "gold",
+      "cue": "fé"
+     },
+     {
+      "icon": "people",
+      "label": "Pede sua história",
+      "color": "yellow",
+      "cue": "dificuldade"
+     }
+    ],
+    "merge_text": "MONTAGEM"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Anúncio de famoso sai no perfil oficial dele, com selo de verificado. E se alguém te chamar no privado em nome dele, pedindo dado ou Pix... é golpe.",
+   "voice2": "Tem fã do Roberto na sua família? Manda esse vídeo pra ela antes do Natal.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "PERFIL OFICIAL",
+    "sub_text": "NO PRIVADO PEDINDO PIX? É GOLPE",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "oficial",
+    "sub_cue": "privado",
+    "text2": [
+     "Tem fã do Roberto",
+     "na família?",
+     "*Manda esse*",
+     "*vídeo pra ela*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Roberto Carlos vai dar dinheiro a fãs? Verdade ou mentira #11",
+  "tiktok": "Roberto Carlos anunciou que vai ajudar fãs com dinheiro? É mentira: o vídeo junta imagens antigas do cantor com uma narração feita por inteligência artificial (Boatos.org, 13/12). Em julho, outro vídeo falso usou a voz dele para vender tratamento de saúde, e ele avisou no Instagram que nunca gravou o vídeo. Anúncio de famoso sai no perfil oficial; pedido de dados ou Pix em nome dele é golpe. Fonte: Boatos.org, Metrópoles, Estado de Minas. #robertocarlos #verdadeoumentira #golpe #fakenews #brasilem3"
+ }
+}
