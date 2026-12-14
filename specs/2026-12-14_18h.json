@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-14_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "CNN Brasil · ESPN · Lance! · Revista Oeste",
+ "keywords": [
+  "Flamengo",
+  "Papa",
+  "Jardim",
+  "tríplice",
+  "Zico",
+  "mérito",
+  "Supercopa",
+  "Palmeiras",
+  "flamenguista",
+  "despediu"
+ ],
+ "caption_fix": {
+  "Joaquim": "Joaquín",
+  "Del Vale": "Del Valle",
+  "del Vale": "Del Valle",
+  "Delvale": "Del Valle",
+  "Jardin": "Jardim",
+  "Zíco": "Zico",
+  "Super Copa": "Supercopa",
+  "supercopa": "Supercopa",
+  "flamingista": "flamenguista",
+  "Flamingista": "flamenguista"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "O Flamengo campeão já tem técnico novo: Joaquín Papa, de quarenta anos.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "FLAMENGO TEM",
+     "*TÉCNICO NOVO*",
+     "URUGUAIO, 40 ANOS"
+    ],
+    "icon": "people",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Ele entra no lugar do Leonardo Jardim, com contrato de dois anos.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "11/12",
+      "text": "Flamengo anuncia Joaquín Papa como substituto de Leonardo Jardim",
+      "cue": "Ele"
+     },
+     {
+      "source": "ESPN",
+      "domain": "espn.com.br",
+      "date": "11/12",
+      "text": "Quem é Joaquín Papa, fã de Bielsa, e como novo técnico do Flamengo gosta de jogar",
+      "cue": "lugar"
+     },
+     {
+      "source": "Lance!",
+      "domain": "lance.com.br",
+      "date": "13/12",
+      "text": "Técnico do Flamengo, Joaquín Papa fala após despedida do Del Valle: 'Novos desafios'",
+      "cue": "contrato"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Ontem se despediu do Del Valle, onde ganhou uma tríplice coroa.",
+   "legenda": false,
+   "params": {
+    "title": "DESPEDIDA DO DEL VALLE",
+    "big_text": "TRÍPLICE COROA",
+    "sub_text": "NO EQUADOR · ÚLTIMO JOGO: DOMINGO (13)",
+    "sub_cue": "tríplice",
+    "color": "yellow",
+    "icon": "globe",
+    "icon_color": "white",
+    "cue": "despediu"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Olha, e o Zico já aprovou: disse que ele chega por mérito.",
+   "legenda": false,
+   "params": {
+    "name": "Zico",
+    "role": "maior ídolo do Flamengo · 13/12",
+    "initials": "Z",
+    "color": "red",
+    "quote": "Tá chegando por méritos, pelo que ele fez lá no Del Valle, né?",
+    "source": "à Coluna do Fla"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Primeira decisão: Supercopa contra o Palmeiras, em janeiro.",
+   "legenda": false,
+   "params": {
+    "title": "PRIMEIRA DECISÃO",
+    "big_text": "24/01",
+    "sub_text": "SUPERCOPA x PALMEIRAS (PREVISTA)",
+    "sub_cue": "Supercopa",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "Primeira"
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "E aí... o Papa vai dar certo? Manda pro flamenguista que ainda não conhece ele.",
+   "legenda": false,
+   "params": {
+    "line1": "O PAPA DÁ CERTO",
+    "line2": "NO FLAMENGO?",
+    "comment_cue": "Manda",
+    "comment_text": "MANDA PRO FLAMENGUISTA",
+    "options": [
+     {
+      "label": "Dá certo",
+      "color": "green"
+     },
+     {
+      "label": "Não dá",
+      "color": "red"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Flamengo tem técnico novo: o uruguaio Joaquín Papa, de 40 anos ⚽\nContrato de dois anos, no lugar de Leonardo Jardim, que decidiu sair depois do título brasileiro (CNN Brasil, ESPN). Papa ganhou uma tríplice coroa inédita no Independiente del Valle, fez o último jogo lá neste domingo (13) e já ganhou o aval do Zico: \"Tá chegando por méritos\" (Lance!).\nPrimeira decisão: Supercopa contra o Palmeiras, prevista para 24 de janeiro.\nO Papa dá certo no Flamengo?\nFonte: CNN Brasil, ESPN, Lance!, Revista Oeste.\n#brasilem3 #noticias #flamengo #futebol #joaquinpapa",
+  "instagram_first_comment": "O Papa dá certo no Flamengo? Dá certo ou não dá? ⚽",
+  "tiktok_title": "Flamengo: quem é Joaquín Papa, o técnico novo",
+  "tiktok": "Flamengo anunciou o uruguaio Joaquín Papa, 40 anos, com contrato de dois anos, no lugar de Leonardo Jardim. Ele se despediu do Del Valle no domingo (13) e o Zico aprovou. Estreia prevista na Supercopa contra o Palmeiras, em 24/01. Fonte: CNN Brasil, ESPN, Lance!. #brasilem3 #flamengo #futebol #joaquinpapa",
+  "youtube_title": "Flamengo tem técnico novo: quem é Joaquín Papa #shorts",
+  "youtube_desc": "O Flamengo, campeão brasileiro de 2026, anunciou na sexta (11/12) o uruguaio Joaquín Papa, de 40 anos, como novo técnico, com contrato de dois anos. Ele substitui o português Leonardo Jardim, que decidiu não continuar no clube após o fim da temporada (CNN Brasil, ESPN). Papa vem do Independiente del Valle, do Equador, onde conquistou uma tríplice coroa inédita em 2026 (ESPN); o Del Valle enfrentou o Flamengo nas quartas de final da Libertadores deste ano. Neste domingo (13/12) ele fez o último jogo pelo clube equatoriano, empate por 1 a 1 com o Barcelona de Guayaquil, e disse: \"Saímos com o coração cheio\" (Lance!). No mesmo dia, Zico aprovou a escolha: \"Tá chegando por méritos, pelo que ele fez lá no Del Valle, né?\" (à Coluna do Fla, via Lance!). A primeira decisão deve ser a Supercopa do Brasil contra o Palmeiras, prevista para 24 de janeiro de 2027 (Revista Oeste, Correio da Manhã).\n\nFontes: CNN Brasil (11/12), ESPN (11/12), Lance! (13/12), Revista Oeste (06/12), Correio da Manhã (07/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #flamengo #futebol #shorts",
+  "youtube_tags": [
+   "flamengo",
+   "joaquín papa",
+   "técnico do flamengo",
+   "novo técnico flamengo",
+   "zico",
+   "supercopa",
+   "leonardo jardim",
+   "brasil em 3"
+  ]
+ }
+}
