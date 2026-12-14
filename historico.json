@@ -794,5 +794,21 @@
   "metricool": {
    "youtube": 466853983
   }
+ },
+ {
+  "data": "2026-12-14",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política/segurança",
+  "duracao": 39.5,
+  "assunto": "PEC da maioridade penal (PEC 32/2015): reduz de 18 para 16 anos para qualquer crime, com pena em estabelecimento separado; aprovada na comissão especial por 22 a 7 (08/12, relator Mendonça Filho, PL-PE); Hugo Motta decide terça (15/12) com líderes se leva ao plenário; precisa de 308 dos 513 deputados em dois turnos e 49 senadores. Falas: Mendonça Filho '…Sintoniza com as melhores práticas do mundo.' x Talíria Petrone (PSOL-RJ) 'Dar um passo atrás nesse estatuto é muito grave.' (Agência Brasil); repercussão Agência Brasil, Gazeta do Povo, O Tempo",
+  "spec": "specs/2026-12-14_06h.json",
+  "video": "videos/2026-12-14_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 467234664,
+   "youtube": 467234698
+  },
+  "agendado": "2026-12-14T06:00:00-03:00"
  }
 ]
