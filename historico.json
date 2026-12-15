@@ -923,5 +923,26 @@
    "youtube": 468994564
   },
   "agendado": "2026-12-15T06:00:00-03:00"
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/previdência",
+  "duracao": 37.9,
+  "assunto": "INSS de dezembro: só os finais 1 e 2 recebem antes do Natal — até um salário mínimo (R$ 1.621): final 1 em 22/12, final 2 em 23/12, finais 3-5 de 28 a 30/12, finais 6-0 de 4 a 8/01; acima do piso, de 4 a 8/01; o final que vale é o último número antes do traço (cartão ou app Meu INSS). Datas iguais em Mix Vale (15/12), BnT Online (14/12), O Antagonista (14/12), Aratu On, aRede, IstoÉ, Correio do Estado, GMC Online; repercussão Mix Vale, BnT Online, O Antagonista; foto Marcello Casal/Agência Brasil (cédulas, sem pessoas); interativo 'qual o final do seu?'; fim: manda pro aposentado da família que conta com isso pra ceia",
+  "spec": "specs/2026-12-15_11h.json",
+  "video": "videos/2026-12-15_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 469361859,
+   "youtube": 469361889
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-1696503326880349319",
+   "youtube": "897121647433698360"
+  },
+  "agendado": "2026-12-15T11:00:00-03:00",
+  "obs": "Sem cena quote: nenhuma das ~12 matérias lidas tinha fala real entre aspas (INSS, ministério ou aposentado), e a página do calendário no gov.br não pôde ser aberta pela ferramenta de leitura. fotos.py recusava o crédito 'Marcello Casal/Agencia Brasil' (sem acento): passou a comparar sem acento. 1ª versão com 102 palavras deu 40,2 s e 3 cenas longas: dividida em 6 cenas com 85 palavras (37,9 s). Voz: 'sai' transcrito como 'site', 'INSS' como 'ENSS', 'ceia' como 'seia' (caption_fix). Cues de cards com número: a transcrição escreve por extenso ('vinte e três'), use palavras ('final', 'três', 'oito')."
  }
 ]
