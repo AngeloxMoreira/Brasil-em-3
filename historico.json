@@ -944,5 +944,22 @@
   },
   "agendado": "2026-12-15T11:00:00-03:00",
   "obs": "Sem cena quote: nenhuma das ~12 matérias lidas tinha fala real entre aspas (INSS, ministério ou aposentado), e a página do calendário no gov.br não pôde ser aberta pela ferramenta de leitura. fotos.py recusava o crédito 'Marcello Casal/Agencia Brasil' (sem acento): passou a comparar sem acento. 1ª versão com 102 palavras deu 40,2 s e 3 cenas longas: dividida em 6 cenas com 85 palavras (37,9 s). Voz: 'sai' transcrito como 'site', 'INSS' como 'ENSS', 'ceia' como 'seia' (caption_fix). Cues de cards com número: a transcrição escreve por extenso ('vinte e três'), use palavras ('final', 'três', 'oito')."
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 73.2,
+  "area": "clima/checagem",
+  "assunto": "Verdade ou mentira #12: é falso que Pernambuco foi devastado por tornado e temporal no domingo 13/12 (vídeo de 8 min 55 s no YouTube, com tarjas de Itacuruba, São José da Coroa Grande e Triunfo); as cenas são de um tornado em Dover (Delaware, EUA, 20/08/2026, EF-1) e de furacão na Flórida (Boatos.org e Francês News, 14/12); domingo real: previsão da Apac de calor, até 33°C no Recife e 38°C no Sertão, estações do Inmet/Cemaden sem acumulado acima de 20 mm; não é a primeira vez: Lupa (14/11) tornado falso em Chapecó, Boatos.org (12/12) megafuracão no Sudeste; dica: desastre de verdade aparece no alerta da Defesa Civil e no jornal local; fim: manda pra quem tem parente em Pernambuco; sem foto",
+  "spec": "specs/2026-12-15_13h.json",
+  "video": "videos/2026-12-15_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 469631714
+  },
+  "metricool_uuid": "446494767501823735",
+  "agendado": "2026-12-15T13:00:00-03:00",
+  "obs": "Poucas checagens novas em 13–15/12 (Aos Fatos sem nada após 11/12; Lupa e g1 sem itens achados). Nenhuma checagem trazia fala entre aspas de Apac/Inmet: a cena quote usa a conclusão literal do Boatos.org. Matéria do Diario de Pernambuco não abriu na ferramenta de leitura. Sem foto da Agência Brasil. 1ª versão com 185 palavras foi cortada para 169 antes de gerar a voz (73,2 s). Pronúncia nova no textnorm: Inmet→inméti, Apac→apáqui. Voz: 'Itacuruba' transcrito 'Tacoluba', 'Sertão' como 'Seftão', 'Chapecó' como 'chapécoa', 'sua cidade' como 'Sociedade' (caption_fix)."
  }
 ]
