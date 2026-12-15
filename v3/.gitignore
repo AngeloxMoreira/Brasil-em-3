@@ -1,0 +1,7 @@
+producao/*/*/video.mp4
+producao/*/*/mudo.mp4
+producao/*/*/efeitos.wav
+producao/*/*/narracao_tratada.wav
+__pycache__/
+*.pyc
+producao/*/*/narracao.wav
