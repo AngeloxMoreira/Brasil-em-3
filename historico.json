@@ -907,5 +907,23 @@
   },
   "metricool_uuid": "-4723913225446471484",
   "agendado": "2026-12-14T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política/trabalho",
+  "duracao": 39.0,
+  "assunto": "Escala 5x2: STF tem 4 a 0 (Dino, Moraes, Cármen Lúcia, Gilmar) para manter o início da 1ª etapa nesta quarta (16/12) — 44h→42h, duas folgas, sem corte de salário; faltam 2 votos para maioria, plenário virtual termina 23h59 de 15/12. CNI/CNC pedem adiar para out/2027 (Tadros: 'previsibilidade e bom senso para manter as portas abertas'); Dino: não admite adiar pela via jurisdicional o que teve amplo debate legislativo (Metrópoles, O Tempo, Gazeta do Povo, Correio)",
+  "metricool_ids": {
+   "instagram_tiktok": 468994551,
+   "youtube": 468994564
+  },
+  "spec": "specs/2026-12-15_06h.json",
+  "videos": [
+   "videos/2026-12-15_06h_instagram_tiktok.mp4",
+   "videos/2026-12-15_06h_youtube.mp4"
+  ]
  }
 ]
