@@ -27,7 +27,8 @@ def main(url, nome):
     page = get(url)
     m = re.search(r'<figcaption class="credito-foto[^"]*">\s*(.*?)</figcaption>', page, re.S)
     credit = html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip(" ©.\n") if m else ""
-    if not credit or "agência brasil" not in credit.lower() or PROIBIDO.search(credit):
+    plain = credit.lower().replace("ê", "e")
+    if not credit or "agencia brasil" not in plain or PROIBIDO.search(credit):
         raise SystemExit(f"RECUSADA: crédito '{credit or 'não encontrado'}' não é da Agência Brasil")
     og = re.search(r'og:image" content="([^"]+)"', page)
     if not og:

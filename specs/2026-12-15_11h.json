@@ -1,0 +1,161 @@
+{
+ "id": "2026-12-15_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Calendário do INSS · Mix Vale, BnT Online, O Antagonista, Aratu On",
+ "keywords": [
+  "INSS",
+  "Natal",
+  "22",
+  "23",
+  "janeiro",
+  "1.621",
+  "traço",
+  "ceia"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "INSS de dezembro: só os finais 1 e 2 recebem antes do Natal.",
+   "params": {
+    "lines": [
+     "INSS de dezembro:",
+     "só *finais 1 e 2*",
+     "antes do *Natal*"
+    ],
+    "icon": "clock",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... tá em todo canto. O primeiro depósito sai terça, dia 22.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Mix Vale",
+      "domain": "mixvale.com.br",
+      "date": "15/12",
+      "text": "INSS libera pagamento de dezembro de 2026 a partir do dia 22",
+      "cue": "Olha"
+     },
+     {
+      "source": "BnT Online",
+      "domain": "bntonline.com.br",
+      "date": "14/12",
+      "text": "INSS: veja quais aposentados recebem antes do Natal",
+      "cue": "canto"
+     },
+     {
+      "source": "O Antagonista",
+      "domain": "oantagonista.com.br",
+      "date": "14/12",
+      "text": "INSS confirma que só dois grupos de aposentados recebem o benefício de dezembro…",
+      "cue": "depósito"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Final 1 no dia 22, final 2 no 23... do 3 ao 5, de 28 a 30.",
+   "params": {
+    "title": "ATÉ 1 SALÁRIO MÍNIMO",
+    "cards": [
+     {
+      "big": "22/12",
+      "small": "FINAL 1",
+      "color": "green",
+      "cue": "final"
+     },
+     {
+      "big": "23/12",
+      "small": "FINAL 2",
+      "color": "green",
+      "cue": "três"
+     },
+     {
+      "big": "28 A 30/12",
+      "small": "FINAIS 3 A 5",
+      "color": "yellow",
+      "cue": "oito"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Do 6 ao 0... só em janeiro. Quem ganha mais que um mínimo, também.",
+   "params": {
+    "src": "assets/fotos/inss_calendario.jpg",
+    "credit": "Marcello Casal/Agência Brasil",
+    "text": "Só em janeiro: dia 4 a 8",
+    "cue": "janeiro"
+   },
+   "legenda": false
+  },
+  {
+   "type": "icons",
+   "voice": "Qual o final do seu? É o último número antes do traço, no cartão ou no Meu INSS.",
+   "params": {
+    "card_text": "ÚLTIMO NÚMERO ANTES DO TRAÇO",
+    "items": [
+     {
+      "icon": "book",
+      "label": "Cartão",
+      "color": "yellow",
+      "cue": "cartão"
+     },
+     {
+      "icon": "check",
+      "label": "App Meu INSS",
+      "color": "green",
+      "cue": "Meu"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Manda pro aposentado da família que conta com isso pra ceia.",
+   "params": {
+    "title": "Aposentado na família?",
+    "big_text": "MANDA",
+    "sub_text": "ANTES DA CEIA",
+    "color": "yellow",
+    "icon": "heart",
+    "icon_color": "white",
+    "cue": "Manda",
+    "sub_cue": "ceia"
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "INSS de dezembro: só os finais 1 e 2 recebem antes do Natal.\nPra quem ganha até um salário mínimo (R$ 1.621), o benefício de dezembro cai assim: final 1 em 22/12, final 2 em 23/12, finais 3, 4 e 5 de 28 a 30/12 e finais 6 a 0 de 4 a 8 de janeiro. Quem ganha acima do piso recebe de 4 a 8 de janeiro. O final que vale é o último número antes do traço no cartão do benefício (também aparece no app Meu INSS, em \"extrato de pagamento\").\nO seu cai antes ou depois do Natal?\nFonte: calendário do INSS 2026; Mix Vale, BnT Online, O Antagonista, Aratu On\n#brasilem3 #noticias #inss #aposentados #aposentadoria #natal",
+  "tiktok_title": "INSS de dezembro: só finais 1 e 2 recebem antes do Natal",
+  "tiktok": "INSS dezembro 2026: quem ganha um salário mínimo com final 1 recebe dia 22 e final 2 dia 23; os demais só depois do Natal, e quem ganha acima do piso, de 4 a 8 de janeiro. Fonte: calendário do INSS. #brasilem3 #noticias #inss #aposentados #natal",
+  "youtube_title": "INSS de dezembro: só finais 1 e 2 recebem antes do Natal #shorts",
+  "youtube_desc": "INSS de dezembro de 2026: só os aposentados e pensionistas com cartão de final 1 e 2 recebem antes do Natal.\nAté um salário mínimo (R$ 1.621): final 1 em 22/12; final 2 em 23/12; final 3 em 28/12; final 4 em 29/12; final 5 em 30/12; final 6 em 04/01; final 7 em 05/01; final 8 em 06/01; final 9 em 07/01; final 0 em 08/01.\nAcima de um salário mínimo: finais 1 e 6 em 04/01; 2 e 7 em 05/01; 3 e 8 em 06/01; 4 e 9 em 07/01; 5 e 0 em 08/01.\nO final que vale é o último número antes do traço no cartão do benefício, sem o dígito depois do hífen. Dá para conferir no app ou site Meu INSS (\"extrato de pagamento\") ou pelo telefone 135.\nFontes: calendário de pagamentos do INSS 2026; Mix Vale (15/12), BnT Online (14/12), O Antagonista (14/12), Aratu On (03/12), aRede (30/11), IstoÉ (29/11).\nFoto: Marcello Casal/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #inss #aposentados #shorts",
+  "youtube_tags": [
+   "INSS",
+   "calendário INSS dezembro 2026",
+   "aposentados",
+   "pagamento INSS Natal",
+   "aposentadoria",
+   "notícias"
+  ],
+  "first_comment": "O final do seu cartão cai antes ou depois do Natal? Conta aqui 👇"
+ },
+ "caption_fix": {
+  "site": "sai",
+  "ENSS": "INSS",
+  "seia": "ceia",
+  "está": "tá"
+ }
+}
