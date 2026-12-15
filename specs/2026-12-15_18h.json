@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-15_18h",
+ "formato": "entenda",
+ "assunto": 3,
+ "fonte": "CNN Brasil · Lance! · Terra · Super Rádio Tupi",
+ "keywords": [
+  "Grêmio",
+  "Inter",
+  "Renato",
+  "Portaluppi",
+  "Jair",
+  "Ventura",
+  "Libertadores",
+  "Série",
+  "quinta",
+  "gremista",
+  "colorado",
+  "luta"
+ ],
+ "caption_fix": {
+  "Grémio": "Grêmio",
+  "grêmio": "Grêmio",
+  "Portalupe": "Portaluppi",
+  "Portalupi": "Portaluppi",
+  "Porta Lupe": "Portaluppi",
+  "Porta Lupi": "Portaluppi",
+  "Jaír": "Jair",
+  "Jaire": "Jair",
+  "Gremista": "gremista",
+  "Colorado": "colorado",
+  "ENT": "Inter",
+  "Docedor": "torcedor",
+  "Postaluppi": "Portaluppi"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Grêmio e Inter fecharam hoje o técnico de 2027.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "GRÊMIO E INTER",
+     "*TÉCNICO DE 2027*",
+     "DEFINIDO HOJE"
+    ],
+    "icon": "people",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O Renato Portaluppi fica no Grêmio até 2027. E o Inter contratou o Jair Ventura.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "15/12",
+      "text": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
+      "cue": "Renato"
+     },
+     {
+      "source": "Lance!",
+      "domain": "lance.com.br",
+      "date": "15/12",
+      "text": "Grêmio anuncia renovação de Renato Portaluppi para 2027; veja vídeo",
+      "cue": "Grêmio"
+     },
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "15/12",
+      "text": "Inter anuncia oficialmente a contratação de Jair Ventura",
+      "cue": "Inter"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Renato gravou um recado: não vai faltar luta, tá?",
+   "legenda": false,
+   "params": {
+    "name": "Renato Portaluppi",
+    "role": "técnico do Grêmio · 15/12",
+    "initials": "RP",
+    "color": "blue",
+    "quote": "Não vai faltar entrega, não vai faltar disposição, não vai faltar luta",
+    "source": "em vídeo do clube"
+   }
+  },
+  {
+   "type": "versus",
+   "voice": "Aí que tá: o Grêmio vai pra Libertadores. O Inter, pra Série B.",
+   "params": {
+    "header": "O CAMINHO EM 2027",
+    "vs_text": "X",
+    "left": {
+     "label": "GRÊMIO",
+     "lines": [
+      "SÉRIE A",
+      "LIBERTADORES"
+     ],
+     "color": "blue",
+     "icon": "check",
+     "cue": "Grêmio"
+    },
+    "right": {
+     "label": "INTER",
+     "lines": [
+      "SÉRIE B",
+      "MISSÃO: VOLTAR"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "Inter"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o elenco do Inter já se apresenta nesta quinta.",
+   "legenda": false,
+   "params": {
+    "title": "JAIR VENTURA, 47 ANOS",
+    "big_text": "QUINTA (17)",
+    "sub_text": "ELENCO DO INTER SE APRESENTA",
+    "sub_cue": "apresenta",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "elenco"
+   }
+  },
+  {
+   "type": "poll",
+   "voice": "Quem se dá melhor? Manda pro gremista e pro colorado da família.",
+   "legenda": false,
+   "params": {
+    "line1": "QUEM SE DÁ MELHOR",
+    "line2": "EM 2027?",
+    "comment_cue": "Manda",
+    "comment_text": "MANDA PRO GREMISTA E PRO COLORADO",
+    "options": [
+     {
+      "label": "Renato",
+      "color": "blue"
+     },
+     {
+      "label": "Jair Ventura",
+      "color": "red"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Às nove tem o resumo do dia.",
+ "cta_yt": "Esse foi o Brasil em três. Às nove tem o resumo do dia.",
+ "post": {
+  "instagram": "Grêmio e Inter definem o técnico de 2027 no mesmo dia ⚽\nO Grêmio renovou com Renato Portaluppi até o fim de 2027 (CNN Brasil, Lance!) e o Inter anunciou Jair Ventura, de 47 anos, com contrato até o fim de 2027 (Terra). Renato, em vídeo do clube: \"Não vai faltar entrega, não vai faltar disposição, não vai faltar luta\".\nO caminho é bem diferente: o Grêmio escapou da queda e vai pra Libertadores; o Inter joga a Série B. O elenco colorado se apresenta nesta quinta (17).\nQuem se dá melhor em 2027?\nFonte: CNN Brasil, Lance!, Terra, Super Rádio Tupi.\n#brasilem3 #noticias #gremio #inter #futebol",
+  "instagram_first_comment": "Quem se dá melhor em 2027: Renato no Grêmio ou Jair Ventura no Inter? ⚽",
+  "tiktok_title": "Grêmio e Inter: técnico de 2027 definido",
+  "tiktok": "Grêmio renova com Renato Portaluppi até o fim de 2027; Inter anuncia Jair Ventura, 47 anos, para a Série B. Grêmio vai pra Libertadores. Elenco do Inter se apresenta na quinta (17). Fonte: CNN Brasil, Lance!, Terra. #brasilem3 #gremio #inter #futebol",
+  "youtube_title": "Grêmio e Inter definem técnico de 2027: Renato fica, Jair Ventura chega #shorts",
+  "youtube_desc": "Grêmio e Inter anunciaram nesta terça-feira (15/12) quem comanda os times em 2027. O Grêmio renovou o contrato do técnico Renato Portaluppi até o fim da temporada de 2027 (CNN Brasil, Lance!). Renato, que chegou em setembro com o time ameaçado de rebaixamento, ajudou o clube a se manter na Série A; com o vice da Copa do Brasil, o Grêmio garantiu vaga na Libertadores de 2027 (Super Rádio Tupi). No vídeo de anúncio, ele disse: \"Não vai faltar entrega, não vai faltar disposição, não vai faltar luta\". O clube lembrou que Renato é o treinador que mais vezes comandou o Grêmio: 558 jogos e 10 títulos. Na mesma tarde, o Inter, que vai disputar a Série B em 2027, anunciou Jair Ventura, de 47 anos, com contrato até o fim de 2027 (Terra, Zona Mista). O elenco colorado se reapresenta na quinta-feira (17/12).\n\nFontes: CNN Brasil (15/12), Lance! (15/12), Terra (15/12), Super Rádio Tupi (15/12), Zona Mista (15/12), Grupo A Hora (15/12).\n\nEdição completa do dia no canal, às 21h30.\n\n#brasilem3 #gremio #inter #futebol #shorts",
+  "youtube_tags": [
+   "grêmio",
+   "inter",
+   "internacional",
+   "renato portaluppi",
+   "renato gaúcho",
+   "jair ventura",
+   "técnico 2027",
+   "brasil em 3"
+  ]
+ }
+}
