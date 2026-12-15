@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-15_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (14/12/2026) · Francês News (14/12/2026) · Lupa (14/11/2026) · Boatos.org (12/12/2026)",
+ "keywords": [
+  "Mentira",
+  "Pernambuco",
+  "Dover",
+  "Flórida",
+  "calor",
+  "Lupa",
+  "megafuracão",
+  "Defesa"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Seftão": "Sertão",
+  "chapécoa": "Chapecó",
+  "IMET": "Inmet",
+  "Tacoluba": "Itacuruba",
+  "dover": "Dover",
+  "lupa": "Lupa",
+  "Sociedade": "sua cidade"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Tornado devastou Pernambuco no domingo?",
+   "params": {
+    "lines": [
+     "*Tornado*",
+     "devastou *Pernambuco*",
+     "no domingo?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Tem vídeo no YouTube com cidade do Sertão e do litoral destruída, data de domingo na tela. Verdade ou mentira?",
+   "voice2": "Mentira. As imagens são de outros países.",
+   "params": {
+    "claim": "Pernambuco foi devastado por tornados e temporais em 13/12/26",
+    "who": "vídeo que circula no YouTube e no Facebook",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Quem checou foi o Boatos.org, nesta segunda. O Francês News também derrubou o vídeo.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "14/12/2026",
+      "text": "Vídeo que afirma que Pernambuco foi devastado por tornado… utiliza imagens de outros países",
+      "cue": "checou"
+     },
+     {
+      "source": "Francês News",
+      "domain": "francesnews.com.br",
+      "date": "14/12/2026",
+      "text": "É falso que Pernambuco tenha sido devastado por tornados e temporais em dezembro de 2026",
+      "cue": "Francês"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "A conclusão da checagem foi direta: não teve tornado, nem temporal.",
+   "params": {
+    "name": "Boatos.org",
+    "role": "site de checagem · 14/12/2026",
+    "initials": "BO",
+    "color": "yellow",
+    "quote": "Não. Pernambuco não foi devastado por tornado ou temporal em 13 de dezembro de 2026.",
+    "source": "na checagem do vídeo"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "A cena de Itacuruba? É um tornado em Dover, nos Estados Unidos, filmado em agosto. E o telhado voando... é de furacão na Flórida.",
+   "params": {
+    "header": "DE ONDE SÃO AS CENAS",
+    "left": {
+     "label": "No vídeo",
+     "lines": [
+      "Itacuruba (PE)",
+      "São José da",
+      "Coroa Grande (PE)"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "Itacuruba"
+    },
+    "right": {
+     "label": "Na real",
+     "lines": [
+      "Dover (EUA)",
+      "agosto de 2026",
+      "+ Flórida (EUA)"
+     ],
+     "color": "green",
+     "icon": "globe",
+     "cue": "Dover"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "E o domingo de verdade? Calor. A Apac previa 33 graus no Recife, 38 no Sertão... e o Inmet não registrou nem 20 milímetros de chuva.",
+   "params": {
+    "title": "O DOMINGO DE VERDADE",
+    "cards": [
+     {
+      "big": "33°C",
+      "small": "máxima no Recife",
+      "color": "yellow",
+      "cue": "Recife"
+     },
+     {
+      "big": "38°C",
+      "small": "no Sertão",
+      "color": "red",
+      "cue": "Sertão"
+     },
+     {
+      "big": "< 20 mm",
+      "small": "de chuva",
+      "color": "blue",
+      "cue": "milímetros"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Detalhe: não é a primeira vez. Em novembro, a Lupa desmentiu um tornado em Chapecó. No sábado, foi um tal megafuracão no Sudeste.",
+   "params": {
+    "header": "Não é a primeira vez",
+    "items": [
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "14/11/2026",
+      "text": "Vídeo de tornado foi gravado em 2024 nos EUA, não em Chapecó",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "12/12/2026",
+      "text": "É falso que um megafuracão de categoria 5 vá atingir São Paulo, Rio…",
+      "cue": "megafuracão"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desastre de verdade aparece no alerta da Defesa Civil e no jornal da sua cidade. Só o vídeo diz? Desconfia.",
+   "voice2": "Tem parente em Pernambuco? Manda esse vídeo antes do falso chegar no grupo da família.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "DEFESA CIVIL",
+    "sub_text": "SÓ O VÍDEO DIZ? DESCONFIA",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "Defesa",
+    "sub_cue": "desconfia",
+    "text2": [
+     "Tem parente",
+     "em Pernambuco?",
+     "*Manda esse*",
+     "*vídeo pra ele*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Tornado em Pernambuco? Verdade ou mentira #12",
+  "tiktok": "Tornado devastou Pernambuco no domingo (13/12)? É mentira: o vídeo usa imagens de um tornado em Dover (EUA), de agosto, e de um furacão na Flórida (Boatos.org e Francês News, 14/12). No domingo, a previsão da Apac era de calor, até 33°C no Recife e 38°C no Sertão, e as estações do Inmet não registraram nem 20 mm de chuva. Desastre de verdade aparece no alerta da Defesa Civil. Fonte: Boatos.org, Francês News, Lupa. #pernambuco #tornado #verdadeoumentira #fakenews #brasilem3"
+ }
+}
