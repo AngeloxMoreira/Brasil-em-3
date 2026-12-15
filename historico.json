@@ -961,5 +961,26 @@
   "metricool_uuid": "446494767501823735",
   "agendado": "2026-12-15T13:00:00-03:00",
   "obs": "Poucas checagens novas em 13–15/12 (Aos Fatos sem nada após 11/12; Lupa e g1 sem itens achados). Nenhuma checagem trazia fala entre aspas de Apac/Inmet: a cena quote usa a conclusão literal do Boatos.org. Matéria do Diario de Pernambuco não abriu na ferramenta de leitura. Sem foto da Agência Brasil. 1ª versão com 185 palavras foi cortada para 169 antes de gerar a voz (73,2 s). Pronúncia nova no textnorm: Inmet→inméti, Apac→apáqui. Voz: 'Itacuruba' transcrito 'Tacoluba', 'Sertão' como 'Seftão', 'Chapecó' como 'chapécoa', 'sua cidade' como 'Sociedade' (caption_fix)."
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "entenda",
+  "area": "futebol",
+  "duracao": 32.7,
+  "assunto": "Grêmio e Inter definem o técnico de 2027 no mesmo dia (15/12): Grêmio renova com Renato Portaluppi até o fim de 2027 (CNN Brasil, Lance!, Super Rádio Tupi); Inter, rebaixado para a Série B, anuncia Jair Ventura, 47 anos, contrato até o fim de 2027 (Terra, Zona Mista, post do Inter); Renato em vídeo do clube: 'Não vai faltar entrega, não vai faltar disposição, não vai faltar luta' (Lance!, Tupi); virada: Grêmio escapou da queda e tem Libertadores (vice da Copa do Brasil) x Inter na Série B; elenco do Inter se apresenta quinta (17/12); repercussão CNN Brasil, Lance!, Terra; sem foto; enquete 'Quem se dá melhor em 2027?' Renato x Jair + 'manda pro gremista e pro colorado da família'",
+  "spec": "specs/2026-12-15_18h.json",
+  "video": "videos/2026-12-15_18h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 470015014,
+   "youtube": 470015056
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "1339912029739172400",
+   "youtube": "-3243411399343714370"
+  },
+  "agendado": "2026-12-15T18:00:00-03:00",
+  "obs": "Sem jogo de clube brasileiro nas últimas 24 h (final do Intercontinental PSG x Mamelodi é quarta 16/12, sem brasileiro; Neymar 2027 ainda sem anúncio oficial e com fontes divergentes — ficou fora). Nº de passagens de Renato diverge (CNN 6ª, Tupi/clube 5) — fora do vídeo; local da reapresentação do Inter diverge (Beira-Rio x CT Parque Gigante) — só a data. Nenhuma foto da Agência Brasil de estádio gaúcho com crédito próprio (todas de clubes). 1ª versão com ~104 palavras deu 41,7 s: cortada para ~80 (32,7 s); s2 e s4 regeneradas sozinhas (voice.gen_lines) e re-render. Pronúncia nova no textnorm: Jair→Jaír. Voz: 'Inter' às vezes transcrito 'ENT', 'Portaluppi' como 'Postaluppi', 'torcedor' como 'Docedor' (caption_fix). versus: linha 'ESCAPOU DA QUEDA' invadia o X — use até ~12 caracteres por linha."
  }
 ]
