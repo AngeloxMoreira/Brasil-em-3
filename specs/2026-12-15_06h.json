@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-15_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Metrópoles · O Tempo · Gazeta do Povo (14/12) · Correio (04/11)",
+ "keywords": [
+  "Amanhã",
+  "5x2",
+  "4",
+  "dois",
+  "hoje",
+  "42",
+  "folgas",
+  "salário",
+  "2027",
+  "previsibilidade",
+  "adiar",
+  "comércio"
+ ],
+ "caption_fix": {
+  "5 por 2": "5x2",
+  "cinco por dois": "5x2",
+  "6 por 1": "6x1",
+  "seis por um": "6x1"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Escala 5x2 começa amanhã... e no STF já tá 4 a 0.",
+   "params": {
+    "lines": [
+     "*Amanhã*:",
+     "escala *5x2*",
+     "STF tem *4 a 0*"
+    ],
+    "icon": "clock",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Faltam dois votos pra maioria... e a votação fecha hoje à noite.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "O Tempo",
+      "domain": "otempo.com.br",
+      "date": "14/12",
+      "text": "…STF tem placar de 3x0 para transição da escala 5x2 começar na quarta",
+      "cue": "Faltam"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "14/12",
+      "text": "Com voto de Gilmar, STF tem 4 a 0 para manter início da 5x2…",
+      "cue": "maioria"
+     },
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "14/12",
+      "text": "Escala 5x2: STF tem 4 votos contra adiamento; acompanhe o placar",
+      "cue": "votação"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Quem trabalha ganha duas folgas, mesmo salário. Empresas queriam adiar pra 2027.",
+   "params": {
+    "header": "Quem ganha e quem perde",
+    "left": {
+     "label": "Trabalhador",
+     "lines": [
+      "2 folgas",
+      "44h → 42h",
+      "mesmo salário"
+     ],
+     "cue": "trabalha"
+    },
+    "right": {
+     "label": "Empresas",
+     "lines": [
+      "nova escala",
+      "pediam adiar",
+      "até out/2027"
+     ],
+     "cue": "Empresas"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "O presidente da CNC pede previsibilidade pras empresas.",
+   "params": {
+    "name": "José Roberto Tadros",
+    "role": "presidente da CNC (comércio)",
+    "initials": "JT",
+    "color": "yellow",
+    "quote": "O setor produtivo precisa de previsibilidade e bom senso para manter as portas abertas…",
+    "source": "via Correio · 04/11"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "quote",
+   "voice": "O relator, Flávio Dino, diz que não dá pra adiar pela Justiça.",
+   "params": {
+    "name": "Flávio Dino",
+    "role": "ministro do STF, relator, no voto",
+    "initials": "FD",
+    "color": "blue",
+    "quote": "Não reputo admissível que, após amplo debate legislativo, se pretenda, pela via jurisdicional, postergar…",
+    "source": "via O Tempo · 14/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Se nada mudar, vale amanhã. Começar já ou esperar?",
+   "voice2": "Tem colega que trabalha sábado? Manda pra ele hoje.",
+   "params": {
+    "title": "Se o STF mantiver",
+    "big_text": "2 FOLGAS",
+    "sub_text": "A PARTIR DE AMANHÃ, 16/12",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "amanhã",
+    "sub_cue": "esperar",
+    "text2": [
+     "Colega trabalha",
+     "no sábado?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. O resultado sai hoje à noite.",
+ "cta_yt": "Esse foi o Brasil em três. O resultado sai hoje à noite.",
+ "post": {
+  "instagram": "Amanhã (16/12) sua jornada pode cair de 44 para 42 horas, com duas folgas por semana e sem corte de salário.\nNo STF, o placar está 4 a 0 para manter o início da escala 5x2 nesta quarta (Dino, Moraes, Cármen Lúcia e Gilmar Mendes). Faltam dois votos para a maioria; a votação no plenário virtual termina hoje, às 23h59.\nCNI e CNC pedem adiamento para outubro de 2027. O presidente da CNC, José Roberto Tadros, diz que o setor precisa de previsibilidade; o relator, Flávio Dino, votou para manter a data.\nVocê é a favor de começar já ou de esperar?\nFonte: Metrópoles, O Tempo, Gazeta do Povo, Correio\n#brasilem3 #noticias #escala5x2 #trabalho #folga",
+  "instagram_first_comment": "Na sua empresa já avisaram como vai ficar a escala a partir de amanhã?",
+  "tiktok_title": "Escala 5x2 começa amanhã? STF tem 4 a 0",
+  "tiktok": "Escala 5x2: o STF tem 4 votos a 0 para manter o início nesta quarta (16/12), com 42 horas e duas folgas por semana, sem corte de salário. A votação termina hoje às 23h59; CNI e CNC pedem adiar para outubro de 2027. Fonte: Metrópoles, O Tempo, Gazeta do Povo. #brasilem3 #noticias #escala5x2 #6x1 #trabalho",
+  "youtube_title": "Escala 5x2 começa amanhã? STF tem 4 a 0 para manter 16/12 #shorts",
+  "youtube_desc": "Escala 5x2: o STF tem 4 votos a 0 para manter o início da primeira etapa nesta quarta-feira (16/12). Votaram o relator, Flávio Dino, Alexandre de Moraes, Cármen Lúcia e Gilmar Mendes; são necessários seis votos para formar maioria. O julgamento no plenário virtual termina às 23h59 desta terça (15/12).\nSe a data for mantida, a jornada máxima cai de 44 para 42 horas semanais, com dois dias de descanso remunerado por semana (um deles preferencialmente no domingo) e sem redução salarial. Em dezembro de 2027, o limite cai para 40 horas.\nA CNI e a CNC, autoras das ações, pedem adiamento para 16 de outubro de 2027; a PGR também defendeu adiar. O presidente da CNC, José Roberto Tadros, diz que \"o setor produtivo precisa de previsibilidade e bom senso para manter as portas abertas e preservar os empregos\". O relator, Flávio Dino, escreveu no voto que não considera admissível adiar pela via judicial, de forma indistinta, o que passou por amplo debate no Congresso.\nFontes: Metrópoles, O Tempo, Gazeta do Povo, Correio.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #escala5x2 #shorts",
+  "youtube_tags": [
+   "escala 5x2",
+   "fim da escala 6x1",
+   "STF",
+   "jornada de trabalho",
+   "42 horas",
+   "Flávio Dino",
+   "notícias"
+  ]
+ }
+}
