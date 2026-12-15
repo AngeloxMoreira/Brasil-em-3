@@ -982,5 +982,52 @@
   },
   "agendado": "2026-12-15T18:00:00-03:00",
   "obs": "Sem jogo de clube brasileiro nas últimas 24 h (final do Intercontinental PSG x Mamelodi é quarta 16/12, sem brasileiro; Neymar 2027 ainda sem anúncio oficial e com fontes divergentes — ficou fora). Nº de passagens de Renato diverge (CNN 6ª, Tupi/clube 5) — fora do vídeo; local da reapresentação do Inter diverge (Beira-Rio x CT Parque Gigante) — só a data. Nenhuma foto da Agência Brasil de estádio gaúcho com crédito próprio (todas de clubes). 1ª versão com ~104 palavras deu 41,7 s: cortada para ~80 (32,7 s); s2 e s4 regeneradas sozinhas (voice.gen_lines) e re-render. Pronúncia nova no textnorm: Jair→Jaír. Voz: 'Inter' às vezes transcrito 'ENT', 'Portaluppi' como 'Postaluppi', 'torcedor' como 'Docedor' (caption_fix). versus: linha 'ESCAPOU DA QUEDA' invadia o X — use até ~12 caracteres por linha."
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 72.5,
+  "assunto": "O dia em 3: Grêmio renova com Renato e Inter, na Série B, anuncia Jair Ventura para 2027; Renato: 'Não vai faltar entrega… luta' (CNN Brasil, Lance!, Terra) — futebol primeiro; escala 5x2: STF formou maioria (6 a 0, Toffoli o 6º voto) para manter o início na quarta 16/12 — máx. 42 h, duas folgas, sem corte de salário; 40 h em dez/2027; votação fecha 23h59 de 15/12 (Terra, DGABC, ISTOÉ, TVT, 15/12); INSS de dezembro: finais 1 e 2 em 22 e 23/12, 6 a 0 em janeiro (calendário do INSS, Mix Vale); amanhã: quarta (16/12) começa a jornada máxima de 42 h; enquete 'Qual desses te afetou mais?' + manda pro colega que trabalha sábado",
+  "spec": "specs/2026-12-15_21h.json",
+  "video": "videos/2026-12-15_21h_instagram_tiktok.mp4",
+  "carrossel": {
+   "spec": "specs/2026-12-15_carrossel.json",
+   "imagens": [
+    "videos/carrosseis/2026-12-15_carrossel_slide_1.jpg",
+    "videos/carrosseis/2026-12-15_carrossel_slide_2.jpg",
+    "videos/carrosseis/2026-12-15_carrossel_slide_3.jpg",
+    "videos/carrosseis/2026-12-15_carrossel_slide_4.jpg",
+    "videos/carrosseis/2026-12-15_carrossel_slide_5.jpg"
+   ]
+  },
+  "metricool": {
+   "tiktok": 470326440,
+   "instagram_carrossel": 470326696
+  },
+  "metricool_uuid": {
+   "tiktok": "-528260356650154751",
+   "instagram_carrossel": "4723373671324795273"
+  },
+  "agendado": "2026-12-15T21:00:00-03:00",
+  "obs": "Fato novo do dia: às 16h o STF formou maioria na 5x2 (era 4 a 0 no vídeo das 06h); faltam Fachin, Fux, Nunes Marques e Mendonça até 23h59 — o vídeo diz 'formou maioria' e 'a votação fecha perto da meia-noite'. 1ª versão com 214 palavras foi cortada para 199 antes da voz: 72,5 s. Avisos de cena >5 s em recap3/cards/poll (padrão do formato). Voz: 'Grêmio' transcrito 'Grammy'/'Gremio', 'corte' como 'curte' (caption_fix). semana.py e make.sh juntos estouram a memória (OOM): rode a Edição depois do vídeo das 21h."
+ },
+ {
+  "data": "2026-12-15",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "resumo do dia",
+  "assunto": "Edição do dia 15/12: escala 5x2 no STF (06h), INSS de dezembro antes do Natal (11h), verdade ou mentira #12 tornado falso em Pernambuco (13h), Grêmio fica com Renato e Inter anuncia Jair Ventura (18h); descrição atualizada com a maioria de 6 a 0 no STF",
+  "duracao": 186.6,
+  "spec": "specs/2026-12-15_edicao.json",
+  "video": "videos/semana/2026-12-15_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 470326749
+  },
+  "metricool_uuid": "761402022755453698",
+  "agendado": "2026-12-15T21:30:00-03:00"
  }
 ]
