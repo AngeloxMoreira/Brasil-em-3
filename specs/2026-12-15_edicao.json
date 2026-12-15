@@ -1,0 +1,13 @@
+{
+  "id": "2026-12-15_edicao",
+  "periodo": "ter · 15/12/2026",
+  "marca": {"sub": "Edição do dia", "t1": "EDIÇÃO", "t2": "DO DIA"},
+  "intro": "Hoje: o STF formou maioria pra escala 5x2, o INSS antes do Natal, o tornado falso e Grêmio e Inter.",
+  "outro": "Se inscreve: amanhã, nove e meia da noite, tem a edição de quarta, com o primeiro dia da escala nova.",
+  "capitulos": [
+    {"video": "videos/2026-12-15_06h_instagram_tiktok.mp4", "titulo": "Escala 5x2: STF decide se começa na quarta", "area": "política", "dado": "4 A 0", "cor": "blue"},
+    {"video": "videos/2026-12-15_11h_instagram_tiktok.mp4", "titulo": "INSS de dezembro: só finais 1 e 2 antes do Natal", "area": "bolso", "dado": "22/12", "cor": "yellow"},
+    {"video": "videos/2026-12-15_13h_instagram_tiktok.mp4", "titulo": "É falso que tornado devastou Pernambuco", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-15_18h_instagram_tiktok.mp4", "titulo": "Grêmio fica com Renato; Inter anuncia Jair Ventura", "area": "futebol", "dado": "2027", "cor": "blue"}
+  ]
+}

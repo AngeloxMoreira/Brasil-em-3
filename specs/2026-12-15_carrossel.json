@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-15_carrossel",
+ "data": "TER · 15/12/2026",
+ "items": [
+  {
+   "area": "Futebol",
+   "titulo": "Grêmio fica com Renato; Inter fecha com Jair Ventura",
+   "big": "2027",
+   "linhas": [
+    "Os dois técnicos têm contrato até o fim de 2027, anunciados no mesmo dia",
+    "Grêmio vai à Libertadores; o Inter joga a Série B em 2027"
+   ],
+   "fonte": "CNN Brasil · Lance! · Terra · 15/12",
+   "cor": "blue",
+   "icon": "check"
+  },
+  {
+   "area": "Trabalho",
+   "titulo": "STF forma maioria e escala 5x2 começa quarta",
+   "big": "6 A 0",
+   "linhas": [
+    "A partir de 16/12, jornada máxima de 42 horas, duas folgas, mesmo salário",
+    "40 horas só em dezembro de 2027; a votação fecha hoje às 23h59"
+   ],
+   "fonte": "Terra · DGABC · ISTOÉ · 15/12",
+   "cor": "yellow",
+   "icon": "clock"
+  },
+  {
+   "area": "Bolso",
+   "titulo": "INSS: só finais 1 e 2 recebem antes do Natal",
+   "big": "22/12",
+   "linhas": [
+    "Até 1 mínimo: final 1 em 22/12, final 2 em 23/12, 3 a 5 de 28 a 30/12",
+    "Finais 6 a 0 e quem ganha acima do piso: de 4 a 8 de janeiro"
+   ],
+   "fonte": "Calendário do INSS · Mix Vale · 15/12",
+   "cor": "green",
+   "icon": "coin"
+  }
+ ]
+}

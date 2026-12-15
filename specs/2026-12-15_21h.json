@@ -1,0 +1,235 @@
+{
+ "id": "2026-12-15_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "CNN Brasil · Lance! · Terra · DGABC · ISTOÉ · Calendário do INSS · Mix Vale",
+ "keywords": [
+  "Grêmio",
+  "Inter",
+  "Renato",
+  "Jair Ventura",
+  "Libertadores",
+  "Série B",
+  "luta",
+  "STF",
+  "6 a 0",
+  "maioria",
+  "5x2",
+  "amanhã",
+  "42 horas",
+  "duas folgas",
+  "salário",
+  "INSS",
+  "Natal",
+  "janeiro",
+  "quarta",
+  "40 horas"
+ ],
+ "caption_fix": {
+  "Postaluppi": "Portaluppi",
+  "Docedor": "torcedor",
+  "ENT": "Inter",
+  "5 por 2": "5x2",
+  "cinco por dois": "5x2",
+  "ENSS": "INSS",
+  "Jaír": "Jair",
+  "Serie B": "Série B",
+  "série B": "Série B",
+  "Grammy": "Grêmio",
+  "Gremio": "Grêmio",
+  "curte": "corte",
+  "meia -noite": "meia-noite"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: Grêmio e Inter fecharam o técnico do ano que vem. O Renato fica no Grêmio... e o Inter, na Série B, aposta no Jair Ventura.",
+   "voice2": "Segundo: o STF formou maioria, seis a zero, e a escala 5x2 começa amanhã, sem corte de salário. E o terceiro: o INSS de dezembro. Se o seu final é do três pra frente... o dinheiro só cai depois do Natal.",
+   "params": {
+    "items": [
+     {
+      "title": "Grêmio e Inter",
+      "big": "TÉCNICO 2027",
+      "line": "Renato fica; Inter fecha com Jair Ventura",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Escala 5x2",
+      "big": "6 A 0",
+      "line": "STF mantém início nesta quarta",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "INSS de dezembro",
+      "big": "FINAIS 1 E 2",
+      "line": "só eles recebem antes do Natal",
+      "color": "green",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "O Renato gravou um recado pro torcedor, olha: não vai faltar luta.",
+   "params": {
+    "name": "Renato Portaluppi",
+    "role": "técnico do Grêmio · 15/12",
+    "initials": "RP",
+    "color": "blue",
+    "quote": "Não vai faltar entrega, não vai faltar disposição, não vai faltar luta",
+    "source": "em vídeo do clube"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Aí que tá: o Grêmio vai pra Libertadores. O Inter joga a Série B... e o elenco volta quinta.",
+   "params": {
+    "header": "O caminho em 2027",
+    "left": {
+     "label": "Grêmio",
+     "lines": [
+      "Renato",
+      "fica",
+      "Libertadores"
+     ],
+     "color": "blue",
+     "cue": "Grêmio"
+    },
+    "right": {
+     "label": "Inter",
+     "lines": [
+      "Jair",
+      "Ventura",
+      "Série B"
+     ],
+     "color": "red",
+     "cue": "Inter"
+    },
+    "vs_text": "X"
+   }
+  },
+  {
+   "type": "repercussao",
+   "legenda": false,
+   "voice": "Na escala, a maioria saiu hoje à tarde. A votação fecha perto da meia-noite.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "15/12",
+      "text": "STF forma maioria para que implementação da escala 5x2 comece na quarta-feira",
+      "cue": "maioria"
+     },
+     {
+      "source": "DGABC",
+      "domain": "dgabc.com.br",
+      "date": "15/12",
+      "text": "STF forma maioria e mantém início da escala 5x2 para quarta",
+      "cue": "tarde"
+     },
+     {
+      "source": "ISTOÉ",
+      "domain": "istoe.com.br",
+      "date": "15/12",
+      "text": "STF forma maioria de 6 votos contra adiamento da escala 5×2",
+      "cue": "votação"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "No INSS: final um recebe dia vinte e dois, final dois no vinte e três. Do seis ao zero... só em janeiro.",
+   "params": {
+    "title": "INSS de dezembro · até 1 mínimo",
+    "cards": [
+     {
+      "big": "22/12",
+      "small": "FINAL 1",
+      "color": "green",
+      "cue": "um"
+     },
+     {
+      "big": "23/12",
+      "small": "FINAL 2",
+      "color": "yellow",
+      "cue": "dois"
+     },
+     {
+      "big": "JAN",
+      "small": "FINAIS 6 A 0",
+      "color": "red",
+      "cue": "janeiro"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Começa a jornada máxima de quarenta e duas horas, com duas folgas. As quarenta horas... só em dezembro do ano que vem.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "QUARTA, 16/12",
+    "sub_text": "JORNADA MÁXIMA CAI PARA 42 HORAS",
+    "sub_cue": "jornada",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã"
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pro colega que trabalha sábado: a escala nova começa amanhã.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Grêmio e Inter",
+      "color": "blue"
+     },
+     {
+      "label": "Escala 5x2",
+      "color": "yellow"
+     },
+     {
+      "label": "INSS antes do Natal",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã às seis tem a próxima.",
+ "post": {
+  "tiktok_title": "O dia em 3: Grêmio e Inter, escala 5x2 e INSS",
+  "tiktok": "Os 3 assuntos de 15/12: Grêmio renova com Renato Portaluppi e o Inter, rebaixado, anuncia Jair Ventura para 2027 — o Grêmio vai à Libertadores e o elenco colorado se apresenta quinta (CNN Brasil, Lance!, Terra); o STF formou maioria (6 a 0) para manter o início da escala 5x2 nesta quarta (16/12): jornada máxima de 42 horas, duas folgas e sem corte de salário; as 40 horas ficam para dezembro de 2027 (Terra, DGABC, ISTOÉ); e no INSS de dezembro, só os finais 1 e 2 de quem ganha até um mínimo recebem antes do Natal (22 e 23/12), os finais 6 a 0 só em janeiro (calendário do INSS). Fontes: CNN Brasil, Lance!, Terra, DGABC, ISTOÉ, Mix Vale. #brasilem3 #noticias #resumododia #escala5x2 #inss #gremio #inter"
+ }
+}
