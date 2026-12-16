@@ -1103,5 +1103,46 @@
    "instagram_tiktok": "471717140",
    "youtube": "471717283"
   }
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 68.6,
+  "assunto": "O dia em 3: PSG bicampeão do Intercontinental — 2 x 0 no Mamelodi Sundowns, algoz do Palmeiras, 15º título europeu seguido (CNN Brasil, UOL; quote Luis Enrique 'Foi difícil, não existe final fácil.' via UOL); botijão de gás mais caro desde 16/12 — Supergasbras R$ 2, Ultragaz R$ 1,83 às revendas, ~R$ 5 ao consumidor na Paraíba (Portal O Dia, WSCOM); Senado adiou a PEC do fim da reeleição (relator Marcelo Castro na diplomação no Piauí), previsão quinta ou sexta, 49 votos em 2 turnos (Agência O Globo via Tribuna do Sertão, Cardinot); amanhã (17/12): Senado pode votar a PEC; sexta 18/12 prazo da 2ª parcela do 13º",
+  "spec": "specs/2026-12-16_21h.json",
+  "carrossel": "specs/2026-12-16_carrossel.json",
+  "video": "videos/2026-12-16_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 471995397,
+   "instagram_carrossel": 471995433
+  },
+  "metricool_uuid": {
+   "tiktok": "796814116223337174",
+   "instagram_carrossel": "5186436430110801987"
+  },
+  "agendado": "2026-12-16T21:00:00-03:00",
+  "obs": "Futebol primeiro no recap3 (aprendizado 14/12). s1b terminava em 'e adiou' e saiu 'e é Joe': trocado por 'e deixou pra depois' e regenerado sozinho (voice.gen_lines) + re-render. Carrossel: 2 linhas cortadas na 1ª versão (PSG e reeleição), encurtadas. Votação da PEC só com previsão (quinta ou sexta), por isso 'pode votar'."
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 206.1,
+  "assunto": "Edição do dia 16/12: fim da reeleição (06h), botijão de gás (11h), Trump e o presentão falso (13h), PSG bicampeão (18h); intro cita o adiamento da PEC; outro: edição de quinta e a reeleição pode ser votada",
+  "spec": "specs/2026-12-16_edicao.json",
+  "video": "videos/semana/2026-12-16_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 472001257
+  },
+  "metricool_uuid": {
+   "youtube": "-712968229307792180"
+  },
+  "agendado": "2026-12-16T21:30:00-03:00",
+  "obs": "Intro 1ª versão com 'presentão' saiu 'apresentando': trocado por 'um boato falso sobre o Trump'. Descrição avisa que o capítulo 1 foi gravado antes do adiamento."
  }
 ]
