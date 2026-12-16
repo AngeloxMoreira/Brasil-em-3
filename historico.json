@@ -1067,5 +1067,22 @@
   },
   "agendado": "2026-12-16T11:00:00-03:00",
   "obs": "DF (Metrópoles) ficou fora: o R$ 6–9 e os preços R$ 106,98/112,98–115,98 só aparecem no resumo gerado por IA da página, não no texto da matéria. Nenhuma fala literal de pessoa nas matérias (só paráfrases dos sindicatos): quote com o comunicado da Supergasbras. 1ª versão com 91 palavras deu 41,7 s: s1, s3, s4, s5 encurtadas (80 palavras) e regeneradas sozinhas (voice.gen_lines), 37,1 s; aviso restante: quote 6,2 s e big_fact 6,3 s (com text2). Voz: 'Olha...' às vezes sai 'A bolha'; 'botijão' transcrito 'botejão'/'butijão'/'botigão' (caption_fix)."
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 72.6,
+  "area": "política internacional/checagem",
+  "assunto": "Verdade ou mentira #13: é falso que Trump prometeu um 'presentão' aos brasileiros depois do Réveillon (post no Instagram com charge de drone americano e 'Fonte: BBC News'; 149,3 mil interações nas redes da Meta até 14/12 — Aos Fatos; 136 mil curtidas — Lupa); Aos Fatos (14/12) e Lupa (15/12) checaram redes do Trump, Casa Branca, Departamento de Estado e BBC: nada; BRA 1 repercutiu (15/12); quote com a conclusão literal da Lupa ('Não há registro de anúncio ou declaração do presidente dos EUA sobre o suposto presente…'); suposta reunião Trump–Flávio Bolsonaro em dezembro sem registro, último encontro em maio de 2026; dica: fala de presidente sai no perfil oficial e vira manchete no mundo todo; fim: manda pro grupo da família antes da virada; sem foto",
+  "spec": "specs/2026-12-16_13h.json",
+  "video": "videos/2026-12-16_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 471328422
+  },
+  "metricool_uuid": "-2850254222267364188",
+  "agendado": "2026-12-16T13:00:00-03:00",
+  "obs": "Saidinha de Natal de 50 mil presos (Aos Fatos 09/12, republicada 15/12) descartada: já foi o #5 (07/12) e o #8 (10/12). Escala 5x2 falsa (Lupa 09/12) descartada por repetir assunto dos últimos 2 dias. Nenhuma fala oficial nas checagens: quote com a conclusão da Lupa. Pronúncia nova no textnorm: BBC→bê bê cê; transcrição 'Tramp/Trampi'→Trump. 1ª versão: lado 'Na real' do versus entrava só na última palavra (cue 'maio') — cue trocado para 'registro'; voice2 final 'Viu esse presentão' saiu embolada ('E o esse apresentou'), trocada por 'Chegou esse presentão' e regenerada sozinha (voice.gen_lines) + re-render. Voz: 'checou'→'chegou', 'post'→'posto'/'pôs', 'Trump'→'TRAN', 'só a'→'sua' (caption_fix). Avisos de cena >5 s em todas as cenas animadas (padrão do formato de 61+ s com 8 cenas)."
  }
 ]
