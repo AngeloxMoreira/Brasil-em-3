@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-16_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Distribuidoras via Portal O Dia · Sinregás-PB · Sinregás-PR · WSCOM, aRede",
+ "keywords": [
+  "botijão",
+  "gás",
+  "cinco",
+  "dois",
+  "frete",
+  "quatro",
+  "revenda",
+  "compras"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Botijão de gás mais caro desde hoje... na Paraíba, uns cinco reais a mais.",
+   "legenda": false,
+   "params": {
+    "top_text": "BOTIJÃO DE GÁS · DESDE HOJE",
+    "big_text": "+R$ 5",
+    "bottom_text": "NA PARAÍBA, DIZ O SINDICATO",
+    "color": "red",
+    "icon": "house",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Olha... começou nas distribuidoras: quase dois reais a mais por botijão.",
+   "legenda": false,
+   "params": {
+    "header": "Aumento por botijão, cobrado da revenda",
+    "items": [
+     {
+      "label": "Supergasbras",
+      "value": 2.0,
+      "display": "R$ 2,00",
+      "color": "red",
+      "cue": "distribuidoras"
+     },
+     {
+      "label": "Copa Energia",
+      "value": 1.89,
+      "display": "R$ 1,89",
+      "color": "red",
+      "cue": "dois"
+     },
+     {
+      "label": "Ultragaz",
+      "value": 1.83,
+      "display": "R$ 1,83",
+      "color": "red",
+      "cue": "botijão"
+     }
+    ],
+    "max": 2.4,
+    "decimals": 2
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Os motivos? Custo do gás, frete... e a escala cinco por dois, que começa hoje.",
+   "legenda": false,
+   "params": {
+    "name": "Supergasbras",
+    "role": "distribuidora de gás · comunicado às revendas",
+    "initials": "SG",
+    "color": "red",
+    "quote": "…adequação operacional da escala de trabalho de 6x1 para 5x2",
+    "source": "via Portal O Dia · 15/12"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Aí a revenda repassa. No Paraná, até quatro reais a mais.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Portal O Dia",
+      "domain": "portalodia.com",
+      "date": "15/12",
+      "text": "Distribuidoras anunciam reajuste do gás de cozinha a partir desta quarta (16)",
+      "cue": "revenda"
+     },
+     {
+      "source": "WSCOM",
+      "domain": "wscom.com.br",
+      "date": "15/12",
+      "text": "Botijão de gás fica R$ 5 mais caro na Paraíba…",
+      "cue": "repassa"
+     },
+     {
+      "source": "aRede",
+      "domain": "arede.info",
+      "date": "15/12",
+      "text": "Gás de cozinha pode ficar até R$ 4 mais caro no Paraná…",
+      "cue": "Paraná"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Cada revenda decide quanto sobe. Quanto tá o botijão aí na sua cidade?",
+   "legenda": false,
+   "params": {
+    "src": "assets/fotos/gas_botijao.jpg",
+    "credit": "Marcello Casal/Agência Brasil",
+    "text": "Cada revenda decide o repasse",
+    "cue": "revenda"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Manda pra quem cuida das compras: antes do próximo botijão, liga em duas ou três revendas.",
+   "legenda": false,
+   "params": {
+    "title": "Antes de pedir o gás",
+    "big_text": "COMPARE",
+    "sub_text": "LIGUE EM 2 OU 3 REVENDAS",
+    "color": "green",
+    "icon": "house",
+    "icon_color": "white",
+    "cue": "compras",
+    "sub_cue": "liga",
+    "text2": [
+     "Quem compra o gás aí?",
+     "Manda *antes do próximo botijão*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Botijão de gás mais caro a partir de hoje (16/12).\nAs distribuidoras subiram o preço cobrado das revendas: R$ 2 por botijão na Supergasbras, R$ 1,89 na Copa Energia e R$ 1,83 na Ultragaz (Portal O Dia). Na ponta, cada revenda decide o repasse: o sindicato da Paraíba fala em cerca de R$ 5 a mais e o do Paraná, em R$ 3 a R$ 4. Os motivos citados: custo do gás, dólar, frete e a escala 5x2, que começa hoje.\nQuanto tá o botijão aí na sua cidade?\nFonte: distribuidoras via Portal O Dia; Sinregás-PB via WSCOM; Sinregás-PR via aRede\n#brasilem3 #noticias #gasdecozinha #botijao #precos",
+  "tiktok_title": "Botijão de gás mais caro a partir de hoje: até R$ 5 a mais",
+  "tiktok": "Gás de cozinha sobe a partir de 16/12: distribuidoras cobram até R$ 2 a mais por botijão das revendas, e na Paraíba o repasse estimado é de cerca de R$ 5. Motivos: custo do gás, frete e escala 5x2. Fonte: Portal O Dia, WSCOM, aRede. #brasilem3 #noticias #gasdecozinha #botijao #precos",
+  "youtube_title": "Botijão de gás mais caro a partir de hoje: até R$ 5 a mais #shorts",
+  "youtube_desc": "Botijão de gás mais caro a partir desta quarta-feira (16/12). As distribuidoras avisaram as revendas de reajustes por botijão de 13 kg: Supergasbras R$ 2, Copa Energia R$ 1,89, Ultragaz R$ 1,83 e Nacional Gás R$ 150 por tonelada (Portal O Dia, 15/12). Os motivos citados pelas empresas: custo de compra do GLP, mercado internacional e dólar, frete e logística, e a mudança da escala 6x1 para 5x2, que começa hoje. A Supergasbras falou em \"adequação operacional da escala de trabalho de 6x1 para 5x2\". Para o consumidor, cada revenda decide o repasse: o Sinregás-PB estima cerca de R$ 5 a mais na Paraíba (botijão em torno de R$ 125) e o Sinregás-PR, de R$ 3 a R$ 4 no Paraná. Dica: antes do próximo botijão, compare o preço em duas ou três revendas.\nFontes: Portal O Dia (15/12), WSCOM (15/12), aRede (15/12), Metrópoles (14/12).\nFoto: Marcello Casal/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #gasdecozinha #botijao #shorts",
+  "youtube_tags": [
+   "gás de cozinha",
+   "botijão de gás",
+   "preço do gás",
+   "reajuste do gás",
+   "escala 5x2",
+   "notícias"
+  ],
+  "first_comment": "Quanto tá o botijão aí na sua cidade? Conta aqui 👇"
+ },
+ "caption_fix": {
+  "butijão": "botijão",
+  "botejão": "botijão"
+ }
+}
