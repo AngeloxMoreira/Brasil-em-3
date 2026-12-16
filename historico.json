@@ -1046,5 +1046,26 @@
   },
   "agendado": "2026-12-16T06:00:00-03:00",
   "obs": "Escala 5x2 (começa hoje) descartada por já ter sido o 06h de 15/12, o 09h de 13/12 e o 21h de 15/12. Fontes divergem no mandato de senador e na transição (2028/2030): fora do vídeo. Não há senador contra o fim da reeleição nas matérias; o contraponto é o ritmo (votar já x mais tempo). 1ª versão 41 s: enxugada para 35,7 s; avisos restantes só em cenas animadas (repercussão 6,0 s, enquete 6,2 s)."
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/consumidor",
+  "duracao": 37.1,
+  "assunto": "Botijão de gás mais caro desde quarta (16/12): distribuidoras avisaram as revendas de reajuste por P13 — Supergasbras R$ 2, Copa Energia R$ 1,89, Ultragaz R$ 1,83, Nacional Gás R$ 150/t (Portal O Dia e Piauí Hoje, 15/12); motivos: custo do GLP, dólar, frete e a escala 5x2, que começa hoje; Supergasbras (comunicado, via Portal O Dia): '…adequação operacional da escala de trabalho de 6x1 para 5x2'; ao consumidor cada revenda decide o repasse: Sinregás-PB ~R$ 5 (botijão ~R$ 125, WSCOM/BigPB), Sinregás-PR R$ 3 a R$ 4 (aRede); repercussão Portal O Dia, WSCOM, aRede; foto Marcello Casal/Agência Brasil (botijões, sem pessoas); interativo 'quanto tá o botijão aí na sua cidade?'; fim: manda pra quem cuida das compras, liga em 2 ou 3 revendas antes do próximo botijão",
+  "spec": "specs/2026-12-16_11h.json",
+  "video": "videos/2026-12-16_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 471057903,
+   "youtube": 471057937
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "1932749690249036435",
+   "youtube": "-5220849947154034908"
+  },
+  "agendado": "2026-12-16T11:00:00-03:00",
+  "obs": "DF (Metrópoles) ficou fora: o R$ 6–9 e os preços R$ 106,98/112,98–115,98 só aparecem no resumo gerado por IA da página, não no texto da matéria. Nenhuma fala literal de pessoa nas matérias (só paráfrases dos sindicatos): quote com o comunicado da Supergasbras. 1ª versão com 91 palavras deu 41,7 s: s1, s3, s4, s5 encurtadas (80 palavras) e regeneradas sozinhas (voice.gen_lines), 37,1 s; aviso restante: quote 6,2 s e big_fact 6,3 s (com text2). Voz: 'Olha...' às vezes sai 'A bolha'; 'botijão' transcrito 'botejão'/'butijão'/'botigão' (caption_fix)."
  }
 ]
