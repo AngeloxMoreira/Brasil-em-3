@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-16_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "16/12",
+  "destaques": [
+    "PSG",
+    "bicampeão",
+    "Palmeiras",
+    "Corinthians",
+    "Marquinhos",
+    "quinze",
+    "2012",
+    "dois a zero"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O PSG é bicampeão do mundo, em cima do time que eliminou o Palmeiras.",
+      "titulo": "PSG *bicampeão*|em cima do algoz|do Palmeiras"
+    },
+    {
+      "tipo": "print",
+      "fala": "Foi hoje, em Doha, no Catar. Dois a zero no time da África do Sul, com um gol em cada tempo.",
+      "imagem": "print_cnn.png",
+      "veiculo": "CNN Brasil *•* 16/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "E olha que, na véspera, o técnico do PSG, Luis Enrique, tinha dito que esperava outro adversário na final.",
+      "citacao": "…o favorito era o Palmeiras, sem nenhuma dúvida.",
+      "autor": "Luis Enrique",
+      "cargo": "técnico do PSG, na véspera da final",
+      "fonte": "via Lance! · 15/12"
+    },
+    {
+      "tipo": "print",
+      "fala": "Aí que tá: o segundo gol passou no meio das pernas do goleiro deles. Justo ele, que pegou dois pênaltis do Palmeiras no sábado.",
+      "imagem": "print_uol.png",
+      "veiculo": "UOL *•* 16/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Na prática, a Europa emendou quinze títulos mundiais seguidos. O último campeão de fora foi o Corinthians, em 2012.",
+      "numero": "*15* seguidos",
+      "rotulo": "títulos mundiais de clubes europeus|o último de fora: Corinthians, 2012"
+    },
+    {
+      "tipo": "print",
+      "fala": "E olha que curioso: quem levantou a taça hoje foi um brasileiro revelado justamente no Corinthians, o zagueiro Marquinhos.",
+      "imagem": "print_uol_marquinhos.png",
+      "veiculo": "UOL *•* 16/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "No ano passado, o PSG passou pelo Flamengo nos pênaltis. Dessa vez, Luis Enrique admitiu que não foi tranquilo.",
+      "citacao": "Foi difícil, não existe final fácil.",
+      "autor": "Luis Enrique",
+      "cargo": "técnico do PSG, depois do título",
+      "fonte": "via UOL · 16/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "E aí, pra você: com o Palmeiras na final, o PSG levava do mesmo jeito? Me conta aqui embaixo.",
+      "texto": "Com o Palmeiras na final,|o PSG *levava*?"
+    }
+  ],
+  "capa": {
+    "titulo": "PSG *bicampeão*|em cima do algoz|do Palmeiras",
+    "chamada": "E tem brasileiro na festa ➜",
+    "imagem": "print_cnn.png"
+  }
+}

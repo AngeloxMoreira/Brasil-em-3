@@ -18,6 +18,7 @@ PRON = {
     r"\bLCI\b": "éle cê í", r"\bLCA\b": "éle cê á", r"\bCSLL\b": "cê ésse éle éle", r"\bbig techs\b": "bíg téquis", r"\bBig techs\b": "Bíg téquis",
     r"\bdeepfakes?\b": "dípfeiqui", r"\bDeepfakes?\b": "Dípfeiqui", r"\bINPC\b": "í ene pê cê",
     r"\bECA\b": "éca", r"\bJair\b": "Jaír",
+    r"\bSundowns\b": "Sândauns", r"\bMamelodi\b": "Mamelódi", r"\bWilliams\b": "Uíliams", r"\bEnrique\b": "Enríque", r"\bFerran\b": "Ferrán",
 }
 
 # números antes de substantivo feminino: "42 horas" -> "quarenta e duas horas"
