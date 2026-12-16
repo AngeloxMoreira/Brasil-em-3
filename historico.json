@@ -1084,5 +1084,24 @@
   "metricool_uuid": "-2850254222267364188",
   "agendado": "2026-12-16T13:00:00-03:00",
   "obs": "Saidinha de Natal de 50 mil presos (Aos Fatos 09/12, republicada 15/12) descartada: já foi o #5 (07/12) e o #8 (10/12). Escala 5x2 falsa (Lupa 09/12) descartada por repetir assunto dos últimos 2 dias. Nenhuma fala oficial nas checagens: quote com a conclusão da Lupa. Pronúncia nova no textnorm: BBC→bê bê cê; transcrição 'Tramp/Trampi'→Trump. 1ª versão: lado 'Na real' do versus entrava só na última palavra (cue 'maio') — cue trocado para 'registro'; voice2 final 'Viu esse presentão' saiu embolada ('E o esse apresentou'), trocada por 'Chegou esse presentão' e regenerada sozinha (voice.gen_lines) + re-render. Voz: 'checou'→'chegou', 'post'→'posto'/'pôs', 'Trump'→'TRAN', 'só a'→'sua' (caption_fix). Avisos de cena >5 s em todas as cenas animadas (padrão do formato de 61+ s com 8 cenas)."
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 56.8,
+  "ranking": 3,
+  "nota": 21,
+  "assunto": "PSG bicampeão do Intercontinental em cima do algoz do Palmeiras: 2 x 0 no Mamelodi Sundowns (16/12, Doha; Ferran Torres no 1º tempo e Ndjantou no 2º, com falha do goleiro Ronwen Williams, que pegou os pênaltis de Gustavo Gómez e Felipe Anderson — UOL, Lance!); Luis Enrique na véspera: '…o favorito era o Palmeiras, sem nenhuma dúvida' (Lance!, 15/12) e depois: 'Foi difícil, não existe final fácil' (UOL); 15 títulos mundiais europeus seguidos desde 2013, último de fora o Corinthians em 2012 (UOL); Marquinhos, revelado no Corinthians, levantou a taça (UOL); em 2025 o PSG bateu o Flamengo nos pênaltis. Fontes na tela: CNN Brasil, UOL",
+  "video": "videos/2026-12-16_18h_instagram_tiktok.mp4",
+  "capa": "videos/2026-12-16_18h_capa.jpg",
+  "producao": "v3/producao/2026-12-16/18h",
+  "posts": {
+   "instagram_tiktok": "471717140",
+   "youtube": "471717283"
+  }
  }
 ]
