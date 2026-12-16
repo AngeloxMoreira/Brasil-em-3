@@ -1,0 +1,206 @@
+{
+ "id": "2026-12-16_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Aos Fatos (14/12/2026) · Lupa (15/12/2026) · BRA 1 (15/12/2026)",
+ "keywords": [
+  "Mentira",
+  "Trump",
+  "presentão",
+  "BBC",
+  "Lupa",
+  "150",
+  "maio",
+  "oficial"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "lupa": "Lupa",
+  "trump": "Trump",
+  "Tramp": "Trump",
+  "Trampi": "Trump",
+  "aos fatos": "Aos Fatos",
+  "BBCs": "BBC",
+  "chegou": "checou",
+  "Olhe": "Olha",
+  "Reveillon": "Réveillon",
+  "posto": "post",
+  "pôs": "post",
+  "TRAN": "Trump",
+  "Tran": "Trump",
+  "meta": "Meta",
+  "sua": "só"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Trump prometeu um presentão pro Brasil logo depois do Réveillon?",
+   "params": {
+    "lines": [
+     "*Trump* prometeu",
+     "*presentão* pro Brasil",
+     "no Ano Novo?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "O post jura que foi pronunciamento oficial, com fonte da BBC. Verdade ou mentira?",
+   "voice2": "Mentira. Trump não disse nada disso.",
+   "params": {
+    "claim": "Trump disse que os brasileiros terão um 'presentão' após o Réveillon",
+    "who": "post que viralizou no Instagram",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Quem checou foi o Aos Fatos, na segunda... e a Lupa, nesta terça. Mesma conclusão.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "14/12/2026",
+      "text": "Trump não disse que Brasil vai receber ‘presentão’ após Ano Novo",
+      "cue": "Fatos"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "15/12/2026",
+      "text": "É falso que Trump prometeu ‘presentão’ ao Brasil no Ano Novo",
+      "cue": "Lupa"
+     },
+     {
+      "source": "BRA 1",
+      "domain": "bra1.com.br",
+      "date": "15/12/2026",
+      "text": "É falso que Trump tenha dito que Brasil vai receber 'presentão' após Ano Novo",
+      "cue": "conclusão"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Olha a conclusão da Lupa: não existe anúncio, nem declaração do presidente americano, sobre presente nenhum.",
+   "params": {
+    "name": "Lupa",
+    "role": "agência de checagem · 15/12/2026",
+    "initials": "LU",
+    "color": "yellow",
+    "quote": "Não há registro de anúncio ou declaração do presidente dos EUA sobre o suposto presente…",
+    "source": "na checagem do post"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Mesmo assim, o post bombou: quase 150 mil interações nas redes da Meta, só até segunda.",
+   "params": {
+    "title": "Interações até segunda (14)",
+    "big_text": "149,3 MIL",
+    "sub_text": "NAS REDES DA META · AOS FATOS",
+    "color": "red",
+    "icon": "chart_up",
+    "icon_color": "red",
+    "cue": "150",
+    "sub_cue": "Meta"
+   },
+   "legenda": false
+  },
+  {
+   "type": "cards",
+   "voice": "Aí que tá: as agências vasculharam as redes do Trump, o site da Casa Branca... e a BBC, que o post cita como fonte. Nada.",
+   "params": {
+    "title": "ONDE AS AGÊNCIAS PROCURARAM",
+    "cards": [
+     {
+      "big": "0 posts",
+      "small": "nas redes do Trump",
+      "color": "red",
+      "cue": "redes"
+     },
+     {
+      "big": "0 avisos",
+      "small": "na Casa Branca",
+      "color": "red",
+      "cue": "Casa"
+     },
+     {
+      "big": "0 notícias",
+      "small": "na BBC",
+      "color": "red",
+      "cue": "fonte"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "E a reunião com o Flávio Bolsonaro, que teria acontecido agora em dezembro? Não tem registro. O último encontro dos dois foi em maio.",
+   "params": {
+    "header": "A TAL REUNIÃO",
+    "left": {
+     "label": "O post diz",
+     "lines": [
+      "Trump e",
+      "Flávio em",
+      "dezembro"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "reunião"
+    },
+    "right": {
+     "label": "Na real",
+     "lines": [
+      "último",
+      "encontro:",
+      "maio de 2026"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "registro"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Fala de presidente americano sai no perfil oficial dele e vira manchete no mundo inteiro. Se só a montagem fala... é boato.",
+   "voice2": "Chegou esse presentão no grupo da família? Manda esse vídeo lá antes da virada do ano.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "PERFIL OFICIAL",
+    "sub_text": "SÓ A MONTAGEM FALA? É BOATO",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "oficial",
+    "sub_cue": "boato",
+    "text2": [
+     "Chegou no grupo",
+     "da família?",
+     "*Manda esse vídeo*",
+     "*antes da virada*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Trump prometeu presentão ao Brasil? Verdade ou mentira #13",
+  "tiktok": "Trump prometeu um 'presentão' para os brasileiros depois do Réveillon? É mentira: não há post, pronunciamento ou comunicado oficial com isso, e a BBC, citada como fonte, não publicou nada (Aos Fatos, 14/12; Lupa, 15/12). Mesmo assim, o post somou 149,3 mil interações nas redes da Meta. O último encontro de Trump com Flávio Bolsonaro foi em maio de 2026. Fonte: Aos Fatos, Lupa. #trump #verdadeoumentira #fakenews #brasilem3"
+ }
+}
