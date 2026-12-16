@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-16_edicao",
+  "periodo": "qua · 16/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: PSG bicampeão, botijão mais caro, um boato falso sobre o Trump e o Senado adiando o fim da reeleição.",
+  "outro": "Se inscreve: amanhã, às nove e meia, tem a edição de quinta... e a reeleição pode ser votada.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-16_06h_instagram_tiktok.mp4",
+      "titulo": "Fim da reeleição: o que diz a PEC no Senado",
+      "area": "política",
+      "dado": "49 DE 81",
+      "cor": "blue"
+    },
+    {
+      "video": "videos/2026-12-16_11h_instagram_tiktok.mp4",
+      "titulo": "Botijão de gás mais caro desde hoje",
+      "area": "bolso",
+      "dado": "+R$ 5",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-16_13h_instagram_tiktok.mp4",
+      "titulo": "É falso que Trump prometeu presentão ao Brasil",
+      "area": "verdade ou mentira",
+      "dado": "MENTIRA",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-16_18h_instagram_tiktok.mp4",
+      "titulo": "PSG bicampeão em cima do algoz do Palmeiras",
+      "area": "futebol",
+      "dado": "2 X 0",
+      "cor": "blue"
+    }
+  ]
+}

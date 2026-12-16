@@ -1,0 +1,209 @@
+{
+ "id": "2026-12-16_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "CNN Brasil · UOL · Lance! · Portal O Dia · WSCOM · Agência O Globo · Cardinot",
+ "keywords": [
+  "PSG",
+  "bicampeão",
+  "Palmeiras",
+  "quinze",
+  "Europa",
+  "botijão",
+  "gás",
+  "revenda",
+  "Paraíba",
+  "cinco reais",
+  "reeleição",
+  "adiou",
+  "quinta",
+  "sexta",
+  "Senado",
+  "amanhã",
+  "49",
+  "dois turnos",
+  "13º",
+  "segunda parcela"
+ ],
+ "caption_fix": {
+  "botejão": "botijão",
+  "butijão": "botijão",
+  "botigão": "botijão",
+  "Botejão": "Botijão",
+  "Butijão": "Botijão",
+  "P.S.G.": "PSG",
+  "PSJ": "PSG",
+  "Super Gasbras": "Supergasbras",
+  "Supergás Brás": "Supergasbras",
+  "relelição": "reeleição",
+  "Luiz Enrique": "Luis Enrique",
+  "décimo terceiro": "13º",
+  "Henrique": "Enrique",
+  "No gas": "No gás",
+  "paraíba": "Paraíba",
+  "reeleção": "reeleição",
+  "eb -campeão": "é bicampeão",
+  "2 -0": "2 a 0"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o PSG é bicampeão do mundo. Dois a zero no time que eliminou o Palmeiras... e a Europa emenda quinze títulos seguidos.",
+   "voice2": "Segundo: o botijão de gás subiu nas distribuidoras. Na sua casa, quem decide o aumento é a revenda. E o terceiro: o Senado ia votar hoje o fim da reeleição... e deixou pra depois.",
+   "params": {
+    "items": [
+     {
+      "title": "PSG bicampeão",
+      "big": "2 X 0",
+      "line": "em cima do time que eliminou o Palmeiras",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Botijão de gás",
+      "big": "MAIS CARO",
+      "line": "distribuidoras sobem desde hoje",
+      "color": "red",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Fim da reeleição",
+      "big": "ADIADA",
+      "line": "Senado não votou nesta quarta",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Olha o que o técnico do PSG, Luis Enrique, disse depois do título.",
+   "params": {
+    "name": "Luis Enrique",
+    "role": "técnico do PSG · depois do título",
+    "initials": "LE",
+    "color": "blue",
+    "quote": "Foi difícil, não existe final fácil.",
+    "source": "via UOL · 16/12"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "No gás, as distribuidoras subiram quase dois reais por botijão. Na Paraíba, o sindicato fala em uns cinco reais a mais pra você.",
+   "params": {
+    "title": "Botijão de 13 kg · desde 16/12",
+    "cards": [
+     {
+      "big": "R$ 2,00",
+      "small": "SUPERGASBRAS",
+      "color": "red",
+      "cue": "distribuidoras"
+     },
+     {
+      "big": "R$ 1,83",
+      "small": "ULTRAGAZ",
+      "color": "yellow",
+      "cue": "botijão"
+     },
+     {
+      "big": "+R$ 5",
+      "small": "NA PARAÍBA",
+      "color": "red",
+      "cue": "Paraíba"
+     }
+    ]
+   }
+  },
+  {
+   "type": "repercussao",
+   "legenda": false,
+   "voice": "Na reeleição, aí que tá: o relator foi diplomado hoje no Piauí... e a votação ficou pra quinta ou sexta.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência O Globo",
+      "domain": "tribunadosertao.com.br",
+      "date": "16/12",
+      "text": "PEC que extingue reeleição é adiada para votação no Senado",
+      "cue": "relator"
+     },
+     {
+      "source": "Cardinot",
+      "domain": "cardinot.com.br",
+      "date": "16/12",
+      "text": "Senado adia votação da PEC do fim da reeleição para quinta ou sexta",
+      "cue": "votação"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O Senado pode votar o fim da reeleição. Precisa de quarenta e nove votos, em dois turnos.",
+   "voice2": "E sexta, dezoito, é o prazo da segunda parcela do décimo terceiro.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "QUINTA, 17/12",
+    "sub_text": "SENADO PODE VOTAR FIM DA REELEIÇÃO",
+    "sub_cue": "Senado",
+    "color": "yellow",
+    "icon": "ballot",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Sexta, 18/12:",
+     "*2ª parcela do 13º*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem tá esperando o décimo terceiro: o prazo vence sexta.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "PSG bicampeão",
+      "color": "blue"
+     },
+     {
+      "label": "Botijão mais caro",
+      "color": "red"
+     },
+     {
+      "label": "Fim da reeleição",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: PSG, botijão e reeleição",
+  "tiktok": "Os 3 assuntos de 16/12: o PSG é bicampeão do Intercontinental com 2 x 0 no Mamelodi Sundowns, o time que eliminou o Palmeiras — 15 títulos mundiais europeus seguidos (CNN Brasil, UOL); o botijão de gás subiu nas distribuidoras (R$ 2 na Supergasbras, R$ 1,83 na Ultragaz) e cada revenda decide o repasse — na Paraíba, cerca de R$ 5 (Portal O Dia, WSCOM); e o Senado adiou a votação da PEC do fim da reeleição, agora prevista para quinta ou sexta (Agência O Globo, Cardinot). Sexta (18/12) é o prazo da 2ª parcela do 13º. #brasilem3 #noticias #resumododia #psg #gasdecozinha #13salario"
+ }
+}
