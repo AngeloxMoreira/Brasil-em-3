@@ -1029,5 +1029,22 @@
   },
   "metricool_uuid": "761402022755453698",
   "agendado": "2026-12-15T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-16",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política",
+  "duracao": 35.7,
+  "assunto": "Fim da reeleição: Senado pode votar nesta quarta (16/12) a PEC 12/2022 (Kajuru; relator Marcelo Castro, MDB-PI) — acaba a reeleição para presidente, governador e prefeito, mandato de 5 anos, eleições unificadas em 2034; aprovada na CCJ em maio/2025; precisa de 49 dos 81 senadores em 2 turnos (e 308 deputados). Alcolumbre (no plenário, via O Tempo 15/12): 'Está mais do que na hora de apreciarmos esse assunto.'; pauta pedida pelo MDB; oposição (Rogério Marinho PL-RN, Eduardo Girão Novo-CE) apoia o fim da reeleição, mas pediu mais tempo (só paráfrase: nenhuma fala literal deles nas matérias); repercussão Agência Senado, O Tempo, TV Sim Brasil (15/12); versus 'votar já x mais tempo'; foto Congresso (Rafa Neddermeyer/Agência Brasil); enquete 'acaba ou mantém?' + manda pro grupo da família",
+  "spec": "specs/2026-12-16_06h.json",
+  "video": "videos/2026-12-16_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 470697775,
+   "youtube": 470697881
+  },
+  "agendado": "2026-12-16T06:00:00-03:00",
+  "obs": "Escala 5x2 (começa hoje) descartada por já ter sido o 06h de 15/12, o 09h de 13/12 e o 21h de 15/12. Fontes divergem no mandato de senador e na transição (2028/2030): fora do vídeo. Não há senador contra o fim da reeleição nas matérias; o contraponto é o ritmo (votar já x mais tempo). 1ª versão 41 s: enxugada para 35,7 s; avisos restantes só em cenas animadas (repercussão 6,0 s, enquete 6,2 s)."
  }
 ]
