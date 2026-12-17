@@ -1144,5 +1144,22 @@
   },
   "agendado": "2026-12-16T21:30:00-03:00",
   "obs": "Intro 1ª versão com 'presentão' saiu 'apresentando': trocado por 'um boato falso sobre o Trump'. Descrição avisa que o capítulo 1 foi gravado antes do adiamento."
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política/dívidas",
+  "duracao": 36.4,
+  "assunto": "Desenrola 3.0 aprovado no Senado (16/12) com inclusão de MEIs — MP 1.393/2026: União pode usar até R$ 15 bi para comprar dívidas de valor original abaixo de R$ 10 mil, atrasadas de 720 a 1.645 dias em 25/09/2026, com desconto mínimo de 90% (Agência Senado, ND Mais, Mix Vale); texto volta à Câmara (Senado tirou o aumento de multas a combustíveis) e depois vai à sanção; Duarte Jr. (Avante-MA): 'É bom para o consumidor porque ele consegue resolver seu problema, tirar juros e multa.' x Kim Kataguiri (Missão-SP): 'A gente está querendo fazer a terceira edição do fracasso…' (Agência Câmara, 15/12)",
+  "spec": "specs/2026-12-17_06h.json",
+  "video": "videos/2026-12-17_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 472376333,
+   "youtube": 472376346
+  },
+  "agendado": "2026-12-17T06:00:00-03:00",
+  "obs": "Outros candidatos: PL dos Mercados Digitais (big techs, 39 a 34, vai à sanção) — sem falas diretas nas matérias abertas. O 90% é deságio mínimo dos credores sobre as carteiras vendidas à União, não desconto automático ao devedor: o vídeo diz 'o governo compra a dívida com no mínimo 90% de desconto'. Leilão previsto para jan/2027 só na Agência Câmara: fora do vídeo. 1ª versão 41,6 s: enxugada para 36,4 s; aviso restante só no big_fact com voice2 (8 s, texto muda na tela). Adicionado MEI→'mêi' no textnorm."
  }
 ]
