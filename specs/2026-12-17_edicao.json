@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-17_edicao",
+  "periodo": "qui · 17/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: dívida de até dez mil reais, canetas manipuladas barradas, um boato falso e a decisão do Mourinho.",
+  "outro": "Se inscreve: amanhã tem o prazo do décimo terceiro... e às nove e meia, a edição de sexta.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-17_06h_instagram_tiktok.mp4",
+      "titulo": "Desenrola 3.0 com MEI: quem ganha e quem paga",
+      "area": "dívidas",
+      "dado": "R$ 10 MIL",
+      "cor": "green"
+    },
+    {
+      "video": "videos/2026-12-17_11h_instagram_tiktok.mp4",
+      "titulo": "Anvisa barra insumo de caneta manipulada",
+      "area": "saúde",
+      "dado": "270 DIAS",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-17_13h_instagram_tiktok.mp4",
+      "titulo": "É falso que vídeo mostra briga na BYD",
+      "area": "verdade ou mentira",
+      "dado": "MENTIRA",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-17_18h_instagram_tiktok.mp4",
+      "titulo": "Mourinho crava: Endrick fica no Real Madrid",
+      "area": "futebol",
+      "dado": "NÃO SAI",
+      "cor": "blue"
+    }
+  ]
+}
