@@ -1182,5 +1182,19 @@
   },
   "agendado": "2026-12-17T11:00:00-03:00",
   "obs": "Outros candidatos: INSS reduz espera para 21 dias; Aneel tarifa por horário. Fora do vídeo por divergência entre fontes: data em que a suspensão começa (CNN: quando o ato for publicado; ICL: imediata; Mix Vale: ainda não se sabe), nome do relator (Daniel Pereira x Daniel Meirelles) e a divisão das 341 amostras (CNN 63 clandestinas x 277 em Mix Vale/Agora RN). Sem foto: as da Agência Brasil sobre canetas mostram pessoa aplicando a injeção ou têm crédito de terceiros. Voz: 'semaglutida/tirzepatida' falha no Chatterbox (ratio 0,64–0,80) — tirados da fala, ficam só na tela/legenda do post. 1ª versão 48,3 s (94 palavras), 2ª 42,8 s, final 67 palavras = 37,8 s; avisos restantes de cena 5,5–6,5 s."
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 73.5,
+  "area": "trabalho/checagem",
+  "assunto": "Verdade ou mentira #14: é falso que vídeo mostra briga entre baianos e chineses no refeitório da BYD em Camaçari (BA) — cena gravada em set/2019 numa obra de usina de gás na Rússia (Amur), já atribuída a Singapura em 2019; posts com 131 mil views no X (Aos Fatos) e 665+ compartilhamentos no Instagram (Lupa); checado por Lupa (15/12), Aos Fatos e Boatos.org (16/12); nota BYD: 'as imagens não têm qualquer relação com a companhia ou suas instalações'; caso real: operários chineses de terceirizada ~8 h no telhado (11/12) cobrando salários e BYD rompeu com a Falcão Engenharia com prazo de 48 h (Terra/Estadão Conteúdo, 15/12); fecho: 'chegou no grupo do trabalho? manda de volta'",
+  "metricool_ids": [
+   473034935
+  ],
+  "video": "videos/2026-12-17_13h_instagram_tiktok.mp4",
+  "spec": "specs/2026-12-17_13h.json"
  }
 ]
