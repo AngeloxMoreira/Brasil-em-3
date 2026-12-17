@@ -1196,5 +1196,21 @@
   ],
   "video": "videos/2026-12-17_13h_instagram_tiktok.mp4",
   "spec": "specs/2026-12-17_13h.json"
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 55.5,
+  "ranking": 1,
+  "nota": 21,
+  "assunto": "Mourinho crava que Endrick fica no Real Madrid e rebate o empresário Frederico Pena, que reclamou da falta de minutos (170 min em 9 jogos): 'Se o agente dele lhe desse um pouco de tranquilidade psicológica, talvez ele jogasse mais' (coletiva de 16/12, via Estadão); contrato até 2030, Milan de olho (Placar, Estadão Conteúdo/O Liberal, CNN Brasil)",
+  "posts": {
+   "instagram_tiktok": "473393833",
+   "youtube": "473393850"
+  }
  }
 ]
