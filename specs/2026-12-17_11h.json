@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-17_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Anvisa · Diretoria Colegiada 16/12 · CNN Brasil, Agência Brasil, Mix Vale",
+ "keywords": [
+  "caneta",
+  "manipulada",
+  "270",
+  "341",
+  "remédio",
+  "registrada",
+  "liberado"
+ ],
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Caneta manipulada: a Anvisa barrou o insumo por 270 dias.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "Caneta *manipulada*:",
+     "insumo barrado",
+     "por *270 dias*"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... foi ontem. Vale pras farmácias de manipulação.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "16/12",
+      "text": "Anvisa rejeita regras e suspende importação para canetas manipuladas",
+      "cue": "Olha"
+     },
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "16/12",
+      "text": "Anvisa proíbe importação de insumos para canetas emagrecedoras",
+      "cue": "ontem"
+     },
+     {
+      "source": "Mix Vale",
+      "domain": "mixvale.com.br",
+      "date": "16/12",
+      "text": "Anvisa suspende insumos de canetas após levantamento com 341 amostras",
+      "cue": "farmácias"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Motivo? Das 341 canetas apreendidas, teve frasco sem remédio.",
+   "legenda": false,
+   "params": {
+    "title": "Apreendidas e analisadas em 2026",
+    "big_text": "341",
+    "sub_text": "TEVE FRASCO SEM REMÉDIO",
+    "sub_cue": "frasco",
+    "color": "red",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "das",
+    "fundo": "vinho"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "As farmácias reclamam: dizem que pune as sérias junto com as irregulares.",
+   "legenda": false,
+   "params": {
+    "name": "Anme",
+    "role": "associação das farmácias de manipulação de estéreis",
+    "initials": "AN",
+    "color": "blue",
+    "quote": "…penaliza indistintamente empresas regulares e irregulares",
+    "source": "via Agência Brasil · 16/12"
+   }
+  },
+  {
+   "type": "versus",
+   "voice": "Na prática: a registrada segue normal. A manipulada, só com insumo liberado.",
+   "legenda": false,
+   "params": {
+    "header": "O QUE MUDA PRA VOCÊ",
+    "vs_text": "X",
+    "left": {
+     "label": "REGISTRADA",
+     "lines": [
+      "VENDA NORMAL"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "registrada"
+    },
+    "right": {
+     "label": "MANIPULADA",
+     "lines": [
+      "SÓ INSUMO",
+      "JÁ LIBERADO"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "manipulada"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Conhece quem usa a manipulada? Manda pra ela: pergunta na farmácia se o insumo foi liberado.",
+   "legenda": false,
+   "params": {
+    "title": "Antes de comprar a manipulada",
+    "big_text": "PERGUNTE",
+    "sub_text": "O INSUMO FOI LIBERADO?",
+    "sub_cue": "pergunta",
+    "color": "green",
+    "icon": "check",
+    "icon_color": "white",
+    "cue": "manda",
+    "text2": [
+     "Quem usa caneta manipulada?",
+     "Manda *antes da próxima compra*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "caption_fix": {
+  "emagrecidora": "emagrecedora",
+  "ANVISA": "Anvisa"
+ },
+ "post": {
+  "instagram": "Caneta emagrecedora manipulada: a Anvisa suspendeu por 270 dias a importação dos insumos usados pelas farmácias de manipulação (semaglutida e tirzepatida).\nA decisão foi da diretoria da agência em 16/12. Canetas industrializadas e registradas continuam à venda normalmente; as farmácias só podem usar insumo já liberado ou aprovado em teste do INCQS/Fiocruz (CNN Brasil, Agência Brasil). Num levantamento com 341 canetas apreendidas em 2026, houve frasco sem o princípio ativo (Mix Vale). A associação das farmácias de manipulação (Anme) diz que a medida \"penaliza indistintamente empresas regulares e irregulares\".\nVocê conhece alguém que usa caneta manipulada?\nFonte: Anvisa via CNN Brasil, Agência Brasil e Mix Vale (16/12)\n#brasilem3 #noticias #anvisa #canetaemagrecedora #saude",
+  "tiktok_title": "Caneta emagrecedora manipulada: Anvisa barra insumo por 270 dias",
+  "tiktok": "Anvisa suspende por 270 dias a importação de semaglutida e tirzepatida para farmácias de manipulação. Canetas registradas seguem à venda. Fonte: CNN Brasil, Agência Brasil, Mix Vale. #brasilem3 #noticias #anvisa #canetaemagrecedora #saude",
+  "youtube_title": "Caneta emagrecedora manipulada: Anvisa barra insumo por 270 dias #shorts",
+  "youtube_desc": "Caneta emagrecedora manipulada: a diretoria da Anvisa decidiu nesta quarta-feira (16/12) suspender por 270 dias a importação de insumos farmacêuticos ativos usados por farmácias de manipulação para fazer as canetas, como semaglutida e tirzepatida. Na mesma reunião, rejeitou a proposta de novas regras para a manipulação. As canetas industrializadas e registradas continuam à venda normalmente. As farmácias podem usar o insumo já liberado pela agência; o que foi importado e ainda não foi liberado só pode ser usado depois de análise satisfatória do INCQS (Fiocruz). Levantamento com 341 canetas apreendidas em 2026 encontrou frascos sem o princípio ativo. O diretor-presidente da Anvisa, Leandro Safatle: \"Não se trata de impedir o acesso aos tratamentos, mas de garantir que esse acesso ocorra de forma segura e responsável\" (CNN Brasil). A Anme, associação das farmácias de manipulação de preparações estéreis, diz que a medida \"penaliza indistintamente empresas regulares e irregulares\" (Agência Brasil).\nFontes: CNN Brasil (16/12), Agência Brasil (16/12), Mix Vale (16/12), Agora RN (16/12), ICL Notícias/Folhapress (16/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #anvisa #canetaemagrecedora #shorts",
+  "youtube_tags": [
+   "caneta emagrecedora",
+   "Anvisa",
+   "semaglutida",
+   "tirzepatida",
+   "farmácia de manipulação",
+   "notícias"
+  ],
+  "first_comment": "Você conhece alguém que usa caneta manipulada? Conta aqui 👇"
+ }
+}
