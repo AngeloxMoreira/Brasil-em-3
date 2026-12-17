@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-17_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Lupa (15/12/2026) · Aos Fatos (16/12/2026) · Boatos.org (16/12/2026) · Terra/Estadão Conteúdo (15/12/2026)",
+ "keywords": [
+  "Mentira",
+  "BYD",
+  "Rússia",
+  "2019",
+  "131",
+  "Singapura",
+  "oito",
+  "48",
+  "Lens"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "byd": "BYD",
+  "BID": "BYD",
+  "BYDE": "BYD",
+  "bid": "BYD",
+  "lupa": "Lupa",
+  "aos fatos": "Aos Fatos",
+  "Lens": "Lens",
+  "lens": "Lens",
+  "Cingapura": "Singapura",
+  "camaçari": "Camaçari",
+  "Camassari": "Camaçari",
+  "Olhe": "Olha",
+  "posto": "post",
+  "Baid": "BYD",
+  "Bite": "BYD",
+  "Baite": "BYD",
+  "Bwaidi": "BYD",
+  "Biuaidi": "BYD",
+  "BUAID": "BYD",
+  "xis": "X",
+  "Xis": "X",
+  "Camasari": "Camaçari",
+  "oosfatos": "Aos Fatos"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Briga de baianos com chineses no refeitório da BYD, em Camaçari?",
+   "params": {
+    "lines": [
+     "Briga de *baianos*",
+     "e *chineses*",
+     "na fábrica da *BYD*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Esse vídeo passou de 131 mil visualizações só no X. Verdade ou mentira?",
+   "voice2": "Mentira. A briga é de 2019... e foi na Rússia.",
+   "params": {
+    "claim": "Vídeo mostra briga entre baianos e chineses no refeitório da BYD em Camaçari (BA)",
+    "who": "post que viralizou no X e no Instagram",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Lupa, o Aos Fatos e o Boatos.org checaram... e acharam a mesma origem.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "15/12/2026",
+      "text": "É falso que vídeo de briga entre trabalhadores mostre protesto na fábrica da BYD…",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "16/12/2026",
+      "text": "Vídeo de briga em refeitório não foi gravado em fábrica da BYD na Bahia",
+      "cue": "Fatos"
+     },
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "16/12/2026",
+      "text": "Vídeo de briga atribuído à fábrica da BYD em Camaçari é antigo…",
+      "cue": "Boatos"
+     }
+    ]
+   }
+  },
+  {
+   "type": "versus",
+   "voice": "A cena é de 2019, numa obra de usina de gás na Rússia. Detalhe: na época, já disseram que era em Singapura.",
+   "params": {
+    "header": "DE ONDE É O VÍDEO",
+    "left": {
+     "label": "O post diz",
+     "lines": [
+      "BYD",
+      "Camaçari (BA)",
+      "dezembro"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "cena"
+    },
+    "right": {
+     "label": "Na real",
+     "lines": [
+      "obra de usina",
+      "Rússia",
+      "set. de 2019"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "Rússia"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "A BYD, em nota, foi direta: as imagens não têm qualquer relação com a empresa.",
+   "params": {
+    "name": "BYD Brasil",
+    "role": "em nota sobre o vídeo",
+    "initials": "BYD",
+    "color": "yellow",
+    "quote": "…as imagens não têm qualquer relação com a companhia ou suas instalações.",
+    "source": "via Aos Fatos e Boatos.org"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "O protesto existiu, tá? Na sexta, operários chineses de uma terceirizada passaram umas oito horas no telhado da fábrica, cobrando salário.",
+   "params": {
+    "title": "O que aconteceu de verdade",
+    "big_text": "8 HORAS",
+    "sub_text": "NO TELHADO · SALÁRIO ATRASADO",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "oito",
+    "sub_cue": "telhado"
+   },
+   "legenda": false
+  },
+  {
+   "type": "headline",
+   "voice": "Na terça, a BYD rompeu com a empreiteira e deu 48 horas pra ela acertar com os trabalhadores.",
+   "params": {
+    "source": "Terra (Estadão Conteúdo)",
+    "text": "BYD rompe com empreiteira após protesto de operários chineses em Camaçari",
+    "url": "terra.com.br/noticias/byd-rompe-com-empreiteira",
+    "date": "15/12/2026",
+    "mark": "rompe empreiteira",
+    "cue": "rompeu"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Joga um quadro do vídeo na busca reversa, tipo o Google Lens. Foi assim que as agências acharam o original.",
+   "voice2": "Se esse vídeo chegou no grupo do trabalho... manda esse aqui de volta: a briga é da Rússia, de 2019.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "BUSCA REVERSA",
+    "sub_text": "UM QUADRO DO VÍDEO NO GOOGLE LENS",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "reversa",
+    "sub_cue": "Lens",
+    "text2": [
+     "Chegou no grupo",
+     "do trabalho?",
+     "*Manda esse vídeo*",
+     "*de volta*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Briga na fábrica da BYD? Verdade ou mentira #14",
+  "tiktok": "Vídeo de briga entre baianos e chineses no refeitório da BYD em Camaçari (BA)? É mentira: a cena foi gravada em setembro de 2019 numa obra de usina de gás na Rússia (Lupa, 15/12; Aos Fatos e Boatos.org, 16/12). Os posts passaram de 131 mil visualizações no X. O protesto real foi outro: operários chineses de uma terceirizada ficaram cerca de 8 horas no telhado da fábrica cobrando salários, e a BYD rompeu o contrato com a empreiteira (Terra/Estadão Conteúdo, 15/12). Fonte: Lupa, Aos Fatos, Boatos.org. #byd #verdadeoumentira #fakenews #camacari #brasilem3"
+ }
+}
