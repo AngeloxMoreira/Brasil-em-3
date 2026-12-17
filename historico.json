@@ -1212,5 +1212,45 @@
    "instagram_tiktok": "473393833",
    "youtube": "473393850"
   }
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 75.9,
+  "assunto": "O dia em 3: Mourinho crava que Endrick fica no Real Madrid e rebate o empresário (170 min em 9 jogos; quote via Estadão) — futebol primeiro; Desenrola 3.0 com MEI: Câmara rejeitou as emendas do Senado na madrugada de 17/12 e o texto vai à sanção — dívidas até R$ 10 mil com 720 a 1.645 dias de atraso, leilão previsto para janeiro (Agência Câmara, Amazonas Atual/Estadão Conteúdo); Anvisa suspende por 270 dias a importação de insumos para canetas manipuladas, registradas seguem à venda (CNN Brasil, Agência Brasil); o que vem amanhã: sexta 18/12 é o prazo da 2ª parcela do 13º (dia 20 cai no domingo; TNH1/Folhapress, Jornal Contábil, ICL)",
+  "spec": "specs/2026-12-17_21h.json",
+  "carrossel": "specs/2026-12-17_carrossel.json",
+  "video": "videos/2026-12-17_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 473673058,
+   "instagram_carrossel": 473673079
+  },
+  "metricool_uuid": {
+   "tiktok": "-4848030501180978473",
+   "instagram_carrossel": "5779088218847136412"
+  },
+  "agendado": "2026-12-17T21:00:00-03:00",
+  "obs": "Fato novo do dia: a Câmara concluiu o Desenrola 3.0 (o 06h dizia que voltava à Câmara). '2 anos' de atraso corrigido para 720 a 1.645 dias. Avisos de cena >5 s (recap3 20 s, big_fact com voice2 13,6 s) iguais aos dos dias anteriores. Carrossel: 2ª linha dos slides 3 e 4 cortada na 1ª versão, encurtada."
+ },
+ {
+  "data": "2026-12-17",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 205.5,
+  "assunto": "Edição do dia 17/12: Desenrola com MEI (06h), canetas manipuladas (11h), verdade ou mentira #14 briga falsa na BYD (13h), Endrick fica no Real (18h, modelo v3); intro sem 'BYD'/'Endrick' (voz falhava, ratio 0,74–0,83); outro: prazo do 13º amanhã e a edição de sexta",
+  "spec": "specs/2026-12-17_edicao.json",
+  "video": "videos/semana/2026-12-17_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 473679190
+  },
+  "metricool_uuid": {
+   "youtube": "-5961501034261492783"
+  },
+  "agendado": "2026-12-17T21:30:00-03:00"
  }
 ]
