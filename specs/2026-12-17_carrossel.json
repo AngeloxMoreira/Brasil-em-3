@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-17_carrossel",
+ "data": "QUI · 17/12/2026",
+ "items": [
+  {
+   "area": "Futebol",
+   "titulo": "Mourinho crava: Endrick fica no Real Madrid",
+   "big": "NÃO SAI",
+   "linhas": [
+    "Empresário reclamou de 170 minutos em 9 jogos na temporada",
+    "Mourinho rebateu na coletiva; contrato vai até 2030 e o Milan está de olho"
+   ],
+   "fonte": "Estadão · Placar · 16-17/12",
+   "cor": "blue",
+   "icon": "check"
+  },
+  {
+   "area": "Dívidas",
+   "titulo": "Desenrola 3.0 com MEI vai à sanção",
+   "big": "R$ 10 MIL",
+   "linhas": [
+    "Câmara aprovou hoje: dívidas de até R$ 10 mil com 720 a 1.645 dias de atraso",
+    "Falta a sanção; leilão das dívidas previsto para janeiro"
+   ],
+   "fonte": "Agência Câmara · Estadão Conteúdo · 17/12",
+   "cor": "green",
+   "icon": "coin"
+  },
+  {
+   "area": "Saúde",
+   "titulo": "Anvisa barra insumo de caneta manipulada",
+   "big": "270 DIAS",
+   "linhas": [
+    "Importação de insumos para farmácias de manipulação suspensa por 270 dias",
+    "Registradas seguem à venda: pergunte se o insumo foi liberado"
+   ],
+   "fonte": "CNN Brasil · Agência Brasil · 16/12",
+   "cor": "red",
+   "icon": "alert"
+  }
+ ]
+}

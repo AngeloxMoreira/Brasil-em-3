@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-17_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Estadão · Placar · Agência Câmara · Estadão Conteúdo · CNN Brasil · Agência Brasil · Folhapress",
+ "keywords": [
+  "Endrick",
+  "Mourinho",
+  "Real Madrid",
+  "Milan",
+  "170",
+  "Desenrola",
+  "sanção",
+  "Câmara",
+  "MEI",
+  "dez mil",
+  "Anvisa",
+  "270 dias",
+  "manipulada",
+  "insumo",
+  "amanhã",
+  "13º",
+  "segunda parcela",
+  "sexta"
+ ],
+ "caption_fix": {
+  "Endric": "Endrick",
+  "Endrique": "Endrick",
+  "Mourinhu": "Mourinho",
+  "Real Madri": "Real Madrid",
+  "mêi": "MEI",
+  "Mêi": "MEI",
+  "mêis": "MEIs",
+  "Desenrolá": "Desenrola",
+  "décimo terceiro": "13º",
+  "Décimo terceiro": "13º",
+  "Anvisá": "Anvisa"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Mourinho bateu o martelo... o Endrick fica no Real Madrid. Ou seja: se o Milan queria levar o garoto, vai ter que esperar.",
+   "voice2": "Segundo: o Desenrola com MEI passou na Câmara hoje e vai pra sanção. E o terceiro: a Anvisa barrou por duzentos e setenta dias o insumo das canetas manipuladas. A registrada segue normal, tá?",
+   "params": {
+    "items": [
+     {
+      "title": "Endrick fica no Real",
+      "big": "NÃO SAI",
+      "line": "Mourinho rebate o empresário",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Desenrola 3.0",
+      "big": "SANÇÃO",
+      "line": "Câmara aprova com MEI incluído",
+      "color": "green",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Canetas manipuladas",
+      "big": "270 DIAS",
+      "line": "Anvisa barra o insumo importado",
+      "color": "red",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "O empresário reclamou: cento e setenta minutos em nove jogos. Olha a resposta do Mourinho.",
+   "params": {
+    "name": "José Mourinho",
+    "role": "técnico do Real Madrid · coletiva de 16/12",
+    "initials": "JM",
+    "color": "blue",
+    "quote": "Se o agente dele lhe desse um pouco de tranquilidade psicológica, talvez ele jogasse mais",
+    "source": "via Estadão"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "No Desenrola, aí que tá: vale pra dívida de até dez mil reais, com uns dois a quatro anos e meio de atraso. E o MEI entrou.",
+   "params": {
+    "title": "Desenrola 3.0 · o que passou",
+    "cards": [
+     {
+      "big": "R$ 10 mil",
+      "small": "DÍVIDA ATÉ",
+      "color": "green",
+      "cue": "dez"
+     },
+     {
+      "big": "720 A 1.645",
+      "small": "DIAS DE ATRASO",
+      "color": "yellow",
+      "cue": "atraso"
+     },
+     {
+      "big": "MEI",
+      "small": "INCLUÍDO",
+      "color": "blue",
+      "cue": "entrou"
+     }
+    ]
+   }
+  },
+  {
+   "type": "repercussao",
+   "legenda": false,
+   "voice": "Ainda não dá pra negociar. Falta o presidente sancionar... e o leilão das dívidas tá previsto pra janeiro.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Câmara",
+      "domain": "camara.leg.br",
+      "date": "17/12",
+      "text": "Câmara aprova MP do Desenrola Brasil 3.0; texto segue para sanção presidencial",
+      "cue": "negociar"
+     },
+     {
+      "source": "Amazonas Atual",
+      "domain": "amazonasatual.com.br",
+      "date": "17/12",
+      "text": "Câmara rejeita alterações e aprova o Desenrola 3.0 com renegociação para MEI",
+      "cue": "sancionar"
+     }
+    ]
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Na caneta, na prática: a registrada continua à venda. A manipulada, só com insumo já liberado.",
+   "params": {
+    "header": "CANETAS: O QUE MUDA",
+    "vs_text": "X",
+    "left": {
+     "label": "REGISTRADA",
+     "lines": [
+      "VENDA NORMAL"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "registrada"
+    },
+    "right": {
+     "label": "MANIPULADA",
+     "lines": [
+      "SÓ INSUMO",
+      "JÁ LIBERADO"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "manipulada"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Sexta, dezoito, é o último dia pra empresa pagar a segunda parcela do décimo terceiro.",
+   "voice2": "O prazo era dia vinte... só que cai num domingo. E essa parcela já vem com desconto de INSS.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "SEXTA, 18/12",
+    "sub_text": "PRAZO DA 2ª PARCELA DO 13º",
+    "sub_cue": "segunda",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Dia 20 cai no domingo:",
+     "*paga até sexta*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pro amigo MEI que tá com conta atrasada.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Endrick fica",
+      "color": "blue"
+     },
+     {
+      "label": "Desenrola com MEI",
+      "color": "green"
+     },
+     {
+      "label": "Canetas manipuladas",
+      "color": "red"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Endrick, Desenrola e canetas",
+  "tiktok": "Os 3 assuntos de 17/12: Mourinho crava que Endrick fica no Real Madrid e rebate o empresário, que reclamou de 170 minutos em 9 jogos (Estadão, Placar); a Câmara aprovou o Desenrola 3.0 com MEIs e o texto vai à sanção — dívidas de até R$ 10 mil atrasadas de 720 a 1.645 dias, leilão previsto para janeiro (Agência Câmara, Estadão Conteúdo); e a Anvisa suspendeu por 270 dias a importação de insumos para canetas emagrecedoras manipuladas — as registradas seguem à venda (CNN Brasil, Agência Brasil). Amanhã, sexta (18/12), é o prazo da 2ª parcela do 13º (Folhapress). #brasilem3 #noticias #resumododia #endrick #desenrola #13salario"
+ }
+}
