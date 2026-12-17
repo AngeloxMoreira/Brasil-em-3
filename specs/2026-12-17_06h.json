@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-17_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Agência Senado · ND Mais · Mix Vale (16-17/12) · Agência Câmara (15/12)",
+ "keywords": [
+  "10 mil",
+  "dez",
+  "Desenrola",
+  "MEI",
+  "noventa",
+  "desconto",
+  "dois",
+  "quinze",
+  "juros",
+  "multa",
+  "fracasso",
+  "Câmara",
+  "sanção"
+ ],
+ "caption_fix": {
+  "Mei": "MEI",
+  "mei": "MEI",
+  "Meis": "MEIs",
+  "Desenrolar": "Desenrola",
+  "do Arte": "Duarte",
+  "Katagiri": "Kataguiri",
+  "meio": "MEI"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Dívida de até dez mil reais: o Senado aprovou ontem o Desenrola com MEI.",
+   "params": {
+    "lines": [
+     "Dívida até *R$ 10 mil*:",
+     "*Desenrola* aprovado",
+     "agora com *MEI*"
+    ],
+    "icon": "coin",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "O governo compra a dívida do banco... com no mínimo noventa por cento de desconto.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Senado",
+      "domain": "senado.leg.br",
+      "date": "16/12",
+      "text": "Desenrola 3.0 é aprovado com inclusão de MEIs na renegociação de dívidas",
+      "cue": "governo"
+     },
+     {
+      "source": "ND Mais",
+      "domain": "ndmais.com.br",
+      "date": "16/12",
+      "text": "Desenrola 3.0 libera R$ 15 bilhões com descontos de 90% e inclui MEIs…",
+      "cue": "banco"
+     },
+     {
+      "source": "Mix Vale",
+      "domain": "mixvale.com.br",
+      "date": "17/12",
+      "text": "Senado aprova Desenrola 3.0 com MEIs; texto volta à Câmara",
+      "cue": "noventa"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Vale pra atraso de mais de dois anos. Teto: quinze bilhões.",
+   "params": {
+    "header": "Quem ganha e quem paga",
+    "left": {
+     "label": "Quem deve",
+     "lines": [
+      "até R$ 10 mil",
+      "atraso de 2+ anos",
+      "MEI incluído"
+     ],
+     "cue": "Vale"
+    },
+    "right": {
+     "label": "Quem paga",
+     "lines": [
+      "até R$ 15 bi",
+      "da União",
+      "desconto de 90%"
+     ],
+     "cue": "teto"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Duarte Júnior, do Avante, defende: tira juros e multa.",
+   "params": {
+    "name": "Duarte Jr.",
+    "role": "deputado federal (Avante-MA), no plenário",
+    "initials": "DJ",
+    "color": "green",
+    "quote": "É bom para o consumidor porque ele consegue resolver seu problema, tirar juros e multa.",
+    "source": "via Agência Câmara · 15/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "quote",
+   "voice": "Kim Kataguiri, do Missão, critica: terceira edição do fracasso.",
+   "params": {
+    "name": "Kim Kataguiri",
+    "role": "deputado federal (Missão-SP), no plenário",
+    "initials": "KK",
+    "color": "red",
+    "quote": "A gente está querendo fazer a terceira edição do fracasso…",
+    "source": "via Agência Câmara · 15/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Ainda não dá pra negociar, tá? A Câmara vota de novo.",
+   "voice2": "Conhece MEI com conta atrasada? Manda pra ele.",
+   "params": {
+    "title": "Próximo passo",
+    "big_text": "CÂMARA",
+    "sub_text": "VOTA DE NOVO · DEPOIS, SANÇÃO",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "Câmara",
+    "sub_cue": "novo",
+    "text2": [
+     "MEI com dívida",
+     "atrasada?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Quando a Câmara votar, a gente conta.",
+ "cta_yt": "Esse foi o Brasil em três. Quando a Câmara votar, a gente conta.",
+ "post": {
+  "instagram": "Dívida atrasada de até R$ 10 mil: o Desenrola 3.0 passou no Senado e agora inclui MEI.\nA União pode usar até R$ 15 bilhões para comprar dívidas de bancos e lojas com desconto mínimo de 90%; valem dívidas atrasadas há mais de 2 anos e menos de 4 anos e meio (contando de 25/09/2026). Ainda não dá para negociar: o texto volta à Câmara e depois vai à sanção.\nDuarte Jr. (Avante-MA) diz que o consumidor consegue tirar juros e multa; Kim Kataguiri (Missão-SP) chama de \"terceira edição do fracasso\".\nConhece um MEI com conta atrasada? Manda pra ele.\nFonte: Agência Senado, Agência Câmara, ND Mais, Mix Vale\n#brasilem3 #noticias #desenrola #dividas #mei",
+  "instagram_first_comment": "Você ou alguém da família tem dívida atrasada há mais de 2 anos?",
+  "tiktok_title": "Desenrola 3.0 aprovado no Senado: MEI entra",
+  "tiktok": "Desenrola 3.0: o Senado aprovou (16/12) a renegociação de dívidas de até R$ 10 mil, agora com MEIs. A União pode gastar até R$ 15 bi para comprar dívidas com desconto mínimo de 90%. O texto volta à Câmara. Fonte: Agência Senado, Agência Câmara, ND Mais. #brasilem3 #noticias #desenrola #dividas #mei",
+  "youtube_title": "Desenrola 3.0 aprovado no Senado: dívidas de até R$ 10 mil e MEI incluído #shorts",
+  "youtube_desc": "Desenrola 3.0: o Senado aprovou na quarta-feira (16/12) a medida provisória 1.393/2026, que cria a nova fase do programa de renegociação de dívidas, agora com microempreendedores individuais (MEIs) ao lado das pessoas físicas.\nA União pode destinar até R$ 15 bilhões para comprar de bancos, lojas e prestadores de serviço dívidas com valor original abaixo de R$ 10 mil, atrasadas há mais de 720 e menos de 1.645 dias em 25/09/2026. Na seleção dos credores, têm prioridade os maiores descontos, com mínimo de 90% sobre o valor das carteiras. Depois da compra, o devedor pode pagar à vista ou parcelado, em condições definidas pelo Conselho Monetário Nacional. O programa vai até 30/06/2028.\nComo os senadores mudaram o texto (retiraram o aumento de multas para o setor de combustíveis), a MP volta à Câmara antes de ir à sanção. Ainda não há data para a negociação.\nNa votação da Câmara (15/12), o deputado Duarte Jr. (Avante-MA) disse: \"É bom para o consumidor porque ele consegue resolver seu problema, tirar juros e multa.\" O deputado Kim Kataguiri (Missão-SP) criticou: \"A gente está querendo fazer a terceira edição do fracasso.\"\nFontes: Agência Senado, Agência Câmara, ND Mais, Mix Vale.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #desenrola #shorts",
+  "youtube_tags": [
+   "Desenrola 3.0",
+   "Desenrola Brasil",
+   "renegociação de dívidas",
+   "MEI",
+   "Senado",
+   "nome sujo",
+   "notícias"
+  ]
+ }
+}
