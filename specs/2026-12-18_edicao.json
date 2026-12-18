@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18_edicao",
+  "periodo": "sex · 18/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: atacante que quer sair do Real, Bolsa Família maior em 2027, nova identidade no INSS e golpe de Natal.",
+  "outro": "Se inscreve: todo dia, às nove e meia da noite, tem a edição completa. Amanhã tem a de sábado.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-18_06h_instagram_tiktok.mp4",
+      "titulo": "Orçamento 2027: Bolsa Família 15% maior",
+      "area": "política",
+      "dado": "+15%",
+      "cor": "green"
+    },
+    {
+      "video": "videos/2026-12-18_11h_instagram_tiktok.mp4",
+      "titulo": "INSS: biometria só pela nova identidade",
+      "area": "previdência",
+      "dado": "14 DIAS",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-18_13h_instagram_tiktok.mp4",
+      "titulo": "É golpe o kit de Natal da Sadia",
+      "area": "verdade ou mentira",
+      "dado": "MENTIRA",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-18_18h_instagram_tiktok.mp4",
+      "titulo": "Endrick diz que quer sair do Real Madrid",
+      "area": "futebol",
+      "dado": "QUERO SAIR",
+      "cor": "blue"
+    }
+  ]
+}

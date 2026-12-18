@@ -1,0 +1,221 @@
+{
+ "id": "2026-12-18_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Correio · Terra · Lance! · Agência Brasil · O Tempo · Exame · Ministério da Previdência · Real Madrid",
+ "keywords": [
+  "Endrick",
+  "Real Madrid",
+  "Milan",
+  "sair",
+  "Bolsa Família",
+  "quinze por cento",
+  "emendas",
+  "sanção",
+  "INSS",
+  "biometria",
+  "identidade",
+  "primeiro de janeiro",
+  "domingo",
+  "Deportivo"
+ ],
+ "caption_fix": {
+  "Endric": "Endrick",
+  "Endrique": "Endrick",
+  "Real Madri": "Real Madrid",
+  "Mourinhu": "Mourinho",
+  "Deportívo": "Deportivo",
+  "Ávila": "Ávila",
+  "Endre": "Endrick",
+  "Morinho": "Mourinho",
+  "Wendrick": "o Endrick",
+  "Endreet": "Endrick",
+  "orçamento": "Orçamento"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Endrick quer sair do Real Madrid... um dia depois do Mourinho dizer que ele ficava.",
+   "voice2": "Segundo: o Orçamento de dois mil e vinte e sete reserva Bolsa Família quinze por cento maior. E o terceiro: daqui a catorze dias, o INSS só aceita biometria nova pela nova identidade.",
+   "params": {
+    "items": [
+     {
+      "title": "Endrick quer sair",
+      "big": "\"QUERO SAIR\"",
+      "line": "Um dia depois do Mourinho",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Orçamento 2027",
+      "big": "+15%",
+      "line": "Bolsa Família maior no ano que vem",
+      "color": "green",
+      "cue": "Segundo"
+     },
+     {
+      "title": "INSS e nova identidade",
+      "big": "1º/01",
+      "line": "Biometria nova só pela CIN",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Foi na saída do jogo da Copa do Rei, ontem. Olha o que ele disse.",
+   "params": {
+    "name": "Endrick",
+    "role": "atacante do Real Madrid · zona mista, 17/12",
+    "initials": "E",
+    "color": "blue",
+    "quote": "Eu quero sair, quero ter minutos e jogar.",
+    "source": "via Correio"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Aí que tá: uns duzentos e sessenta minutos em dez jogos. E o Milan estuda pagar até oitenta milhões de euros.",
+   "params": {
+    "title": "Endrick no Real · a temporada",
+    "cards": [
+     {
+      "big": "~260",
+      "small": "MINUTOS",
+      "color": "yellow",
+      "cue": "minutos"
+     },
+     {
+      "big": "10",
+      "small": "JOGOS",
+      "color": "blue",
+      "cue": "jogos"
+     },
+     {
+      "big": "€ 80 MI",
+      "small": "MILAN ESTUDA",
+      "color": "red",
+      "cue": "Milan"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "No Orçamento, as emendas bateram sessenta e oito vírgula sete bilhões... maior valor desde dois mil e catorze.",
+   "voice2": "Agora vai pra sanção. E o reajuste do Bolsa Família é pro ano que vem, tá?",
+   "params": {
+    "title": "ORÇAMENTO 2027 · EMENDAS",
+    "big_text": "R$ 68,7 BI",
+    "sub_text": "MAIOR VALOR DESDE 2014",
+    "sub_cue": "maior",
+    "color": "green",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "emendas",
+    "text2": [
+     "Próximo passo:",
+     "*sanção*"
+    ]
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "No INSS, na prática: a biometria que você já tem no título ou na CNH ainda vale em dois mil e vinte e sete. E quem já recebe segue recebendo.",
+   "params": {
+    "header": "INSS: O QUE MUDA EM 1º/01",
+    "vs_text": "X",
+    "left": {
+     "label": "JÁ RECEBE",
+     "lines": [
+      "SEGUE",
+      "RECEBENDO"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "recebe"
+    },
+    "right": {
+     "label": "VAI PEDIR",
+     "lines": [
+      "BIOMETRIA",
+      "PELA CIN"
+     ],
+     "color": "yellow",
+     "icon": "alert",
+     "cue": "biometria"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E no fim de semana? Domingo, o Real Madrid joga contra o Deportivo, às cinco da tarde de Brasília.",
+   "voice2": "Primeiro jogo depois do pedido do Endrick.",
+   "params": {
+    "title": "O QUE VEM NO FIM DE SEMANA",
+    "big_text": "DOMINGO, 17H",
+    "sub_text": "DEPORTIVO X REAL MADRID",
+    "sub_cue": "Deportivo",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "Domingo",
+    "text2": [
+     "1º jogo depois do",
+     "*pedido do Endrick*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem vai pedir aposentadoria ano que vem.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Endrick quer sair",
+      "color": "blue"
+     },
+     {
+      "label": "Bolsa Família +15%",
+      "color": "green"
+     },
+     {
+      "label": "INSS e nova identidade",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Endrick, Bolsa Família e INSS",
+  "tiktok": "Os 3 assuntos de 18/12: Endrick disse que quer sair do Real Madrid um dia depois de Mourinho afirmar que ele fica — cerca de 260 minutos em 10 jogos, e o Milan estuda pagar até 80 milhões de euros (Correio, Terra, Lance!); o Orçamento 2027 aprovado pelo Congresso reserva Bolsa Família 15% maior e R$ 68,7 bi em emendas, o maior valor desde 2014, e vai à sanção (Agência Brasil, O Tempo); e a partir de 1º/01, biometria nova para pedir aposentadoria, BPC ou Bolsa Família só pela nova identidade (CIN) — quem já recebe não perde o benefício (Exame, Ministério da Previdência). Domingo (20/12), 17h de Brasília: Deportivo x Real Madrid (realmadrid.com). #brasilem3 #noticias #resumododia #endrick #bolsafamilia #inss"
+ }
+}
