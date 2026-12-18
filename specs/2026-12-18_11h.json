@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-18_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Exame · Jornal Contábil · BR104 · Ministério da Previdência Social",
+ "keywords": [
+  "identidade",
+  "biometria",
+  "INSS",
+  "graça",
+  "oitenta",
+  "aposentar",
+  "catorze"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "INSS em catorze dias... a biometria nova, só pela nova identidade.",
+   "legenda": false,
+   "params": {
+    "top_text": "INSS · FALTAM",
+    "big_text": "14",
+    "bottom_text": "DIAS PRA BIOMETRIA SÓ PELA NOVA IDENTIDADE",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... vale pra aposentadoria, BPC e Bolsa Família.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "16/12",
+      "text": "INSS vai exigir novo RG em 2027? Veja quem precisa tirar e quem está dispensado",
+      "cue": "Olha"
+     },
+     {
+      "source": "Jornal Contábil",
+      "domain": "jornalcontabil.com.br",
+      "date": "17/12",
+      "text": "Sem a nova identidade, será possível pedir aposentadoria em 2027?",
+      "cue": "aposentadoria"
+     },
+     {
+      "source": "BR104",
+      "domain": "br104.com.br",
+      "date": "17/12",
+      "text": "Novo documento de identidade muda regras do Bolsa Família, BPC e INSS em 2027…",
+      "cue": "Bolsa"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Título ou CNH com biometria? Ainda vale em 2027 inteiro.",
+   "legenda": false,
+   "params": {
+    "title": "Já tem biometria no título ou na CNH?",
+    "big_text": "VALE EM 2027",
+    "sub_text": "EM 2028, SÓ A NOVA IDENTIDADE",
+    "sub_cue": "inteiro",
+    "color": "blue",
+    "icon": "check",
+    "icon_color": "white",
+    "cue": "vale"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E quem já recebe não perde o benefício. Quem garante é a presidente do INSS.",
+   "legenda": false,
+   "params": {
+    "name": "Ana Cristina Silveira",
+    "role": "presidente do INSS · abril de 2026",
+    "initials": "AS",
+    "color": "blue",
+    "quote": "Não vai haver cessação de benefício, corte de benefício por conta da biometria.",
+    "source": "à Voz do Brasil · via gov.br/previdencia"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "A primeira via é de graça... e quem tem mais de oitenta anos tá dispensado.",
+   "legenda": false,
+   "params": {
+    "src": "assets/fotos/inss_biometria.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "text": "1ª via grátis · 80+ dispensado",
+    "cue": "graça"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Tem alguém aí pra se aposentar em 2027? Manda pra ele... e agenda com calma.",
+   "legenda": false,
+   "params": {
+    "title": "Vai pedir benefício em 2027?",
+    "big_text": "AGENDE A CIN",
+    "sub_text": "1ª VIA GRÁTIS NO SEU ESTADO",
+    "color": "green",
+    "icon": "people",
+    "icon_color": "white",
+    "cue": "aposentar",
+    "sub_cue": "agenda",
+    "text2": [
+     "Quem vai se aposentar aí?",
+     "Manda *antes de janeiro*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Vai pedir aposentadoria, BPC ou Bolsa Família em 2027? A partir de 1º de janeiro, biometria nova só pela nova Carteira de Identidade Nacional (CIN).\nQuem já tem biometria no título de eleitor ou na CNH, feita até o fim de 2026, ainda usa em 2027; em 2028, só a CIN vale. A primeira via é grátis. Quem tem mais de 80 anos, mora no exterior ou em área de difícil acesso, ou não pode se deslocar por saúde está dispensado. Benefício que já está sendo pago não é cortado por causa disso, segundo o INSS.\nTem alguém aí na família que vai se aposentar ano que vem?\nFonte: Exame (16/12), Jornal Contábil e BR104 (17/12); Ministério da Previdência Social\n#brasilem3 #noticias #inss #aposentadoria #novorg",
+  "tiktok_title": "INSS e nova identidade: o que muda em 1º de janeiro",
+  "tiktok": "Nova identidade no INSS: a partir de 1º/1, biometria nova para aposentadoria, BPC e Bolsa Família só pela CIN. Título e CNH valem em 2027; primeira via grátis; mais de 80 anos dispensado. Fonte: Exame, Jornal Contábil, BR104. #brasilem3 #noticias #inss #aposentadoria #novorg",
+  "youtube_title": "INSS e nova identidade: o que muda em 1º de janeiro #shorts",
+  "youtube_desc": "INSS e nova identidade: a partir de 1º de janeiro de 2027, quem vai pedir benefício (aposentadoria, BPC, Bolsa Família e outros) e ainda não tem biometria cadastrada precisa fazer a biometria pela nova Carteira de Identidade Nacional (CIN). A biometria do título de eleitor, da CNH ou do passaporte feita até 31/12/2026 continua valendo em 2027; a partir de 1º de janeiro de 2028, só a CIN é aceita. A primeira via em papel é gratuita (precisa da certidão de nascimento ou casamento; agendamento no órgão de identificação do seu estado). Estão dispensados, com comprovação: pessoas com mais de 80 anos, quem mora no exterior, moradores de áreas de difícil acesso e quem não pode se deslocar por motivo de saúde. Quem já recebe não tem o benefício cortado automaticamente. A presidente do INSS, Ana Cristina Silveira, disse à Voz do Brasil: \"Não vai haver cessação de benefício, corte de benefício por conta da biometria.\" Regras: Portaria SGD/MGI nº 2.907/2026.\nFontes: Exame (16/12), Jornal Contábil (17/12), BR104 (17/12), Ministério da Previdência Social (15/04/2026), Agência Brasil.\nFoto: Fabio Rodrigues-Pozzebom/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #inss #aposentadoria #shorts",
+  "youtube_tags": [
+   "INSS",
+   "nova identidade",
+   "CIN",
+   "biometria INSS",
+   "aposentadoria",
+   "BPC",
+   "Bolsa Família",
+   "notícias"
+  ],
+  "first_comment": "Alguém aí da família já tirou a nova identidade? Conta aqui 👇"
+ },
+ "caption_fix": {}
+}
