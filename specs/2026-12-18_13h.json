@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-18_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Lupa (16/12/2026) · Fato ou Fake via Agência Razão (17/12/2026) · Boatos.org (23/10/2025) · Agência Brasil",
+ "keywords": [
+  "Mentira",
+  "Sadia",
+  "golpe",
+  "10 mil",
+  "39,90",
+  "56,90",
+  "Pix",
+  "vercel",
+  "Magalu",
+  "frete"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "sadia": "Sadia",
+  "Sádia": "Sadia",
+  "lupa": "Lupa",
+  "Boatos.org": "Boatos.org",
+  "boatos.org": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "Vercel": "vercel",
+  "Versel": "vercel",
+  "versel": "vercel",
+  "Vercell": "vercel",
+  "magalu": "Magalu",
+  "Magalú": "Magalu",
+  "pix": "Pix",
+  "Pics": "Pix",
+  "Olhe": "Olha",
+  "posto": "post",
+  "fato ou fake": "Fato ou Fake",
+  "Fato ou Fique": "Fato ou Fake",
+  "sádia": "Sadia",
+  "Bercel": "vercel",
+  "bercel": "vercel",
+  "piz": "Pix",
+  "Piz": "Pix"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Sadia dando kit de Natal de graça... só por responder uma pesquisa?",
+   "params": {
+    "lines": [
+     "*Sadia* dando",
+     "*kit de Natal*",
+     "de graça?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Esse anúncio rodou no Facebook e no Instagram: dez mil kits pra quem responder um quiz. Verdade ou mentira?",
+   "voice2": "Mentira. É golpe, tá?",
+   "params": {
+    "claim": "Sadia distribui 10 mil kits de Natal para quem responder a uma pesquisa",
+    "who": "anúncio que viralizou no Facebook e no Instagram",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Lupa checou na quarta. O Fato ou Fake também... e o Boatos.org já derrubou a versão do ano passado.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "16/12/2026",
+      "text": "Site usa nome da Sadia para aplicar golpe do “kit de natal”",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Agência Razão",
+      "domain": "agenciarazao.com.br",
+      "date": "17/12/2026",
+      "text": "É #FAKE promoção da Sadia de 10 mil kits com produtos de Natal…",
+      "cue": "Fake"
+     },
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "23/10/2025",
+      "text": "É falso que Sadia distribui Kit de Natal 2025 em troca de quiz",
+      "cue": "versão"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E a Sadia respondeu sem rodeio: não tem promoção nenhuma prevista com quiz ou distribuição de kit.",
+   "params": {
+    "name": "Sadia",
+    "role": "em nota à Lupa · 16/12",
+    "initials": "S",
+    "color": "yellow",
+    "quote": "Não temos nenhuma promoção da Sadia prevista para esse período que envolva quiz…",
+    "source": "via Lupa"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Olha como funciona. Depois do quiz vem uma roleta... aí o site pede nome, CPF, WhatsApp e endereço.",
+   "params": {
+    "src": "assets/fotos/natal_golpes.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil/Arquivo",
+    "text": "Quiz, roleta... e seus dados",
+    "cue": "roleta"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "No fim, a cobrança: frete de R$ 39,90 ou R$ 56,90... só no Pix. E o kit não existe.",
+   "params": {
+    "title": "O frete do golpe",
+    "big_text": "R$ 39,90",
+    "sub_text": "OU R$ 56,90 · SÓ NO PIX",
+    "color": "red",
+    "icon": "coin",
+    "icon_color": "yellow",
+    "cue": "39,90",
+    "sub_cue": "Pix"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Detalhe: o site nem é da Sadia, termina em vercel.app. Kit de verdade, só nos sites oficiais.",
+   "params": {
+    "header": "DE QUEM É O SITE",
+    "left": {
+     "label": "O golpe",
+     "lines": [
+      "quizkitnatal…",
+      ".vercel.app"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "termina"
+    },
+    "right": {
+     "label": "A Sadia de verdade",
+     "lines": [
+      "sadia.com.br",
+      "sadiakits.com.br"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "oficiais"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Brinde de marca não cobra frete no Pix. E nesta semana o mesmo truque usou o nome do Magalu.",
+   "voice2": "Sua mãe, sua tia, aquela vizinha que entra em todo sorteio? Manda esse vídeo antes delas pagarem o frete.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "BRINDE NÃO COBRA",
+    "sub_text": "FRETE NO PIX = GOLPE",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "Brinde",
+    "sub_cue": "frete",
+    "text2": [
+     "Mãe, tia, vizinha",
+     "do sorteio?",
+     "*Manda antes*",
+     "*do frete*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Kit de Natal da Sadia? Verdade ou mentira #15",
+  "tiktok": "Sadia dando 10 mil kits de Natal para quem responder uma pesquisa? É mentira: é golpe. O anúncio leva a um site falso com quiz e roleta, pede nome, CPF, WhatsApp e CEP e cobra frete de R$ 39,90 a R$ 56,90 só no Pix (Lupa, 16/12). A Sadia disse que não tem promoção com quiz ou distribuição de kits; kit de verdade só nos sites oficiais. Fonte: Lupa, Fato ou Fake (via Agência Razão), Boatos.org. #sadia #golpe #natal #verdadeoumentira #brasilem3"
+ }
+}
