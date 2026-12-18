@@ -1300,5 +1300,29 @@
   "ids": {
    "tiktok": 474656739
   }
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 64.3,
+  "ranking": 1,
+  "nota": 22,
+  "assunto": "Endrick diz que quer sair do Real Madrid, um dia depois de Mourinho cravar que ele fica: na zona mista após o 3 a 1 sobre o Real Ávila (Copa do Rei, 17/12), 'Eu quero sair, quero ter minutos e jogar. Mas vamos ver o que vai acontecer.' (Correio, Bolavip); cerca de 260 minutos em 10 jogos na temporada (Terra, Correio); Milan estuda pagar até 80 milhões de euros (Terra, Lance!, Correio via ge); contrato até 2030; prints ESPN, Correio, Terra; quote Mourinho 16/12 via Estadão; fecho: o Real devia liberar ou segurar?",
+  "spec": "v3/producao/2026-12-18/18h/roteiro.json",
+  "video": "videos/2026-12-18_18h_instagram_tiktok.mp4",
+  "posts": {
+   "instagram_tiktok": "475011805",
+   "youtube": "475011832"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-36272475117566777",
+   "youtube": "7920254000880700518"
+  },
+  "agendado": "2026-12-18T18:00:00-03:00",
+  "obs": "Fato novo do assunto das 18h de 17/12 (Mourinho: Endrick fica). Fora do vídeo por divergência: posição oficial do Real (Gazeta Esportiva via AS diz que o clube vetou; os outros dizem que depende da diretoria), prazo (dezembro x janeiro) e outros clubes (Roma/Sporting só na ESPN). Print do Lance! deu erro 500. Prints recortados na proporção do cartão (1075x915 com 90 px de respiro em cima) para a manchete não sumir com a rolagem. 1ª versão 48 s (147 palavras) → ampliada para 9 cenas, 187 palavras = 64,3 s."
  }
 ]

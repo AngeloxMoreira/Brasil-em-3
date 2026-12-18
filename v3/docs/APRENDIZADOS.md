@@ -2,6 +2,11 @@
 
 Leia antes de escrever qualquer roteiro. Novidades entram **no topo**, com data.
 
+## 18/12/2026 — prints e duração
+
+- **Print na proporção do cartão:** o cartão é 940×800; print mais alto que isso rola para baixo durante a cena e a manchete some (e a etiqueta do veículo cobre a primeira linha). Recorte o print em 1075×915, com ~90 px de respiro no topo antes da manchete.
+- **Ritmo real da voz clonada:** ~2,9 palavras/s contando respiros (147 palavras deram 48 s; 187 deram 64 s). Para 61–65 s, escreva ~185 palavras em 9 cenas.
+
 ## 10/12/2026 — começo do modelo v3 (este repositório)
 
 O dono redefiniu o canal: 3 Reels por dia (07h, 12h, 18h), ~60 s, uma notícia cada, narração gravada por ele, fundo branco, fonte única Montserrat, aprovação obrigatória antes de publicar, pauta às 6h com 10 notícias de ontem ranqueadas (a nº 1 vai às 7h). Sem carrossel, sem Higgsfield, sem voz sintética. O sistema antigo (raiz do repositório público `Brasil-em-3`) foi pausado em 10/12 e religado em 11/12.
