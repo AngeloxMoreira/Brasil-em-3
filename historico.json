@@ -1252,5 +1252,19 @@
    "youtube": "-5961501034261492783"
   },
   "agendado": "2026-12-17T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política/orçamento",
+  "duracao": 39.1,
+  "assunto": "Orçamento 2027 aprovado pelo Congresso (17/12): reserva dinheiro para reajuste de 15,04% no Bolsa Família em 2027 e R$ 68,7 bi em emendas, maior valor desde 2014 (O Tempo, Metrópoles, Fato Amazônico); relator Eduardo Braga (MDB-AM) defende (recursos chegam a estados e municípios), Tarcísio Motta (PSOL-RJ) critica ('fiscalizar, não executar'); vai à sanção",
+  "metricool_ids": {
+   "instagram_tiktok": 474038407,
+   "youtube": 474038420
+  },
+  "spec": "specs/2026-12-18_06h.json"
  }
 ]
