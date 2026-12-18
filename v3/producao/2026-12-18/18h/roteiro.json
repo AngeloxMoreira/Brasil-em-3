@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-18_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "18/12",
+  "destaques": [
+    "Endrick",
+    "Mourinho",
+    "Real Madrid",
+    "Milan",
+    "dez jogos",
+    "duzentos e sessenta",
+    "cinco horas",
+    "oitenta milhões",
+    "janeiro"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Virou a novela: o Endrick disse que quer sair do Real Madrid.",
+      "titulo": "Endrick:|*“quero sair”*|do Real"
+    },
+    {
+      "tipo": "print",
+      "fala": "Foi na quinta, depois do três a um sobre o Real Ávila, pela Copa do Rei. Ele foi titular, deu assistência, e na saída soltou essa.",
+      "imagem": "print_espn_corte.png",
+      "veiculo": "ESPN *•* 17/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "Elogiou o Mourinho, chamou de grande treinador. Mas foi direto: quer sair pra ter minutos e jogar.",
+      "citacao": "Eu quero sair, quero ter minutos e jogar. Mas vamos ver o que vai acontecer.",
+      "autor": "Endrick",
+      "cargo": "atacante do Real Madrid, na zona mista",
+      "fonte": "via Correio e Bolavip · 17/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "E dá pra entender, né? São dez jogos e uns duzentos e sessenta minutos na temporada. Ou seja: nem cinco horas em campo, somando tudo.",
+      "numero": "*260* minutos",
+      "rotulo": "em 10 jogos na temporada|nem 5 horas em campo"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "E o curioso é que, um dia antes, o Mourinho cravou que ele fica. E ainda mandou um recado pro empresário do garoto.",
+      "citacao": "Se o agente dele lhe desse um pouco de tranquilidade psicológica, talvez ele jogasse mais",
+      "autor": "José Mourinho",
+      "cargo": "técnico do Real Madrid, na coletiva",
+      "fonte": "via Estadão · 16/12"
+    },
+    {
+      "tipo": "print",
+      "fala": "Aí que tá: o Mourinho não pretende liberar o Endrick. E a palavra final é do Real.",
+      "imagem": "print_correio_corte.png",
+      "veiculo": "Correio *•* 18/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Só que o Milan tá de olho. Fala-se em até oitenta milhões de euros. Na prática, quase meio bilhão de reais.",
+      "numero": "*€ 80* milhões",
+      "rotulo": "o que o Milan estuda pagar|quase meio bilhão de reais"
+    },
+    {
+      "tipo": "print",
+      "fala": "Detalhe: o contrato dele com o Real vai até dois mil e trinta. E o Endrick quer resolver isso já na janela de janeiro.",
+      "imagem": "print_terra_corte.png",
+      "veiculo": "Terra *•* 17/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "Então me fala: o Real devia liberar o Endrick em janeiro, ou segurar o garoto? Quero ver quem tá do lado dele.",
+      "texto": "Liberar ou|*segurar* o Endrick?"
+    }
+  ],
+  "capa": {
+    "titulo": "Endrick:|*“quero sair”*|do Real",
+    "chamada": "Um dia depois de Mourinho dizer que fica ➜",
+    "imagem": "print_espn_corte.png"
+  }
+}
