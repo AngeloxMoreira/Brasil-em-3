@@ -1287,5 +1287,18 @@
   },
   "agendado": "2026-12-18T11:00:00-03:00",
   "obs": "Descartados: 2ª parcela do 13º até hoje (já foi o 12h de 12/12), tomate +651% Cepea (ceia/tomate em 14/12), Pix com nota de risco (anunciado em novembro), inflação 2027 do BC (projeção, sem efeito direto). Nenhuma fala oficial nova nas matérias de 16-17/12: quote de abril, ainda válida (governo repete que não há corte automático). Fontes divergem na lista de dispensados (migrantes/refugiados só em parte delas) e na base aceita (passaporte x PF): no vídeo só o consenso (80+, título/CNH). 1ª versão: hook 7,1 s e a voz trocou 'biometria' por '1.000 metrê' — gancho reescrito; 'título ou da CNH' saía 'título da CNH' — fala trocada; fim encurtado (38,4→37,7 s). Hook 'hook_number' com '14 DIAS' estourava a largura no 1º quadro (zoom 1,12 sobre texto ajustado a 1010 px): big_text só '14'. CNH acrescentada ao textnorm (cê ene agá). Avisos restantes: hook 6,5 s, big_fact 5,7 s, quote 5,7 s, final 6,1 s. make.sh passou de 10 min na voz: retomada reaproveitando os wavs."
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "13h",
+  "formato": "verdade",
+  "redes": "tiktok",
+  "duracao": 74.5,
+  "area": "golpe/consumidor/checagem",
+  "assunto": "Verdade ou mentira #15: é falso que a Sadia distribui 10 mil kits de Natal para quem responder pesquisa — golpe com anúncio no Facebook/Instagram, quiz, roleta, coleta de nome/CPF/WhatsApp/CEP e frete de R$ 39,90 a R$ 56,90 só no Pix (Lupa 16/12; Fato ou Fake via Agência Razão 17/12; Boatos.org desmentiu versão de 2025); Sadia à Lupa: 'Não temos nenhuma promoção da Sadia prevista para esse período que envolva quiz…'; site em vercel.app × sadia.com.br/sadiakits.com.br; dica: brinde não cobra frete no Pix (mesmo truque com o Magalu, Lupa 17/12); fim: manda pra mãe, tia, vizinha do sorteio; foto Agência Brasil (Marcello Casal Jr, mãos no teclado)",
+  "metricool_id": 474656739,
+  "ids": {
+   "tiktok": 474656739
+  }
  }
 ]
