@@ -1324,5 +1324,51 @@
   },
   "agendado": "2026-12-18T18:00:00-03:00",
   "obs": "Fato novo do assunto das 18h de 17/12 (Mourinho: Endrick fica). Fora do vídeo por divergência: posição oficial do Real (Gazeta Esportiva via AS diz que o clube vetou; os outros dizem que depende da diretoria), prazo (dezembro x janeiro) e outros clubes (Roma/Sporting só na ESPN). Print do Lance! deu erro 500. Prints recortados na proporção do cartão (1075x915 com 90 px de respiro em cima) para a manchete não sumir com a rolagem. 1ª versão 48 s (147 palavras) → ampliada para 9 cenas, 187 palavras = 64,3 s."
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 79.5,
+  "assunto": "O dia em 3: Endrick diz que quer sair do Real Madrid um dia depois de Mourinho dizer que fica — ~260 min em 10 jogos, Milan estuda até 80 mi de euros; quote 'Eu quero sair, quero ter minutos e jogar.' (via Correio) — futebol primeiro; Orçamento 2027 reserva Bolsa Família +15% e R$ 68,7 bi em emendas, maior desde 2014, vai à sanção (Agência Brasil, O Tempo); INSS: a partir de 1º/01 biometria nova só pela CIN, título/CNH ainda vale em 2027, quem recebe segue recebendo (Exame, Min. Previdência); fim de semana: domingo (20/12) Deportivo x Real Madrid, 17h de Brasília (realmadrid.com: 21h, LaLiga rodada 17)",
+  "spec": "specs/2026-12-18_21h.json",
+  "carrossel": "specs/2026-12-18_carrossel.json",
+  "video": "videos/2026-12-18_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 475277222,
+   "instagram": 475277235
+  },
+  "metricool_uuid": {
+   "tiktok": "-3545506453766714669",
+   "instagram": "-9200723924682914011"
+  },
+  "agendado": "2026-12-18T21:00:00-03:00",
+  "obs": "Sem fato nacional marcado para sábado 19/12 (Mega-Sena sem sorteio regular até a Virada; recesso forense começa 20/12): o 'o que vem' virou 'O QUE VEM NO FIM DE SEMANA' com o jogo de domingo do Real. 1ª versão 86,3 s → falas enxutas (s1, s3, s4, s4b, s5, s6b) = 79,5 s. Carrossel slide 4 cortava 'perde': linhas reescritas. Voz: 'Endrick' saía 'Endre'/'Wendrick'/'Endreet' na transcrição (caption_fix)."
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 219.3,
+  "assunto": "Edição do dia 18/12: Orçamento 2027 e Bolsa Família +15% (06h), INSS e nova identidade (11h), verdade ou mentira #15 kit de Natal da Sadia (13h), Endrick quer sair do Real (18h, v3); intro sem o nome 'Endrick' ('atacante que quer sair do Real'); outro: edição todo dia às 21h30 e a de sábado",
+  "spec": "specs/2026-12-18_edicao.json",
+  "video": "videos/semana/2026-12-18_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-18_06h",
+   "2026-12-18_11h",
+   "2026-12-18_13h",
+   "2026-12-18_18h"
+  ],
+  "metricool": {
+   "youtube": 475281797
+  },
+  "metricool_uuid": {
+   "youtube": "435390230643754862"
+  },
+  "agendado": "2026-12-18T21:30:00-03:00"
  }
 ]
