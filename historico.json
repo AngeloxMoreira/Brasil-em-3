@@ -1266,5 +1266,26 @@
    "youtube": 474038420
   },
   "spec": "specs/2026-12-18_06h.json"
+ },
+ {
+  "data": "2026-12-18",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/previdência",
+  "duracao": 37.7,
+  "assunto": "INSS e nova identidade: faltam 14 dias — a partir de 1º/01/2027, biometria nova para pedir aposentadoria, BPC e Bolsa Família só pela Carteira de Identidade Nacional (CIN) (Portaria SGD/MGI nº 2.907/2026); biometria do título/CNH feita até 31/12/2026 vale em 2027, em 2028 só a CIN; 1ª via grátis; dispensados: mais de 80 anos, exterior, área de difícil acesso, sem condição de se deslocar; benefício ativo não é cortado — quote da presidente do INSS Ana Cristina Silveira à Voz do Brasil (abril/2026, via gov.br/previdencia): 'Não vai haver cessação de benefício, corte de benefício por conta da biometria.'; repercussão Exame (16/12), Jornal Contábil e BR104 (17/12); foto fachada do INSS (Fabio Rodrigues-Pozzebom/Agência Brasil); interativo 'tem alguém aí pra se aposentar em 2027?'; fim: manda pra ele e agenda com calma",
+  "spec": "specs/2026-12-18_11h.json",
+  "video": "videos/2026-12-18_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 474386651,
+   "youtube": 474386672
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "2372136641463730418",
+   "youtube": "-7540102478043659281"
+  },
+  "agendado": "2026-12-18T11:00:00-03:00",
+  "obs": "Descartados: 2ª parcela do 13º até hoje (já foi o 12h de 12/12), tomate +651% Cepea (ceia/tomate em 14/12), Pix com nota de risco (anunciado em novembro), inflação 2027 do BC (projeção, sem efeito direto). Nenhuma fala oficial nova nas matérias de 16-17/12: quote de abril, ainda válida (governo repete que não há corte automático). Fontes divergem na lista de dispensados (migrantes/refugiados só em parte delas) e na base aceita (passaporte x PF): no vídeo só o consenso (80+, título/CNH). 1ª versão: hook 7,1 s e a voz trocou 'biometria' por '1.000 metrê' — gancho reescrito; 'título ou da CNH' saía 'título da CNH' — fala trocada; fim encurtado (38,4→37,7 s). Hook 'hook_number' com '14 DIAS' estourava a largura no 1º quadro (zoom 1,12 sobre texto ajustado a 1010 px): big_text só '14'. CNH acrescentada ao textnorm (cê ene agá). Avisos restantes: hook 6,5 s, big_fact 5,7 s, quote 5,7 s, final 6,1 s. make.sh passou de 10 min na voz: retomada reaproveitando os wavs."
  }
 ]
