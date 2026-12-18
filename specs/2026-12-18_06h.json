@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-18_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "Agência Senado · Agência Brasil · O Tempo · Metrópoles · Fato Amazônico (17/12)",
+ "keywords": [
+  "Bolsa",
+  "Família",
+  "quinze",
+  "recorde",
+  "emendas",
+  "2014",
+  "estados",
+  "municípios",
+  "fiscalizar",
+  "executar",
+  "assinar",
+  "recorde"
+ ],
+ "caption_fix": {
+  "Psol": "PSOL",
+  "psol": "PSOL",
+  "pissól": "PSOL",
+  "Mdb": "MDB",
+  "mdb": "MDB",
+  "Tarcízio": "Tarcísio",
+  "Tarcizio": "Tarcísio",
+  "Mota": "Motta"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Bolsa Família quinze por cento maior em 2027. Tá no Orçamento aprovado ontem.",
+   "params": {
+    "lines": [
+     "*Bolsa Família*",
+     "*+15%* em 2027",
+     "no Orçamento aprovado"
+    ],
+    "icon": "coin",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... e as emendas bateram recorde: sessenta e oito vírgula sete bilhões.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Fato Amazônico",
+      "domain": "fatoamazonico.com.br",
+      "date": "17/12",
+      "text": "Orçamento de 2027 prevê reajuste de 15% no Bolsa Família",
+      "cue": "Olha"
+     },
+     {
+      "source": "O Tempo",
+      "domain": "otempo.com.br",
+      "date": "17/12",
+      "text": "Congresso aprova Orçamento de 2027 com R$ 68,7 bilhões em emendas, maior valor desde 2014",
+      "cue": "recorde"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "17/12",
+      "text": "Congresso aprova Orçamento 2027 com emendas recordes e promessas de Lula",
+      "cue": "emendas"
+     }
+    ]
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Dinheiro que deputado e senador escolhem onde gastar. Maior desde 2014.",
+   "params": {
+    "src": "assets/fotos/congresso_ajuste.jpg",
+    "credit": "Rafa Neddermeyer/Agência Brasil",
+    "cue": "Dinheiro"
+   },
+   "legenda": true
+  },
+  {
+   "type": "quote",
+   "voice": "O relator, Eduardo Braga, defende: chega a estados e municípios.",
+   "params": {
+    "name": "Eduardo Braga",
+    "role": "senador (MDB-AM), relator do Orçamento",
+    "initials": "EB",
+    "color": "blue",
+    "quote": "São recursos que chegarão a estados e municípios para obras, serviços e políticas públicas…",
+    "source": "via Agência Brasil · 17/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "quote",
+   "voice": "O deputado Tarcízio Mota critica: é pra fiscalizar, não executar.",
+   "params": {
+    "name": "Tarcísio Motta",
+    "role": "deputado federal (PSOL-RJ), na sessão do Congresso",
+    "initials": "TM",
+    "color": "yellow",
+    "quote": "Somos um Parlamento para fiscalizar o Orçamento, não para executar",
+    "source": "via O Tempo · 17/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Agora vai para o presidente assinar.",
+   "voice2": "Alguém da sua família recebe Bolsa Família? Manda pra essa pessoa.",
+   "params": {
+    "title": "Próximo passo",
+    "big_text": "SANÇÃO",
+    "sub_text": "DEPOIS, O REAJUSTE EM 2027",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "presidente",
+    "sub_cue": "assinar",
+    "text2": [
+     "Recebe Bolsa Família",
+     "aí na sua casa?",
+     "*Manda esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Bolsa Família 15% maior em 2027: o Orçamento aprovado pelo Congresso na quinta (17/12) reserva o dinheiro do reajuste.\nO mesmo texto tem R$ 68,7 bilhões em emendas, o maior valor desde 2014 — é o dinheiro que deputados e senadores escolhem onde gastar. O relator, Eduardo Braga (MDB-AM), diz que os recursos chegam a estados e municípios; o deputado Tarcísio Motta (PSOL-RJ) diz que o Parlamento é \"para fiscalizar o Orçamento, não para executar\". O texto vai à sanção do presidente.\nAlguém da sua família recebe o Bolsa Família? Manda pra essa pessoa.\nFonte: Agência Senado, Agência Brasil, O Tempo, Metrópoles\n#brasilem3 #noticias #bolsafamilia #orcamento2027 #emendas",
+  "instagram_first_comment": "Pra você, o que devia ter mais dinheiro em 2027?",
+  "tiktok_title": "Bolsa Família 15% maior em 2027 e emendas recorde",
+  "tiktok": "Bolsa Família: o Orçamento de 2027, aprovado pelo Congresso em 17/12, reserva dinheiro para reajuste de 15,04%. Emendas parlamentares somam R$ 68,7 bi, maior valor desde 2014. Vai à sanção. Fonte: Agência Senado, Agência Brasil, O Tempo. #brasilem3 #noticias #bolsafamilia #orcamento2027 #emendas",
+  "youtube_title": "Bolsa Família 15% maior em 2027: Orçamento aprovado tem emendas recorde #shorts",
+  "youtube_desc": "Bolsa Família: o Congresso aprovou na quinta-feira (17/12) o Orçamento de 2027 (PLN 24/2026), que agora vai à sanção do presidente. O relatório do senador Eduardo Braga (MDB-AM) acrescentou R$ 16,7 bilhões ao Bolsa Família para garantir um reajuste de 15,04% dos benefícios, segundo a Agência Senado.\nO mesmo texto reserva R$ 68,7 bilhões para emendas parlamentares (R$ 57,4 bilhões em emendas e R$ 11,3 bilhões incluídos em ações do Executivo), o maior valor desde 2014. As despesas totais somam R$ 7,5 trilhões, dos quais R$ 2,2 trilhões são refinanciamento da dívida pública. A meta fiscal é de superávit de R$ 73,2 bilhões.\nO relator Eduardo Braga disse: \"São recursos que chegarão a estados e municípios para obras, serviços e políticas públicas indicados pelos representantes da população\" (Agência Brasil). O deputado Tarcísio Motta (PSOL-RJ) criticou a ampliação das emendas: \"Somos um Parlamento para fiscalizar o Orçamento, não para executar\" (O Tempo).\nFontes: Agência Senado, Agência Brasil, O Tempo, Metrópoles, Fato Amazônico.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #bolsafamilia #shorts",
+  "youtube_tags": [
+   "Bolsa Família",
+   "reajuste Bolsa Família 2027",
+   "Orçamento 2027",
+   "emendas parlamentares",
+   "Congresso",
+   "notícias"
+  ]
+ }
+}
