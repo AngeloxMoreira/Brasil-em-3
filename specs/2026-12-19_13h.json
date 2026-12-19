@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-19_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Lupa (16/12/2026) · Aos Fatos (17/12/2026) · BRA 1 (18/12/2026) · Agência Brasil (16/12/2026)",
+ "keywords": [
+  "Mentira",
+  "Raoni",
+  "Índia",
+  "Wangala",
+  "51 mil",
+  "novembro",
+  "Mato Grosso",
+  "placa"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Raôni": "Raoni",
+  "raoni": "Raoni",
+  "Rauni": "Raoni",
+  "Uangala": "Wangala",
+  "uangala": "Wangala",
+  "Vangala": "Wangala",
+  "Wangalá": "Wangala",
+  "Uangalá": "Wangala",
+  "garo": "Garo",
+  "Gáro": "Garo",
+  "piraçu": "Piaraçu",
+  "Piaraçú": "Piaraçu",
+  "Piarassu": "Piaraçu",
+  "kayapó": "kayapó",
+  "Caiapó": "kayapó",
+  "caiapó": "kayapó",
+  "lupa": "Lupa",
+  "aos fatos": "Aos Fatos",
+  "Aos fatos": "Aos Fatos",
+  "Olhe": "Olha",
+  "posto": "post",
+  "google lens": "Google Lens",
+  "Google Lenz": "Google Lens"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Esse vídeo mostra a despedida do cacique Raoni?",
+   "params": {
+    "lines": [
+     "Esse vídeo é a",
+     "*despedida* do",
+     "*cacique Raoni*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Milhares de indígenas dançando, com legenda de despedida linda. Passou de 51 mil visualizações no X. Verdade ou mentira?",
+   "voice2": "Mentira. A dança é real... só que é na Índia.",
+   "params": {
+    "claim": "Vídeo mostra milhares de indígenas na despedida do cacique Raoni",
+    "who": "post que viralizou no X",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Lupa desmentiu na quarta. O Aos Fatos, na quinta... e outros sites republicaram.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "16/12/2026",
+      "text": "Imagens de festival na Índia são falsamente associadas ao funeral de Raoni",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "17/12/2026",
+      "text": "Vídeo mostra festival na Índia, não homenagem ao cacique Raoni",
+      "cue": "Fatos"
+     },
+     {
+      "source": "BRA 1",
+      "domain": "bra1.com.br",
+      "date": "18/12/2026",
+      "text": "Vídeo que circula como homenagem ao cacique Raoni é de festival na Índia",
+      "cue": "republicaram"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Aos Fatos resumiu assim: as imagens são de novembro... e foram gravadas num festival na Índia.",
+   "params": {
+    "name": "Aos Fatos",
+    "role": "checagem · 17/12/2026",
+    "initials": "AF",
+    "color": "yellow",
+    "quote": "As imagens são de novembro e foram gravadas em um festival na Índia.",
+    "source": "republicada pelo BRA 1"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "É o Uangala, o festival dos cem tambores. A festa da colheita do povo Garo, lá no nordeste da Índia.",
+   "params": {
+    "title": "O que o vídeo mostra",
+    "big_text": "WANGALA",
+    "sub_text": "FESTIVAL DOS CEM TAMBORES · ÍNDIA",
+    "color": "yellow",
+    "icon": "globe",
+    "icon_color": "yellow",
+    "cue": "festival",
+    "sub_cue": "Índia"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Detalhe: esse vídeo roda desde 15 de novembro. O Raoni morreu um mês depois, aos 94 anos.",
+   "params": {
+    "header": "AS DATAS NÃO BATEM",
+    "left": {
+     "label": "O vídeo",
+     "lines": [
+      "Índia",
+      "desde 15/11"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "novembro"
+    },
+    "right": {
+     "label": "Raoni",
+     "lines": [
+      "morreu em 14/12",
+      "aos 94 anos"
+     ],
+     "color": "white",
+     "icon": "clock",
+     "cue": "morreu"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "headline",
+   "voice": "A despedida de verdade foi em Mato Grosso: dois dias de cantos e danças... e enterro na aldeia Piaraçu.",
+   "params": {
+    "source": "Agência Brasil",
+    "text": "Cacique Raoni é enterrado em aldeia depois de dois dias de cerimônias",
+    "url": "agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/cacique-raoni-e-enterrado-em-aldeia",
+    "date": "16/12/2026",
+    "mark": "dois dias cerimônias",
+    "cue": "verdade"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Pausa e procura placa ou letreiro: nesse vídeo, o nome do festival aparece escrito no fundo. Depois faz uma busca pela imagem.",
+   "voice2": "Quem te mandou isso queria homenagear o Raoni, né? Devolve com a despedida de verdade.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "PROCURA A PLACA",
+    "sub_text": "E FAZ A BUSCA PELA IMAGEM",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "placa",
+    "sub_cue": "busca",
+    "text2": [
+     "Recebeu como",
+     "homenagem?",
+     "*Manda a despedida*",
+     "*de verdade*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Despedida do Raoni? Verdade ou mentira #16",
+  "tiktok": "O vídeo de milhares de indígenas dançando não é a despedida do cacique Raoni: é o Wangala, festival da colheita do povo Garo, na Índia, gravado em novembro (Lupa, 16/12; Aos Fatos, 17/12). Raoni morreu em 14/12, aos 94 anos, e foi enterrado na aldeia Piaraçu (MT) depois de dois dias de cerimônias (Agência Brasil). Fonte: Lupa, Aos Fatos, BRA 1, Agência Brasil. #raoni #verdadeoumentira #fakenews #brasilem3"
+ }
+}
