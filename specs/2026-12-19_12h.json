@@ -1,0 +1,144 @@
+{
+ "id": "2026-12-19_12h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Ministério do Planejamento e Orçamento · CNN Brasil, Exame, Diário do Nordeste · Dieese",
+ "keywords": [
+  "salário",
+  "mínimo",
+  "122",
+  "oficial",
+  "decreto",
+  "hora",
+  "fevereiro",
+  "aposentadoria",
+  "BPC",
+  "seguro-desemprego",
+  "piso"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Salário mínimo novo: R$ 1.743 a partir de janeiro.",
+   "legenda": false,
+   "params": {
+    "top_text": "SALÁRIO MÍNIMO 2027 · R$",
+    "big_text": "1.743",
+    "bottom_text": "R$ 122 A MAIS POR MÊS",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... agora é oficial. O governo confirmou ontem; falta só o decreto.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "18/12",
+      "text": "Ministério do Orçamento confirma salário mínimo de R$ 1.743 em 2027",
+      "cue": "oficial"
+     },
+     {
+      "source": "Diário do Nordeste",
+      "domain": "diariodonordeste.verdesmares.com.br",
+      "date": "18/12",
+      "text": "Salário mínimo será de R$ 1.743 a partir de janeiro de 2027, confirma Governo Federal",
+      "cue": "confirmou"
+     },
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "18/12",
+      "text": "Salário mínimo de 2027: governo confirma valor; confira",
+      "cue": "decreto"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E a hora de trabalho? Com 42 horas na semana, R$ 8,30.",
+   "legenda": false,
+   "params": {
+    "name": "Dieese",
+    "role": "nota técnica sobre o salário mínimo de 2027",
+    "initials": "DI",
+    "color": "blue",
+    "quote": "…com a jornada de 42 horas, o valor hora será de R$ 8,30.",
+    "source": "via Correio Braziliense · 18/12"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Detalhe: quem é de carteira só vê o aumento no salário pago em fevereiro.",
+   "legenda": false,
+   "params": {
+    "src": "assets/fotos/inpc_dez26.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil",
+    "text": "Na carteira: cai em fevereiro",
+    "cue": "carteira"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aposentadoria do piso, BPC e seguro-desemprego mínimo: mesmo valor.",
+   "legenda": false,
+   "params": {
+    "title": "Também vão para R$ 1.743",
+    "big_text": "INSS · BPC",
+    "sub_text": "E O PISO DO SEGURO-DESEMPREGO",
+    "sub_cue": "seguro",
+    "color": "green",
+    "icon": "people",
+    "icon_color": "white",
+    "cue": "Aposentadoria"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Tem aposentado do piso na família? Os 122 reais a mais já vêm em janeiro.",
+   "legenda": false,
+   "params": {
+    "title": "Aposentado do piso na família?",
+    "big_text": "+R$ 122",
+    "sub_text": "JÁ NO BENEFÍCIO DE JANEIRO",
+    "sub_cue": "janeiro",
+    "color": "yellow",
+    "icon": "heart",
+    "icon_color": "white",
+    "cue": "família",
+    "text2": [
+     "Manda pro *aposentado do piso*",
+     "e pra quem recebe *BPC*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Salário mínimo de 2027: R$ 1.743, com R$ 122 a mais por mês. Agora é oficial.\nO Ministério do Planejamento e Orçamento confirmou o valor nesta sexta (18/12); falta só o decreto presidencial. Vale desde 1º de janeiro; quem é de carteira recebe o novo valor no salário pago em fevereiro. A aposentadoria e a pensão do piso do INSS, o BPC e a parcela mínima do seguro-desemprego também passam a R$ 1.743. Com a jornada de 42 horas, a hora de trabalho no mínimo vai a R$ 8,30, segundo o Dieese.\nQuem aí na família recebe o piso? O aumento vem no benefício de janeiro, pago a partir do fim do mês.\nFonte: Ministério do Planejamento e Orçamento, via CNN Brasil, Exame e Diário do Nordeste (18/12); Dieese\n#brasilem3 #noticias #salariominimo #aposentadoria #inss",
+  "tiktok_title": "Salário mínimo de 2027: R$ 1.743 é oficial",
+  "tiktok": "Salário mínimo de 2027 confirmado: R$ 1.743, R$ 122 a mais. Vale em janeiro, cai no salário de fevereiro; aposentadoria do piso, BPC e seguro-desemprego mínimo também sobem. Fonte: Ministério do Planejamento, via CNN Brasil, Exame, Diário do Nordeste. #brasilem3 #noticias #salariominimo #aposentadoria #inss",
+  "youtube_title": "Salário mínimo de 2027: R$ 1.743 é oficial #shorts",
+  "youtube_desc": "Salário mínimo de 2027: o Ministério do Planejamento e Orçamento confirmou nesta sexta-feira (18/12) que o piso nacional será de R$ 1.743 a partir de 1º de janeiro de 2027, R$ 122 a mais que os R$ 1.621 de hoje. O cálculo soma a inflação pelo INPC em 12 meses até novembro (4,89%) e o crescimento do PIB de 2025 (2,5%), o teto de ganho real das regras atuais. O valor ainda será fixado por decreto presidencial. Quem trabalha de carteira recebe o novo valor no salário de janeiro, pago em fevereiro. A aposentadoria e a pensão no piso do INSS, o BPC e a parcela mínima do seguro-desemprego também passam a R$ 1.743. Segundo nota técnica do Dieese, com a jornada de 42 horas, o valor da hora será de R$ 8,30.\nFontes: CNN Brasil, Exame e Diário do Nordeste (18/12/2026), Correio Braziliense (18/12/2026), Dieese.\nFoto: Marcello Casal Jr/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #salariominimo #shorts",
+  "youtube_tags": [
+   "salário mínimo",
+   "salário mínimo 2027",
+   "R$ 1.743",
+   "aposentadoria",
+   "INSS",
+   "BPC",
+   "seguro-desemprego",
+   "notícias"
+  ],
+  "first_comment": "R$ 122 a mais por mês: dá pra quê na sua casa? Conta aqui 👇"
+ },
+ "caption_fix": {}
+}
