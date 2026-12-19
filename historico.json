@@ -1370,5 +1370,26 @@
    "youtube": "435390230643754862"
   },
   "agendado": "2026-12-18T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-19",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/salário",
+  "duracao": 37.1,
+  "assunto": "Salário mínimo de 2027 confirmado em R$ 1.743 (+R$ 122 sobre R$ 1.621) pelo Ministério do Planejamento e Orçamento (18/12); falta só o decreto; vale em 1º/01, de carteira cai no salário pago em fevereiro; aposentadoria/pensão do piso do INSS, BPC e parcela mínima do seguro-desemprego vão a R$ 1.743; quote do Dieese (nota técnica, via Correio Braziliense): '…com a jornada de 42 horas, o valor hora será de R$ 8,30.'; repercussão CNN Brasil, Diário do Nordeste e Exame (18/12); foto notas de real (Marcello Casal Jr/Agência Brasil); interativo/fim: 'tem aposentado do piso na família? os 122 reais a mais já vêm em janeiro'",
+  "spec": "specs/2026-12-19_12h.json",
+  "video": "videos/2026-12-19_12h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 475881986,
+   "youtube": 475882000
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-8461387848403434613",
+   "youtube": "-1543484064031882077"
+  },
+  "agendado": "2026-12-19T12:00:00-03:00",
+  "obs": "Feito no modelo v2.2 (make.sh), como pede a tarefa agendada e como saíram os 11h anteriores, embora o CLAUDE.md diga que o 12h é do modelo v3. Valor R$ 1.743 já era conhecido desde 11/12 (INPC) e citado no verdade #10 de 13/12; o fato novo é a confirmação oficial de 18/12. Percentual fora do vídeo (7,52% x 7,53% entre fontes) e data do decreto fora (fontes divergem: próximos dias / antes do Natal / entre Natal e Ano Novo). 62,6 mi de pessoas (Dieese) só no Correio/Somos: fora. Descartado: Caixa bloqueia cartões Mastercard em 21/01/2027 (só veículos menores, sem fala, site da Caixa inacessível) — bom candidato para outro horário. 09h de hoje não estava no histórico quando este foi feito. Versões: hook com '2027: R$ 1.743' confundia a voz e 'R$ 1.743' estourava a largura do 1º quadro (big_text só '1.743'); narração cortada de 94 para 71 palavras (42,6→37,1 s). Avisos restantes: quote 6,0 s, big_fact 5,8 s, final 6,0 s."
  }
 ]
