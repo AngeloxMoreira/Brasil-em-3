@@ -1425,6 +1425,15 @@
   "assunto": "Vasco sai da recuperação judicial: a Justiça do Rio (juíza Simone Gastesi Chevrand) encerrou a fiscalização na noite de sexta (18/12); processo desde outubro de 2024, plano aprovado pelos credores em outubro de 2025; quote da decisão 'agora, só gera amarras ao próprio Clube' (via ge/Terra); nota do clube: 'O encerramento da supervisão judicial não altera as condições estabelecidas no plano aprovado pelos credores' (via Lance/Gazeta); dívida não some, caso pode voltar à Justiça se atrasar; prints Terra, Gazeta Esportiva, Metrópoles; fecho: alívio ou cedo pra festa? manda pro amigo vascaíno",
   "spec": "v3/producao/2026-12-19/18h/roteiro.json",
   "video": "videos/2026-12-19_18h_instagram_tiktok.mp4",
-  "obs": "Sessão das 07h do v3 não rodou: pauta curta de futebol feita às 18h (v3/pautas/2026-12-19.md). Fora por fonte única/divergência: dívida R$ 1,4 bi, 97,7% dos credores, administrador judicial/comitê, prazo da venda da SAF. Print do Lance deu erro 500; sem foto da Agência Brasil (todas as fotos de São Januário lá são do clube/terceiros). narrar.py foi morto por falta de memória duas vezes na cena 8: agora guarda cada cena em voz_cache/ e retoma; fala final encurtada. Aviso: citação da juíza 9,2 s."
+  "obs": "Sessão das 07h do v3 não rodou: pauta curta de futebol feita às 18h (v3/pautas/2026-12-19.md). Fora por fonte única/divergência: dívida R$ 1,4 bi, 97,7% dos credores, administrador judicial/comitê, prazo da venda da SAF. Print do Lance deu erro 500; sem foto da Agência Brasil (todas as fotos de São Januário lá são do clube/terceiros). narrar.py foi morto por falta de memória duas vezes na cena 8: agora guarda cada cena em voz_cache/ e retoma; fala final encurtada. Aviso: citação da juíza 9,2 s.",
+  "posts": {
+   "instagram_tiktok": "476227896",
+   "youtube": "476227914"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "1187519842290256343",
+   "youtube": "-2830378324994798378"
+  },
+  "agendado": "2026-12-19T18:00:00-03:00"
  }
 ]
