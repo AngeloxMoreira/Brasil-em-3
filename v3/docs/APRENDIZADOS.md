@@ -2,6 +2,10 @@
 
 Leia antes de escrever qualquer roteiro. Novidades entram **no topo**, com data.
 
+## 19/12/2026 — narração e memória
+
+- **A voz pode ser morta por falta de memória** (limite ~6 GB na nuvem): em 19/12 o `narrar.py` caiu duas vezes na cena 8. Agora cada cena pronta fica em `voz_cache/` (fora do git) e uma nova rodada reaproveita as cenas já narradas. Se cair, rode de novo; se cair sempre na mesma cena, encurte a fala dela.
+
 ## 18/12/2026 — prints e duração
 
 - **Print na proporção do cartão:** o cartão é 940×800; print mais alto que isso rola para baixo durante a cena e a manchete some (e a etiqueta do veículo cobre a primeira linha). Recorte o print em 1075×915, com ~90 px de respiro no topo antes da manchete.
