@@ -5,3 +5,4 @@ producao/*/*/narracao_tratada.wav
 __pycache__/
 *.pyc
 producao/*/*/narracao.wav
+producao/*/*/voz_cache/

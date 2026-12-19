@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-19_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "19/12",
+  "destaques": [
+    "Vasco",
+    "recuperação judicial",
+    "sexta",
+    "dois anos",
+    "outubro",
+    "credores",
+    "dívida"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O Vasco saiu da recuperação judicial. A Justiça bateu o martelo na sexta.",
+      "titulo": "Vasco sai da|*recuperação*|judicial"
+    },
+    {
+      "tipo": "print",
+      "fala": "Foi na noite de sexta, numa decisão da Justiça do Rio de Janeiro. E a diretoria do clube comemorou na hora.",
+      "imagem": "print_terra_corte.png",
+      "veiculo": "Terra *•* 18/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "O processo começou em outubro de dois mil e vinte e quatro. Ou seja... mais de dois anos com a Justiça de olho nas contas do clube.",
+      "numero": "*2* anos",
+      "rotulo": "em recuperação judicial|desde outubro de 2024"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "E por que acabou agora? O plano de pagamento já tava aprovado pelos credores desde outubro do ano passado. Pra juíza, manter isso só amarrava o clube.",
+      "citacao": "…agora, só gera amarras ao próprio Clube.",
+      "autor": "Simone Gastesi Chevrand",
+      "cargo": "juíza do caso, na decisão",
+      "fonte": "via ge e Terra · 18/12"
+    },
+    {
+      "tipo": "print",
+      "fala": "Na prática, acaba a fiscalização da Justiça. A diretoria passa a tocar os pagamentos sozinha, sem um juiz acompanhando cada passo.",
+      "imagem": "print_gazeta_corte.png",
+      "veiculo": "Gazeta Esportiva *•* 19/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "Aí que tá: a dívida não sumiu, tá? O próprio Vasco avisou em nota que tudo o que foi combinado com os credores continua valendo.",
+      "citacao": "O encerramento da supervisão judicial não altera as condições estabelecidas no plano aprovado pelos credores",
+      "autor": "Vasco SAF",
+      "cargo": "nota oficial do clube",
+      "fonte": "via Lance e Gazeta Esportiva · 19/12"
+    },
+    {
+      "tipo": "print",
+      "fala": "O clube comemorou nas redes e falou em futuro promissor. Detalhe: se atrasar pagamento, o caso pode voltar pra Justiça.",
+      "imagem": "print_metropoles_corte.png",
+      "veiculo": "Metrópoles *•* 19/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "Então, vascaíno: é alívio de verdade ou ainda é cedo pra festa? Manda pro amigo vascaíno que ainda não viu.",
+      "texto": "Alívio ou|*cedo demais*?"
+    }
+  ],
+  "capa": {
+    "titulo": "Vasco sai da|*recuperação*|judicial",
+    "chamada": "O que muda com a decisão da Justiça ➜",
+    "imagem": "print_terra_corte.png"
+  }
+}

@@ -11,7 +11,7 @@ se a voz errar palavras. Junta tudo em:
                         para a legenda e os cortes, sem precisar adivinhar pelas pausas)
 Imprime "VOZ OK" quando todas as falas passaram na conferência.
 """
-import difflib, json, os, sys
+import difflib, hashlib, json, os, sys
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(__file__))
 from textnorm import spoken, words_for_check
@@ -70,6 +70,8 @@ def main(pasta):
     spec = json.load(open(os.path.join(pasta, "roteiro.json"), encoding="utf-8"))
     torch, tts, asr = carregar()
     sr = tts.sr
+    cache = os.path.join(pasta, "voz_cache")
+    os.makedirs(cache, exist_ok=True)
     partes, cenas, t = [], [], 0.0
     for i, c in enumerate(spec["cenas"]):
         fala = (c.get("fala") or "").strip()
@@ -77,7 +79,18 @@ def main(pasta):
             cenas.append({"ini": round(t, 3), "palavras": [], "nota": 1.0, "fala": ""})
             continue
         print(f"cena {i + 1}: {fala[:60]}…", flush=True)
-        a, ww, nota = gerar_fala(fala, torch, tts, asr)
+        # cache por cena: se a sessão cair no meio (ex.: falta de memória), a nova rodada reaproveita as cenas prontas
+        chave = hashlib.sha1((spoken(fala) + repr(VOZ_CFG) + REF).encode()).hexdigest()[:12]
+        cw, cj = os.path.join(cache, f"{chave}.wav"), os.path.join(cache, f"{chave}.json")
+        if os.path.exists(cw) and os.path.exists(cj):
+            a = sf.read(cw, dtype="float32")[0]
+            info = json.load(open(cj, encoding="utf-8"))
+            ww, nota = [tuple(w) for w in info["palavras"]], info["nota"]
+            print(f"  (reaproveitada do cache: conferência {nota:.2f}, {len(a) / sr:.1f} s)", flush=True)
+        else:
+            a, ww, nota = gerar_fala(fala, torch, tts, asr)
+            sf.write(cw, a, sr)
+            json.dump({"palavras": ww, "nota": nota}, open(cj, "w", encoding="utf-8"))
         cenas.append({"ini": round(t, 3), "fala": fala, "nota": round(nota, 3),
                       "palavras": [(w, round(s + t, 3), round(e + t, 3)) for w, s, e in ww]})
         partes += [a, np.zeros(int(PAUSA * sr), dtype=a.dtype)]
