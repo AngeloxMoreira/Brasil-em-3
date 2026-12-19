@@ -1391,5 +1391,25 @@
   },
   "agendado": "2026-12-19T12:00:00-03:00",
   "obs": "Feito no modelo v2.2 (make.sh), como pede a tarefa agendada e como saíram os 11h anteriores, embora o CLAUDE.md diga que o 12h é do modelo v3. Valor R$ 1.743 já era conhecido desde 11/12 (INPC) e citado no verdade #10 de 13/12; o fato novo é a confirmação oficial de 18/12. Percentual fora do vídeo (7,52% x 7,53% entre fontes) e data do decreto fora (fontes divergem: próximos dias / antes do Natal / entre Natal e Ano Novo). 62,6 mi de pessoas (Dieese) só no Correio/Somos: fora. Descartado: Caixa bloqueia cartões Mastercard em 21/01/2027 (só veículos menores, sem fala, site da Caixa inacessível) — bom candidato para outro horário. 09h de hoje não estava no histórico quando este foi feito. Versões: hook com '2027: R$ 1.743' confundia a voz e 'R$ 1.743' estourava a largura do 1º quadro (big_text só '1.743'); narração cortada de 94 para 71 palavras (42,6→37,1 s). Avisos restantes: quote 6,0 s, big_fact 5,8 s, final 6,0 s."
+ },
+ {
+  "data": "2026-12-19",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "curiosidade/indígenas",
+  "redes": "tiktok",
+  "duracao": 73.0,
+  "assunto": "Verdade ou mentira #16: é falso que vídeo de milhares de indígenas dançando mostre a despedida do cacique Raoni — é o Wangala, o festival dos cem tambores do povo Garo, no nordeste da Índia, gravado em novembro (posts desde 15/11; 'WANGALA' aparece no fundo). Post no X com mais de 51 mil visualizações. Checado por Lupa (16/12) e Aos Fatos (17/12), republicado pelo BRA 1 (18/12); quote do Aos Fatos ('As imagens são de novembro e foram gravadas em um festival na Índia.'); Raoni morreu em 14/12 aos 94 anos e foi enterrado na aldeia Piaraçu (MT) após dois dias de cerimônias (Agência Brasil, 16/12); dica: procurar placa/letreiro e buscar pela imagem; fim: devolve com a despedida de verdade",
+  "spec": "specs/2026-12-19_13h.json",
+  "video": "videos/2026-12-19_13h_instagram_tiktok.mp4",
+  "titulo_tiktok": "Despedida do Raoni? Verdade ou mentira #16",
+  "metricool": {
+   "tiktok": 475977575
+  },
+  "metricool_uuid": {
+   "tiktok": "6016212007679836768"
+  },
+  "agendado": "2026-12-19T13:00:00-03:00",
+  "obs": "Sem cena photo: Agência Brasil não tinha foto sem pessoa em destaque para o assunto (fotos do funeral são Reuters). Pix taxado em 2027 descartado por repetir o #4 (06/12). Número de dançarinos do Guinness ficou fora (fontes divergem: 2.044 x 3.000)."
  }
 ]
