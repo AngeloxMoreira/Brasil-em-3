@@ -1435,5 +1435,53 @@
    "youtube": "-2830378324994798378"
   },
   "agendado": "2026-12-19T18:00:00-03:00"
+ },
+ {
+  "data": "2026-12-19",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 79.1,
+  "assunto": "O dia em 3: Vasco sai da recuperação judicial (Justiça do Rio encerrou a fiscalização em 18/12; quote da juíza 'agora, só gera amarras ao próprio Clube' via ge/Terra; dívida segue, plano com credores vale) — futebol primeiro; salário mínimo de 2027 oficial em R$ 1.743 (+R$ 122; carteira vê em fevereiro, aposentado do piso no benefício de janeiro); STF mantém por 7 a 3 o início da CBS em 1º/01/2027 (CBS no lugar de PIS e Cofins; pedido de adiamento de CNA, CNC, CNT e CNS) no lugar do 09h, que não foi produzido (Metrópoles 19/12, Tribuna PR 16/12); amanhã: Xuxa no Maracanã domingo 20/12 às 19h, esgotado, ao vivo no Multishow e Globoplay (Correio da Manhã 10/12, Diário do Rio, Riotur/ABIH-RJ); poll com 3 opções; fecho: manda pra quem ganha o mínimo e não viu o valor novo",
+  "spec": "specs/2026-12-19_21h.json",
+  "video": "videos/2026-12-19_21h_instagram_tiktok.mp4",
+  "carrossel": [
+   "videos/carrosseis/2026-12-19_carrossel_slide_1.jpg",
+   "videos/carrosseis/2026-12-19_carrossel_slide_2.jpg",
+   "videos/carrosseis/2026-12-19_carrossel_slide_3.jpg",
+   "videos/carrosseis/2026-12-19_carrossel_slide_4.jpg",
+   "videos/carrosseis/2026-12-19_carrossel_slide_5.jpg"
+  ],
+  "titulo_tiktok": "O dia em 3: Vasco, salário mínimo e CBS",
+  "metricool": {
+   "tiktok": 476437528,
+   "instagram_carrossel": 476437541
+  },
+  "metricool_uuid": {
+   "tiktok": "-1513472346784118061",
+   "instagram_carrossel": "-1812908152097127307"
+  },
+  "agendado": "2026-12-19T21:00:00-03:00",
+  "obs": "09h de hoje não existe (falha de produção): o 3º item foi o assunto mais falado do dia com efeito e data (STF/CBS). Alíquota da CBS ficou fora (10,5% do Senado x 11,3468% de referência do TCU são coisas diferentes nas fontes). Pautas-bomba (súmula do STF, 7 votos) fora: resultado final não confirmado. Primeira voz passou de 80 s (82,2) e a fala da Xuxa com 'esgotado' saía como 'gotados': regeradas só s2, s7, s7b e s8 (script de regeração parcial) → 79,1 s, VOZ OK. 'mark' do headline precisa ser string (lista quebra o render). Pronúncias novas no textnorm: CBS, PIS, Cofins. Avisos de cena longa (recap3 17 s, versus 10 s) como nos dias anteriores."
+ },
+ {
+  "data": "2026-12-19",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 178.0,
+  "assunto": "Edição do dia 19/12: salário mínimo de 2027 R$ 1.743 (12h), verdade ou mentira #16 vídeo da Índia não é despedida do Raoni (13h), Vasco sai da recuperação judicial (18h, v3); sem capítulo das 09h (não foi produzido); outro: amanhã às 10h sai A semana em 3",
+  "spec": "specs/2026-12-19_edicao.json",
+  "video": "videos/semana/2026-12-19_edicao_youtube.mp4",
+  "titulo_youtube": "Brasil em 3 — edição de 19/12: salário mínimo de R$ 1.743, vídeo falso do Raoni e Vasco",
+  "metricool": {
+   "youtube": 476437559
+  },
+  "metricool_uuid": {
+   "youtube": "2885952446263608152"
+  },
+  "agendado": "2026-12-19T21:30:00-03:00"
  }
 ]
