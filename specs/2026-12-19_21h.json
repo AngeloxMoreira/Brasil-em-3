@@ -1,0 +1,234 @@
+{
+ "id": "2026-12-19_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "ge · Terra · Lance · Ministério do Planejamento · CNN Brasil · Metrópoles · Tribuna PR · Correio da Manhã",
+ "keywords": [
+  "Vasco",
+  "recuperação judicial",
+  "dívida",
+  "salário mínimo",
+  "mil setecentos e quarenta e três",
+  "fevereiro",
+  "janeiro",
+  "sete a três",
+  "CBS",
+  "PIS",
+  "Cofins",
+  "Xuxa",
+  "Maracanã",
+  "esgotado"
+ ],
+ "caption_fix": {
+  "Vascu": "Vasco",
+  "Cebeésse": "CBS",
+  "cê bê ésse": "CBS",
+  "CBE": "CBS",
+  "Pís": "PIS",
+  "Cofíns": "Cofins",
+  "Confins": "Cofins",
+  "Chucha": "Xuxa",
+  "Shusha": "Xuxa",
+  "Maracana": "Maracanã",
+  "Globo Play": "Globoplay",
+  "Multi show": "Multishow",
+  "esse tê efe": "STF",
+  "Grobo": "Globo",
+  "Global Play": "Globoplay",
+  "Grobo Play": "Globoplay",
+  "Roboplay": "Globoplay"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Vasco saiu da recuperação judicial... a Justiça do Rio encerrou ontem à noite.",
+   "voice2": "Segundo: o salário mínimo do ano que vem é oficial, mil setecentos e quarenta e três reais. E o terceiro: o STF manteve o novo imposto, a CBS, pra primeiro de janeiro.",
+   "params": {
+    "items": [
+     {
+      "title": "Vasco sai da recuperação",
+      "big": "FIM DA RJ",
+      "line": "Justiça do Rio encerrou na sexta",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Salário mínimo 2027",
+      "big": "R$ 1.743",
+      "line": "Valor confirmado pelo governo",
+      "color": "green",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Reforma tributária",
+      "big": "1º/01",
+      "line": "STF manteve a CBS em janeiro",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Pra juíza, com o plano já aprovado pelos credores, a fiscalização virou peso.",
+   "params": {
+    "name": "Simone Gastesi Chevrand",
+    "role": "juíza do caso · decisão de 18/12",
+    "initials": "SC",
+    "color": "blue",
+    "quote": "…agora, só gera amarras ao próprio Clube.",
+    "source": "via ge e Terra"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Aí que tá: a dívida não sumiu, tá? Se atrasar pagamento, o caso pode voltar pra Justiça.",
+   "params": {
+    "title": "VASCO · E AGORA?",
+    "big_text": "DÍVIDA SEGUE",
+    "sub_text": "PLANO COM CREDORES VALE",
+    "sub_cue": "atrasar",
+    "color": "blue",
+    "icon": "alert",
+    "icon_color": "white",
+    "cue": "dívida"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "No mínimo, são cento e vinte e dois reais a mais. Quem é de carteira vê no salário de fevereiro... e o aposentado do piso, no benefício de janeiro.",
+   "params": {
+    "title": "Salário mínimo de 2027",
+    "cards": [
+     {
+      "big": "+R$ 122",
+      "small": "POR MÊS",
+      "color": "green",
+      "cue": "cento"
+     },
+     {
+      "big": "FEV",
+      "small": "CARTEIRA",
+      "color": "yellow",
+      "cue": "fevereiro"
+     },
+     {
+      "big": "JAN",
+      "small": "APOSENTADO DO PISO",
+      "color": "blue",
+      "cue": "aposentado"
+     }
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "legenda": false,
+   "voice": "No STF, deu sete a três. Os ministros negaram adiar o começo da reforma tributária.",
+   "params": {
+    "source": "Metrópoles",
+    "text": "STF mantém início da reforma tributária para janeiro de 2027",
+    "url": "metropoles.com/brasil/stf-mantem-inicio-da-reforma-tributaria-para-janeiro-de-2027",
+    "date": "19/12/2026",
+    "mark": "janeiro 2027",
+    "cue": "sete"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Na prática, a CBS entra no lugar do PIS e da Cofins. O pedido pra adiar veio de entidades do comércio, do agro, do transporte e da saúde.",
+   "params": {
+    "header": "O QUE MUDA EM 1º/01",
+    "vs_text": "→",
+    "left": {
+     "label": "SAEM",
+     "lines": [
+      "PIS",
+      "COFINS"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "PIS"
+    },
+    "right": {
+     "label": "ENTRA",
+     "lines": [
+      "CBS"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "entra"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Show da Xuxa no Maracanã, às sete da noite.",
+   "voice2": "O ingresso acabou... mas passa ao vivo no Multishow e no Globoplay.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "DOMINGO, 19H",
+    "sub_text": "XUXA NO MARACANÃ",
+    "sub_cue": "Xuxa",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Ao vivo no",
+     "*Multishow e Globoplay*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem ganha o mínimo e não viu o valor novo.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Vasco sai da RJ",
+      "color": "blue"
+     },
+     {
+      "label": "Mínimo de R$ 1.743",
+      "color": "green"
+     },
+     {
+      "label": "CBS em janeiro",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Vasco, salário mínimo e CBS",
+  "tiktok": "Os 3 assuntos de 19/12: a Justiça do Rio encerrou a recuperação judicial do Vasco na sexta (18/12) — o plano com os credores continua valendo e a dívida não some (ge, Terra, Lance); o salário mínimo de 2027 é oficial: R$ 1.743, R$ 122 a mais, no salário de fevereiro para quem é de carteira (Ministério do Planejamento, via CNN Brasil); e o STF, por 7 a 3, manteve para 1º/01/2027 o início da CBS, que entra no lugar do PIS e da Cofins (Metrópoles, Tribuna PR). Amanhã (20/12), 19h: Xuxa no Maracanã, ingressos esgotados, ao vivo no Multishow e no Globoplay (Correio da Manhã). #brasilem3 #noticias #resumododia #vasco #salariominimo #reformatributaria"
+ }
+}

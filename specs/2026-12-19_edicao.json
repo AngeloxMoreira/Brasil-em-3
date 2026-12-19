@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-19_edicao",
+  "periodo": "sáb · 19/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: o Vasco fora da recuperação judicial, o salário mínimo novo e o vídeo que não é do cacique Raoni.",
+  "outro": "Se inscreve: amanhã, às dez da manhã, sai a semana em três, com o que mais importou nesses sete dias.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-19_12h_instagram_tiktok.mp4",
+      "titulo": "Salário mínimo de 2027: R$ 1.743 é oficial",
+      "area": "bolso",
+      "dado": "R$ 1.743",
+      "cor": "green"
+    },
+    {
+      "video": "videos/2026-12-19_13h_instagram_tiktok.mp4",
+      "titulo": "Vídeo da Índia não é despedida do Raoni",
+      "area": "verdade ou mentira",
+      "dado": "MENTIRA",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-19_18h_instagram_tiktok.mp4",
+      "titulo": "Vasco sai da recuperação judicial",
+      "area": "futebol",
+      "dado": "FIM DA RJ",
+      "cor": "blue"
+    }
+  ]
+}
