@@ -1,0 +1,71 @@
+{
+  "id": "2026-12-19_teste",
+  "slot": "teste",
+  "ordem": "1 DE 3",
+  "editoria": "ECONOMIA",
+  "data": "19/12",
+  "destaques": [
+    "Banco Central",
+    "sete mil",
+    "trinta mil",
+    "dez mil",
+    "três mil",
+    "março"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Dinheiro que cair na sua conta à noite vai ter limite.",
+      "titulo": "Dinheiro à noite|vai ter *limite*",
+      "imagem": "foto_dinheiro.jpg",
+      "credito": "Marcello Casal Jr/Agência Brasil"
+    },
+    {
+      "tipo": "print",
+      "fala": "O Banco Central aprovou a regra nessa sexta. O que entrar entre oito da noite e seis da manhã, você só movimenta até sete mil reais.",
+      "imagem": "print_metropoles_corte.png",
+      "veiculo": "Metrópoles *•* 18/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "E vale também pro fim de semana e pro feriado. Pra pessoa física, o teto é sete mil. Pra empresa, trinta mil.",
+      "numero": "*R$ 7* mil",
+      "rotulo": "para pessoa física|empresas: até R$ 30 mil"
+    },
+    {
+      "tipo": "print",
+      "fala": "O motivo é golpe, tá? O golpista recebe de madrugada e espalha o dinheiro por várias contas, antes de alguém perceber.",
+      "imagem": "print_infomoney_corte.png",
+      "veiculo": "InfoMoney *•* 18/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Na prática: caíram dez mil num sábado? Você usa sete mil no fim de semana. Os outros três mil liberam segunda, às seis da manhã.",
+      "numero": "*R$ 10* mil",
+      "rotulo": "recebidos num sábado|R$ 7 mil já · R$ 3 mil na segunda"
+    },
+    {
+      "tipo": "foto",
+      "fala": "Detalhe: o dinheiro que já estava na conta continua livre. A trava é só pro que entra nesses horários.",
+      "imagem": "foto_dinheiro.jpg",
+      "credito": "Marcello Casal Jr/Agência Brasil"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Começa a valer em primeiro de março. Quem precisar de mais pode pedir aumento, mas o banco analisa antes.",
+      "numero": "*1º* de março",
+      "rotulo": "quando a regra passa a valer|aumento só com análise do banco"
+    },
+    {
+      "tipo": "final",
+      "fala": "Conhece alguém que vende à noite ou no fim de semana e recebe tudo na conta? Manda pra essa pessoa, que dá tempo de se organizar.",
+      "texto": "Manda pra quem|vende *à noite*"
+    }
+  ],
+  "capa": {
+    "titulo": "Dinheiro à noite|vai ter *limite*",
+    "chamada": "R$ 7 mil a partir de março. Veja como fica ➜",
+    "imagem": "foto_dinheiro.jpg",
+    "credito": "Marcello Casal Jr/Agência Brasil"
+  }
+}
