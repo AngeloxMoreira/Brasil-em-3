@@ -1483,5 +1483,29 @@
    "youtube": "2885952446263608152"
   },
   "agendado": "2026-12-19T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "10h",
+  "formato": "semana",
+  "redes": "youtube",
+  "area": "resumo semanal",
+  "assunto": "A semana em 3 (13 a 19 de dezembro): Flamengo anuncia o técnico Joaquín Papa; escala 5x2 — STF mantém (6 a 0) e jornada de 42 h começa em 16/12; salário mínimo de 2027 confirmado em R$ 1.743; é falsa a briga de baianos e chineses na BYD; PSG bicampeão em cima do algoz do Palmeiras; INSS de dezembro só finais 1 e 2 antes do Natal; botijão de gás mais caro desde 16/12. Escolha por views + compartilhamentos TikTok/Instagram de 13 a 19/12 (Flamengo 216+1, escala 5x2 de 15/12 128+11, salário mínimo 171 e 2 compartilhamentos, BYD 160, PSG 179+4, INSS 127, botijão 116); Grêmio/Inter e Vasco ficaram fora para não ter 3 de futebol",
+  "duracao": 308.0,
+  "spec": "specs/2026-12-20_semana.json",
+  "video": "videos/semana/2026-12-20_semana_youtube.mp4",
+  "capitulos": [
+   "2026-12-14_18h",
+   "2026-12-15_06h",
+   "2026-12-19_12h",
+   "2026-12-17_13h",
+   "2026-12-16_18h",
+   "2026-12-15_11h",
+   "2026-12-16_11h"
+  ],
+  "metricool_ids": {
+   "youtube": 476864046
+  },
+  "uuid": "1558528230181456239"
  }
 ]
