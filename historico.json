@@ -1507,5 +1507,26 @@
    "youtube": 476864046
   },
   "uuid": "1558528230181456239"
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/trabalho",
+  "duracao": 39.3,
+  "assunto": "Abono do PIS/Pasep 2026 (ano-base 2024): 265.180 trabalhadores ainda não sacaram R$ 291,1 milhões na Caixa e no BB; prazo até 30/12/2026 (MTE, gov.br 09/12); valor de R$ 136 (1 mês) a R$ 1.621 (12 meses); direito: carteira em 2024 com média até R$ 2.766/mês, PIS há 5+ anos; consulta no app Carteira de Trabalho Digital, gov.br ou 158; quote do MTE 'Os beneficiários têm até 30 de dezembro de 2026 para sacar os valores.'; repercussão Jornal Noroeste (19/12), Jornal Cruzeiro do Sul (10/12), BHAZ (09/12); foto carteira de trabalho (Marcello Casal Jr/Agência Brasil); fim: 'tem alguém assim na família? avisa antes do dia 30'",
+  "spec": "specs/2026-12-20_12h.json",
+  "video": "videos/2026-12-20_12h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 476994363,
+   "youtube": 476994385
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-4108456651921472164",
+   "youtube": "5635722303868715631"
+  },
+  "agendado": "2026-12-20T12:00:00-03:00",
+  "obs": "Modelo v2.2 (make.sh), como pede a tarefa agendada e como saíram os 12h anteriores. Números do MTE são de 09/12 (fato novo: faltam 10 dias, cobertura de 19-20/12); fora do vídeo: devolução ao FAT e pedido depois do prazo (gov.br não diz). Descartado: reforma tributária com período de testes maior (19/12) — afeta empresas, menos direto. Versões: 'Abono do PIS' no começo fazia a voz engolir 'PIS' e 'R$ 291 MI' encostava na borda do 1º quadro (big_text '291 MI'); narração de 93 para 70 palavras (46,7→39,3 s). Avisos restantes: hook 6,3 s, repercussão 5,6 s, bars 6,2 s, foto 5,7 s, final 8,0 s (com voice2/text2)."
  }
 ]
