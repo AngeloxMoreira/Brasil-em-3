@@ -1548,5 +1548,29 @@
   },
   "agendado": "2026-12-20T13:00:00-03:00",
   "obs": "Sem checagens de 18–20/12 na Lupa e no Aos Fatos; g1 e Estadão bloqueados para leitura. Só o Boatos.org checou o caso do Wagner Moura, por isso a repercussão mostra casos anteriores do mesmo golpe (Gazeta do Paraná, Lupa). Não há nota da equipe do ator, do BC nem do hospital: a fala é da própria checagem. 'gê um' e 'Boatos ponto órg' atrapalhavam a conferência da voz: tirados da narração. Avisos de cena longa só em cenas animadas (true_false 14 s com pausa, fechamento 12 s com text2)."
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 62.4,
+  "ranking": 1,
+  "nota": 18,
+  "assunto": "Palmeiras acerta Lucas Barbosa, do Bragantino: R$ 45 milhões por 80% dos direitos (via ge, Lance, Gazeta Esportiva, TV Sim, 19/12); proposta oficial e acerto pessoal na sexta (ESPN, 18/12); Bragantino pagou R$ 16 mi pela mesma fatia em jan/2025 (Terra) — quase o triplo; Erick Belé (19) vai ao Bragantino; 2026: 50 jogos, 9 gols, 10 assistências; falta o anúncio oficial; janela abre 04/01; virada: em abril, após Bragantino 0 x 1 Palmeiras, ele disse 'Mas, na minha percepção, mandamos no jogo' (ao Premiere, via Gazeta Esportiva 26/04); prints ESPN, Gazeta Esportiva, TV Sim; fecho: reforço ou pagou caro? manda pro amigo do Verdão",
+  "spec": "v3/producao/2026-12-20/18h/roteiro.json",
+  "video": "videos/2026-12-20_18h_instagram_tiktok.mp4",
+  "obs": "Sessão das 07h do v3 não rodou: pauta curta de futebol feita às 18h (v3/pautas/2026-12-20.md). Último dia do teste do futebol. Sem fato de futebol muito forte nas últimas 24 h (final do Paulista Feminino só termina ~17h20); escolhido o maior negócio do mercado no fim de semana (nº 3 da pauta de 19/12, ainda não publicado). Fora por divergência/fonte única: status exato (Gazeta 15:07 'negocia' x outros 'acertou' — vídeo diz 'falta o anúncio oficial'), recompra do Erick Belé, 'artilheiro' (só TV Sim), posição, altura, cinco temporadas (tirado da fala). Print do Lance deu erro 500 de novo; sem foto da Agência Brasil. Cena 4 encurtada (estava 9,7 s parada).",
+  "posts": {
+   "instagram_tiktok": "477386016",
+   "youtube": "477386037"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "6913148003414199895",
+   "youtube": "7028631627299835750"
+  },
+  "agendado": "2026-12-20T18:00:00-03:00"
  }
 ]
