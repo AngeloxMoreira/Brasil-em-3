@@ -1,0 +1,241 @@
+{
+ "id": "2026-12-20_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "ESPN · Gazeta Esportiva · JB · Folhapress · Fazenda/AGU · MTE",
+ "keywords": [
+  "Palmeiras",
+  "Lucas Barbosa",
+  "quarenta e cinco milhões",
+  "dezesseis milhões",
+  "triplo",
+  "reforma",
+  "março",
+  "CBS",
+  "IBS",
+  "fevereiro",
+  "PIS",
+  "dia trinta",
+  "DAS",
+  "MEI",
+  "amanhã"
+ ],
+ "caption_fix": {
+  "Bragantíno": "Bragantino",
+  "Cebeésse": "CBS",
+  "cê bê ésse": "CBS",
+  "CBE": "CBS",
+  "í bê ésse": "IBS",
+  "IBES": "IBS",
+  "Íbes": "IBS",
+  "í pê í": "IPI",
+  "Pís": "PIS",
+  "Cofíns": "Cofins",
+  "Confins": "Cofins",
+  "mêi": "MEI",
+  "Mei": "MEI",
+  "dás": "DAS",
+  "Dás": "DAS",
+  "esse tê efe": "STF"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Palmeiras vai pagar quarenta e cinco milhões no Lucas Barbosa, do Bragantino.",
+   "voice2": "Segundo: o governo aceitou adiar pra março o imposto novo, a CBS. E o terceiro: tem dinheiro do PIS parado no banco.",
+   "params": {
+    "items": [
+     {
+      "title": "Palmeiras e Lucas Barbosa",
+      "big": "R$ 45 MI",
+      "line": "Por 80% dos direitos",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Reforma tributária",
+      "big": "MARÇO",
+      "line": "Governo aceita adiar a CBS",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Abono do PIS",
+      "big": "ATÉ 30/12",
+      "line": "Dinheiro parado no banco",
+      "color": "green",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Detalhe: o Bragantino pagou dezesseis milhões por essa mesma fatia no ano passado. Quase o triplo.",
+   "voice2": "Agora falta só o anúncio oficial, tá?",
+   "params": {
+    "title": "PALMEIRAS · LUCAS BARBOSA",
+    "big_text": "R$ 45 MI",
+    "sub_text": "EM 2025: R$ 16 MI",
+    "sub_cue": "dezesseis",
+    "color": "blue",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "Detalhe",
+    "text2": [
+     "Falta o",
+     "*anúncio oficial*"
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "legenda": false,
+   "voice": "Na reforma tributária, o governo recuou e fechou acordo com o comércio, a indústria, o agro e o transporte.",
+   "params": {
+    "source": "JB",
+    "text": "Governo aceita adiar em 60 dias a implementação da reforma tributária",
+    "url": "jb.com.br/economia/2026/12/1061916-governo-aceita-adiar-em-60-dias-a-implementacao-da-reforma-tributaria.html",
+    "date": "20/12/2026",
+    "mark": "adiar em 60 dias",
+    "cue": "recuou"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Na prática: PIS, Cofins e IPI ficam até o fim de fevereiro. A CBS e o IBS começam em primeiro de março.",
+   "params": {
+    "header": "SE O STF APROVAR",
+    "vs_text": "→",
+    "left": {
+     "label": "ATÉ 28/02",
+     "lines": [
+      "PIS",
+      "COFINS",
+      "IPI"
+     ],
+     "color": "red",
+     "icon": "clock",
+     "cue": "PIS"
+    },
+    "right": {
+     "label": "DESDE 1º/03",
+     "lines": [
+      "CBS",
+      "IBS"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "começam"
+    }
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Aí que tá: ainda falta o STF aprovar. Até lá, vale janeiro.",
+   "params": {
+    "name": "Fazenda, AGU e Comitê Gestor do IBS",
+    "role": "nota conjunta · 19/12",
+    "initials": "MF",
+    "color": "yellow",
+    "quote": "Ou seja, o acordo não suspende a exigibilidade de tributos.",
+    "source": "via O Globo e Rádio Pampa"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Do PIS: são duzentos e noventa e um milhões parados... até mil seiscentos e vinte e um reais por pessoa. O prazo é dia trinta.",
+   "params": {
+    "title": "Abono do PIS 2026",
+    "cards": [
+     {
+      "big": "R$ 291 MI",
+      "small": "PARADOS",
+      "color": "green",
+      "cue": "duzentos"
+     },
+     {
+      "big": "R$ 1.621",
+      "small": "ATÉ, POR PESSOA",
+      "color": "yellow",
+      "cue": "mil"
+     },
+     {
+      "big": "30/12",
+      "small": "PRAZO",
+      "color": "red",
+      "cue": "prazo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Vence o DAS do MEI de novembro... era dia vinte, mas caiu no domingo.",
+   "voice2": "Quem é MEI paga até segunda pra não ter multa e juros.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "SEGUNDA, 21/12",
+    "sub_text": "VENCE O DAS DO MEI",
+    "sub_cue": "Vence",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Atrasou?",
+     "*multa + juros*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem é MEI e ainda não pagou o DAS.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Lucas Barbosa no Palmeiras",
+      "color": "blue"
+     },
+     {
+      "label": "Reforma pra março",
+      "color": "yellow"
+     },
+     {
+      "label": "PIS até dia 30",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Palmeiras, reforma e PIS",
+  "tiktok": "Os 3 assuntos de 20/12: o Palmeiras acertou Lucas Barbosa, do Bragantino, por R$ 45 milhões por 80% dos direitos — o Bragantino pagou R$ 16 mi pela mesma fatia em 2025; falta o anúncio oficial (ESPN, Gazeta Esportiva); o governo aceitou adiar para 1º/03/2027 a cobrança da CBS e do IBS — PIS, Cofins e IPI ficam até 28/02, mas o acordo ainda precisa ser aprovado pelo STF (nota da Fazenda, AGU e Comitê Gestor do IBS; JB, Folhapress); e R$ 291 milhões do abono do PIS/Pasep seguem parados, com saque até 30/12 (MTE). Amanhã (21/12) vence o DAS do MEI de novembro. #brasilem3 #noticias #resumododia #palmeiras #reformatributaria #pis"
+ }
+}

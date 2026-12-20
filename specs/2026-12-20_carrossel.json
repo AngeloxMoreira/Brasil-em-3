@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-20_carrossel",
+ "data": "DOM · 20/12/2026",
+ "items": [
+  {
+   "area": "Futebol",
+   "titulo": "Palmeiras acerta Lucas Barbosa",
+   "big": "R$ 45 MI",
+   "linhas": [
+    "Por 80% dos direitos; o Bragantino pagou R$ 16 mi pela mesma fatia em 2025",
+    "Falta o anúncio oficial; a janela abre em 4 de janeiro"
+   ],
+   "fonte": "ESPN · Gazeta Esportiva · 18-19/12",
+   "cor": "blue",
+   "icon": "coin"
+  },
+  {
+   "area": "Impostos",
+   "titulo": "Governo aceita adiar a CBS",
+   "big": "1º/03",
+   "linhas": [
+    "CBS e IBS começam em março; PIS, Cofins e IPI ficam até 28/02",
+    "O acordo ainda precisa ser aprovado pelo STF; até lá, vale janeiro"
+   ],
+   "fonte": "Fazenda/AGU · JB · Folhapress · 19-20/12",
+   "cor": "yellow",
+   "icon": "building"
+  },
+  {
+   "area": "Trabalho",
+   "titulo": "Abono do PIS parado no banco",
+   "big": "ATÉ 30/12",
+   "linhas": [
+    "R$ 291 milhões ainda não foram sacados; até R$ 1.621 por pessoa",
+    "Consulta no app Carteira de Trabalho Digital, no gov.br ou no 158"
+   ],
+   "fonte": "Ministério do Trabalho · 09/12",
+   "cor": "green",
+   "icon": "coin"
+  }
+ ]
+}
