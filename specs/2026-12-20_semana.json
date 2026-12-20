@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-20_semana",
+  "periodo": "13 a 19 de dezembro",
+  "intro": "Semana cheia, viu? O Flamengo trocou de técnico, a escala 5x2 começou e saiu o mínimo de 2027.",
+  "outro": "Se inscreve, tá? Toda noite, às nove e meia, tem edição do dia. E domingo, o resumo da semana.",
+  "capitulos": [
+    {"video": "videos/2026-12-14_18h_instagram_tiktok.mp4", "titulo": "Flamengo anuncia o técnico Joaquín Papa", "area": "futebol", "dado": "40 ANOS", "cor": "red"},
+    {"video": "videos/2026-12-15_06h_instagram_tiktok.mp4", "titulo": "Escala 5x2: STF mantém e jornada de 42 h começa em 16/12", "area": "política", "dado": "6 A 0", "cor": "blue"},
+    {"video": "videos/2026-12-19_12h_instagram_tiktok.mp4", "titulo": "Salário mínimo de 2027 confirmado em R$ 1.743", "area": "salário", "dado": "+R$ 122", "cor": "green"},
+    {"video": "videos/2026-12-17_13h_instagram_tiktok.mp4", "titulo": "É falsa a briga de baianos e chineses na BYD", "area": "verdade ou mentira", "dado": "MENTIRA", "cor": "red"},
+    {"video": "videos/2026-12-16_18h_instagram_tiktok.mp4", "titulo": "PSG bicampeão em cima do algoz do Palmeiras", "area": "futebol", "dado": "2 x 0", "cor": "gold"},
+    {"video": "videos/2026-12-15_11h_instagram_tiktok.mp4", "titulo": "INSS de dezembro: só finais 1 e 2 antes do Natal", "area": "aposentadoria", "dado": "22/12", "cor": "yellow"},
+    {"video": "videos/2026-12-16_11h_instagram_tiktok.mp4", "titulo": "Botijão de gás mais caro desde 16/12", "area": "consumidor", "dado": "+R$ 2", "cor": "white"}
+  ]
+}
