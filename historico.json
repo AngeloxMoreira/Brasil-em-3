@@ -1572,5 +1572,49 @@
    "youtube": "7028631627299835750"
   },
   "agendado": "2026-12-20T18:00:00-03:00"
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 78.6,
+  "assunto": "O dia em 3: Palmeiras acerta Lucas Barbosa por R$ 45 mi (80%; Bragantino pagou R$ 16 mi em 2025; falta anúncio oficial) — futebol primeiro; governo aceita adiar CBS/IBS para 1º/03/2027 (PIS, Cofins e IPI até 28/02; depende de homologação do STF; quote da nota conjunta Fazenda/AGU/Comitê Gestor do IBS 'Ou seja, o acordo não suspende a exigibilidade de tributos.'; manchete JB 20/12) — no lugar do 09h político, que não foi produzido (assunto mais falado do dia: capas de Folha, Estadão, O Globo); abono do PIS R$ 291 mi parados até 30/12. Amanhã: DAS do MEI de novembro vence segunda 21/12 (dia 20 caiu no domingo). Fim: manda pra quem é MEI e não pagou o DAS",
+  "spec": "specs/2026-12-20_21h.json",
+  "video": "videos/2026-12-20_21h_instagram_tiktok.mp4",
+  "carrossel": "specs/2026-12-20_carrossel.json",
+  "titulo_tiktok": "O dia em 3: Palmeiras, reforma e PIS",
+  "metricool": {
+   "tiktok": 477662899,
+   "instagram_carrossel": 477662919
+  },
+  "metricool_uuid": {
+   "tiktok": "-4974270503499119843",
+   "instagram_carrossel": "-2125421032677290141"
+  },
+  "agendado": "2026-12-20T21:00:00-03:00",
+  "obs": "Primeira versão deu 85,6 s: enxugadas as falas do recap, do Palmeiras, da manchete, da nota e do PIS (78,6 s). PRON novo no textnorm: IBS, IPI, DAS. Fora: data em que a AGU protocola o acordo no STF (só Folhapress diz segunda 21/12), nome do ministro da Fazenda (fontes divergem), efeito em preços (nenhuma fonte). Avisos de cena longa só em cenas animadas/com voice2."
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 177.2,
+  "assunto": "Edição do dia 20/12: abono do PIS R$ 291 mi (12h), verdade ou mentira #17 Wagner Moura atropelado é golpe (13h), Palmeiras paga R$ 45 mi em Lucas Barbosa (18h, v3); sem capítulo das 09h (não foi produzido); intro: 'Hoje: o Palmeiras paga R$ 45 milhões num reforço, o PIS parado no banco e um golpe com nome famoso.'; outro: edição toda noite às nove e meia",
+  "spec": "specs/2026-12-20_edicao.json",
+  "video": "videos/semana/2026-12-20_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-20_12h",
+   "2026-12-20_13h",
+   "2026-12-20_18h"
+  ],
+  "metricool_ids": {
+   "youtube": 477662937
+  },
+  "uuid": "8021423718923714846",
+  "agendado": "2026-12-20T21:30:00-03:00"
  }
 ]
