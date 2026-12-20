@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-20_12h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Ministério do Trabalho e Emprego · Jornal Noroeste · Jornal Cruzeiro · BHAZ",
+ "keywords": [
+  "PIS",
+  "milhões",
+  "30",
+  "sacaram",
+  "mínimo",
+  "Ministério",
+  "158",
+  "carteira",
+  "2024"
+ ],
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "R$ 291 milhões do PIS parados no banco. E o prazo acaba dia 30.",
+   "legenda": false,
+   "params": {
+    "top_text": "ABONO DO PIS/PASEP · R$",
+    "big_text": "291 MI",
+    "bottom_text": "ESQUECIDOS NO BANCO · PRAZO ATÉ 30/12",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... são 265 mil trabalhadores que ainda não sacaram.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Jornal Noroeste",
+      "domain": "jornalnoroeste.com.br",
+      "date": "19/12",
+      "text": "PIS/Pasep: prazo para sacar abono de até R$ 1.621 termina em 30 de dezembro",
+      "cue": "Olha"
+     },
+     {
+      "source": "Jornal Cruzeiro do Sul",
+      "domain": "jornalcruzeiro.com.br",
+      "date": "10/12",
+      "text": "R$ 291 milhões do PIS/Pasep ainda esperam saque e prazo termina em 30 de dezembro",
+      "cue": "mil"
+     },
+     {
+      "source": "BHAZ",
+      "domain": "bhaz.com.br",
+      "date": "09/12",
+      "text": "Prazo para sacar abono do PIS/Pasep termina em dezembro; veja quem tem direito",
+      "cue": "sacaram"
+     }
+    ]
+   }
+  },
+  {
+   "type": "bars",
+   "voice": "Dá até R$ 1.621 por pessoa... um salário mínimo inteiro.",
+   "legenda": false,
+   "params": {
+    "header": "Valor do abono (ano-base 2024)",
+    "items": [
+     {
+      "label": "1 mês trabalhado",
+      "value": 136,
+      "display": "R$ 136",
+      "color": "yellow",
+      "cue": "Dá"
+     },
+     {
+      "label": "12 meses trabalhados",
+      "value": 1621,
+      "display": "R$ 1.621",
+      "color": "green",
+      "cue": "inteiro"
+     }
+    ],
+    "max": 1800,
+    "decimals": 0
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Quem confirma a data é o Ministério do Trabalho.",
+   "legenda": false,
+   "params": {
+    "name": "Ministério do Trabalho e Emprego",
+    "role": "nota oficial · 09/12/2026",
+    "initials": "MTE",
+    "color": "blue",
+    "quote": "Os beneficiários têm até 30 de dezembro de 2026 para sacar os valores.",
+    "source": "via gov.br/trabalho-e-emprego"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Pra conferir: Carteira de Trabalho Digital... ou liga no 158.",
+   "legenda": false,
+   "params": {
+    "src": "assets/fotos/abono_lote-complementar-do.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil",
+    "text": "App Carteira Digital · tel. 158",
+    "cue": "conferir"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Vale pra quem trabalhou de carteira em 2024.",
+   "legenda": false,
+   "params": {
+    "title": "Trabalhou de carteira em 2024?",
+    "big_text": "ATÉ R$ 2.766/MÊS",
+    "sub_text": "SALÁRIO MÉDIO · PIS HÁ 5 ANOS+",
+    "sub_cue": "2024",
+    "color": "green",
+    "icon": "people",
+    "icon_color": "white",
+    "cue": "carteira",
+    "text2": [
+     "Conhece alguém assim?",
+     "Avisa *antes do dia 30*"
+    ]
+   },
+   "voice2": "Tem alguém assim na família? Avisa antes do dia 30."
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Abono do PIS/Pasep: R$ 291,1 milhões ainda estão parados na Caixa e no Banco do Brasil, e o prazo para sacar acaba em 30 de dezembro.\nSão 265.180 trabalhadores que ainda não retiraram o abono de 2026 (ano-base 2024), segundo o Ministério do Trabalho e Emprego. O valor vai de R$ 136 (1 mês trabalhado) a R$ 1.621 (12 meses). Tem direito quem trabalhou de carteira em 2024 com média de até R$ 2.766 por mês, está no PIS/Pasep há pelo menos 5 anos e teve os dados informados certinho pelo empregador. Consulta no app Carteira de Trabalho Digital, no gov.br ou pelo telefone 158.\nConhece alguém que trabalhou de carteira em 2024? Avisa antes do dia 30.\nFonte: Ministério do Trabalho e Emprego (09/12); Jornal Noroeste (19/12), Jornal Cruzeiro do Sul (10/12), BHAZ (09/12)\n#brasilem3 #noticias #pis #abonosalarial #pispasep",
+  "tiktok_title": "PIS/Pasep: R$ 291 milhões esquecidos, prazo até 30/12",
+  "tiktok": "Abono do PIS/Pasep: 265 mil trabalhadores ainda não sacaram R$ 291 milhões, e o prazo acaba em 30 de dezembro. Vai de R$ 136 a R$ 1.621. Consulta no app Carteira de Trabalho Digital ou no 158. Fonte: Ministério do Trabalho e Emprego. #brasilem3 #noticias #pis #abonosalarial #pispasep",
+  "youtube_title": "PIS/Pasep: R$ 291 milhões esquecidos e prazo até 30 de dezembro #shorts",
+  "youtube_desc": "Abono do PIS/Pasep: 265.180 trabalhadores ainda não sacaram o abono salarial de 2026 (ano-base 2024), e R$ 291,1 milhões continuam disponíveis na Caixa (PIS) e no Banco do Brasil (Pasep). Segundo o Ministério do Trabalho e Emprego: \"Os beneficiários têm até 30 de dezembro de 2026 para sacar os valores.\" O valor é proporcional aos meses trabalhados em 2024: de R$ 136 (1 mês) a R$ 1.621 (12 meses, um salário mínimo). Tem direito quem está inscrito no PIS/Pasep há pelo menos 5 anos, trabalhou com carteira pelo menos 30 dias em 2024 com remuneração média de até R$ 2.766 por mês e teve os dados informados corretamente pelo empregador no eSocial. Consulta: app Carteira de Trabalho Digital, portal gov.br ou Alô Trabalho 158. Depois do prazo, o dinheiro não sacado volta para o FAT; segundo as reportagens, ainda dá para pedir pelos canais do Ministério do Trabalho.\nFontes: Ministério do Trabalho e Emprego (gov.br, 09/12/2026), Jornal Noroeste (19/12), Jornal Cruzeiro do Sul (10/12), BHAZ (09/12).\nFoto: Marcello Casal Jr/Agência Brasil.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #pis #abonosalarial #shorts",
+  "youtube_tags": [
+   "PIS",
+   "Pasep",
+   "abono salarial",
+   "PIS 2026",
+   "prazo PIS",
+   "Caixa",
+   "notícias"
+  ],
+  "first_comment": "Você já conferiu se tem abono pra sacar? Conta aqui 👇"
+ },
+ "caption_fix": {}
+}
