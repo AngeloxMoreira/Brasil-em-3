@@ -1528,5 +1528,25 @@
   },
   "agendado": "2026-12-20T12:00:00-03:00",
   "obs": "Modelo v2.2 (make.sh), como pede a tarefa agendada e como saíram os 12h anteriores. Números do MTE são de 09/12 (fato novo: faltam 10 dias, cobertura de 19-20/12); fora do vídeo: devolução ao FAT e pedido depois do prazo (gov.br não diz). Descartado: reforma tributária com período de testes maior (19/12) — afeta empresas, menos direto. Versões: 'Abono do PIS' no começo fazia a voz engolir 'PIS' e 'R$ 291 MI' encostava na borda do 1º quadro (big_text '291 MI'); narração de 93 para 70 palavras (46,7→39,3 s). Avisos restantes: hook 6,3 s, repercussão 5,6 s, bars 6,2 s, foto 5,7 s, final 8,0 s (com voice2/text2)."
+ },
+ {
+  "data": "2026-12-20",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "golpe/famosos",
+  "redes": "tiktok",
+  "duracao": 70.7,
+  "assunto": "Verdade ou mentira #17: é falso que Wagner Moura foi atropelado em SP após briga com o presidente do Banco Central — página que imita o g1 leva ao golpe da plataforma de investimento 'Solara AI' (Boatos.org, 19/12). Mesmo texto já usou William Bonner (Gazeta do Paraná, 11/11), Galípolo/Eduardo Moreira (Lupa, 15/09), Ronaldo (16/12, depósito de R$ 1.300) e Luciano Huck (19/12). Quote do Boatos.org ('Não faça cadastro nem transfira dinheiro para a plataforma anunciada.'); versus página x fatos (sem registro do encontro, sem nota do hospital, nada no perfil oficial); foto golpe_celular (Joedson Alves/Agência Brasil) com 3,1 milhões de vítimas de fraude no 1º semestre (Quod via Agência Brasil, 18/07); dica: olha o endereço do site; fim: manda antes do próximo Pix",
+  "spec": "specs/2026-12-20_13h.json",
+  "video": "videos/2026-12-20_13h_instagram_tiktok.mp4",
+  "titulo_tiktok": "Wagner Moura atropelado? Verdade ou mentira #17",
+  "metricool": {
+   "tiktok": 477125684
+  },
+  "metricool_uuid": {
+   "tiktok": "8472064764807564391"
+  },
+  "agendado": "2026-12-20T13:00:00-03:00",
+  "obs": "Sem checagens de 18–20/12 na Lupa e no Aos Fatos; g1 e Estadão bloqueados para leitura. Só o Boatos.org checou o caso do Wagner Moura, por isso a repercussão mostra casos anteriores do mesmo golpe (Gazeta do Paraná, Lupa). Não há nota da equipe do ator, do BC nem do hospital: a fala é da própria checagem. 'gê um' e 'Boatos ponto órg' atrapalhavam a conferência da voz: tirados da narração. Avisos de cena longa só em cenas animadas (true_false 14 s com pausa, fechamento 12 s com text2)."
  }
 ]
