@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-20_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (19/12/2026) · Gazeta do Paraná (11/11/2026) · Lupa (15/09/2026) · Agência Brasil (18/07/2026)",
+ "keywords": [
+  "Mentira",
+  "golpe",
+  "Wagner Moura",
+  "atropelado",
+  "1.300",
+  "3,1 milhões",
+  "endereço",
+  "Pix"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Vagner": "Wagner",
+  "vagner": "Wagner",
+  "wagner": "Wagner",
+  "Mora": "Moura",
+  "Boatos ponto org": "Boatos.org",
+  "Boatos ponto órg": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "Boatos Ponto Org": "Boatos.org",
+  "gê um": "g1",
+  "Gê um": "g1",
+  "G1": "g1",
+  "Galipolo": "Galípolo",
+  "galípolo": "Galípolo",
+  "Bonér": "Bonner",
+  "Boner": "Bonner",
+  "Huk": "Huck",
+  "Ruck": "Huck",
+  "Uck": "Huck",
+  "Olhe": "Olha",
+  "posto": "post",
+  "pics": "Pix",
+  "Pics": "Pix",
+  "pix": "Pix",
+  "Siro": "Sírio",
+  "sírio": "Sírio"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Wagner Moura foi atropelado em São Paulo?",
+   "params": {
+    "lines": [
+     "*Wagner Moura*",
+     "foi *atropelado*",
+     "em São Paulo?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... uma página com cara de site de notícia diz que ele tá internado, depois de bater boca com o presidente do Banco Central. Verdade ou mentira?",
+   "voice2": "Mentira. É isca de golpe.",
+   "params": {
+    "claim": "Wagner Moura foi atropelado após briga com o presidente do Banco Central",
+    "who": "página que imita o g1 e circula nas redes",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A checagem saiu na sexta. E o texto é reciclado: já usaram o William Bonner, o Galípolo... só muda o famoso.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "19/12/2026",
+      "text": "Notícia falsa sobre suposto atentado contra Wagner Moura promove golpe da plataforma Solara AI",
+      "cue": "checagem"
+     },
+     {
+      "source": "Gazeta do Paraná",
+      "domain": "gazetadoparana.com.br",
+      "date": "11/11/2026",
+      "text": "É falso que William Bonner tenha sido atropelado; boato esconde possível golpe financeiro",
+      "cue": "Bonner"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "15/09/2026",
+      "text": "Falsa reportagem sobre Galípolo e Eduardo Moreira é usada para aplicar golpe de investimento",
+      "cue": "Galípolo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O recado da checagem: não faz cadastro... e não manda dinheiro pra plataforma do fim da notícia.",
+   "params": {
+    "name": "Boatos.org",
+    "role": "checagem · 19/12/2026",
+    "initials": "BO",
+    "color": "yellow",
+    "quote": "Não faça cadastro nem transfira dinheiro para a plataforma anunciada.",
+    "source": "sobre a falsa notícia do Wagner Moura"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Repara: nenhum registro desse encontro. Nenhuma palavra do hospital. Nada no perfil oficial dele.",
+   "params": {
+    "header": "A PÁGINA X OS FATOS",
+    "left": {
+     "label": "A página",
+     "lines": [
+      "atropelado",
+      "internado"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "encontro"
+    },
+    "right": {
+     "label": "Os fatos",
+     "lines": [
+      "nenhum registro",
+      "nada no perfil"
+     ],
+     "color": "white",
+     "icon": "check",
+     "cue": "hospital"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "O alvo é o seu dinheiro. Na mesma semana, usaram o Ronaldo... e pediam depósito de mil e trezentos reais.",
+   "params": {
+    "title": "O que o golpe pede",
+    "big_text": "R$ 1.300",
+    "sub_text": "DEPÓSITO NO GOLPE COM O RONALDO",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "yellow",
+    "cue": "depósito",
+    "sub_cue": "Ronaldo"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "E muita gente cai: no primeiro semestre, 3,1 milhões de pessoas foram vítimas de fraude financeira no Brasil.",
+   "params": {
+    "src": "assets/fotos/golpe_celular.jpg",
+    "credit": "Joedson Alves/Agência Brasil",
+    "text": "3,1 mi de vítimas em 6 meses",
+    "cue": "milhões"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Olha o endereço lá em cima. Se não é o site do jornal de verdade... é golpe.",
+   "voice2": "Conhece alguém que acredita em tudo com cara de jornal? Manda esse vídeo antes do próximo Pix.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "OLHA O ENDEREÇO",
+    "sub_text": "ANTES DE CLICAR EM QUALQUER LINK",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "endereço",
+    "sub_cue": "site",
+    "text2": [
+     "Acredita em tudo",
+     "com cara de jornal?",
+     "*Manda antes*",
+     "*do próximo Pix*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã, à uma da tarde, tem mais um verdade ou mentira.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã, à uma da tarde, tem mais um verdade ou mentira.",
+ "post": {
+  "tiktok_title": "Wagner Moura atropelado? Verdade ou mentira #17",
+  "tiktok": "Wagner Moura não foi atropelado: a notícia é falsa, imita o g1 e leva para a plataforma de investimento Solara AI, que é golpe (Boatos.org, 19/12). O mesmo texto já usou William Bonner, Galípolo, Ronaldo e Luciano Huck. Não faça cadastro nem mande Pix. Fonte: Boatos.org, Gazeta do Paraná, Lupa, Agência Brasil. #wagnermoura #golpe #verdadeoumentira #fakenews #brasilem3"
+ }
+}
