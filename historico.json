@@ -1616,5 +1616,26 @@
   },
   "uuid": "8021423718923714846",
   "agendado": "2026-12-20T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política/trabalho",
+  "duracao": 39.2,
+  "assunto": "Contrato de Primeiro Emprego: Congresso derrubou o veto (17/12; PL 5.228/2019, VET 34/2026) — jovens de 18 a 29 anos sem emprego formal anterior; FGTS de 8% para 6% (4% pequena empresa, 2% microempresa) = R$ 139 → R$ 105 ou R$ 35 por mês no mínimo de 2027 (R$ 1.743, conta do canal); INSS patronal de 20% para 10% (não vale para MEI/Simples); falta promulgar e publicar; Irajá (PSD-TO): 'O mercado não queria oportunizar vaga na primeira oportunidade de trabalho ao jovem…' x governo no veto: 'jornada incompatível com o estudo […] estabelece diminuição de garantias laborais' (Agência Senado); manchetes Agência Senado, Metrópoles, JM Online (20/12)",
+  "spec": "specs/2026-12-21_06h.json",
+  "video": "videos/2026-12-21_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 478047822,
+   "youtube": 478047871
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "7735436487918961742",
+   "youtube": "-2243632266934662727"
+  },
+  "agendado": "2026-12-21T06:00:00-03:00",
+  "obs": "Votação foi na quinta (17/12), ainda repercutindo em 20/12 (JM Online, Portal N10); escolhida por ter efeito direto. Descartados: marco da IA na Câmara hoje (só tramitação), 4 ministros confirmados por Lula em 20/12 (pouco efeito prático), adiamento da CBS/IBS (saiu no 21h de 20/12). Fora: placar do Senado (49 a 14 x 49 a 17), quem assinou o veto (Lula x Alckmin), requisito de estudo e indenização na demissão (fontes divergem). 1ª versão 46,5 s, 2ª 42,3 s: enxugada para 39,2 s. FGTS → 'éfe gê tê ésse' no textnorm (a voz errava). Aviso restante: split de 9,5 s, animado."
  }
 ]
