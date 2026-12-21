@@ -1678,5 +1678,29 @@
   },
   "agendado": "2026-12-21T13:00:00-03:00",
   "obs": "Tema parente do #4 (06/12, split payment), com boato e fontes novos. Fora: datas do split payment (fontes divergem entre 2028 e 2033) e a parte política do post. O Boatos.org não informa alcance. 9 cenas para não deixar cena parada; voz: 'aceitar Pix' no fim da fala saía 'fixe', trocado por 'o Pix continua igual'."
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 67.7,
+  "ranking": 1,
+  "nota": 21,
+  "assunto": "Yuri Alberto deixa o Corinthians: acordo de 20/12 antecipa o fim do contrato de julho/2030 para 04/01/2027; abre mão de R$ 164 mi, na conta do clube (19 mi atrasados + 145 mi até 2030); venda até 04/01 dá 50% ao Corinthians, depois sai livre; clube chega a cinco meses sem pagar direito de imagem (ge, 21/12); 87 gols, maior artilheiro do clube no século; 3 títulos com gol nas 3 decisões (CNN Brasil); quote 'Jamais, em tempo algum, eu sairia daqui pelas portas dos fundos.' (ge, CNN Brasil); prioridade é a Europa, sem proposta, evita rivais paulistas (ge, Terra); prints Gazeta Esportiva, ge, Terra; foto Mané Garrincha (Marcello Casal Jr./Agência Brasil); fecho: sai pela porta da frente? manda pro amigo do Timão",
+  "spec": "v3/producao/2026-12-21/18h/roteiro.json",
+  "video": "videos/2026-12-21_18h_instagram_tiktok.mp4",
+  "obs": "Sem pauta do dia (07h do v3 não rodou): pauta curta em v3/pautas/2026-12-21.md. Futebol pela grade do PRODUCAO.md (teste acabou em 20/12, decisão do dono pendente). Fora por divergência: jogos (246 x 248), assistências (25 x 26), valor da ação (158 x 164 mi), reação do Zenit. Voz: 'Corintiano' e 'Fiel' saíam errados no fecho, trocados por 'quem torce pro Corinthians' e 'Timão'. Prints do ge: anúncio cobria a manchete, resolvido bloqueando os domínios de anúncio; print do UOL deu timeout.",
+  "posts": {
+   "instagram_tiktok": "479161826",
+   "youtube": "479161855"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "9119621120367870416",
+   "youtube": "1794919912920926440"
+  },
+  "agendado": "2026-12-21T18:00:00-03:00"
  }
 ]
