@@ -1658,5 +1658,25 @@
   },
   "agendado": "2026-12-21T11:00:00-03:00",
   "obs": "Calendário é de 11/12, escolhido por ser a semana em que vale e ter cobertura de hoje (InfoMoney, Ulti). Interação: true_false com pausa ('conta de luz que vence no Natal tem multa?'). Fora: TED em 24/12 (fontes divergem), Pix só na legenda. Sem foto: a da Agência Brasil sobre bancos mostra pessoas. Voz: 'paga multa' saía 'a monta' e 'das 9 às 11' saía engolido — trocados por 'tem multa' e 'abre às 9 e fecha às 11'. Avisos restantes: cards 6,7 s, true_false 7,8 s, final 6,4 s (animados)."
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "economia/checagem",
+  "redes": "tiktok",
+  "duracao": 75.0,
+  "assunto": "Verdade ou mentira #18: é falso que o Pix vai ter imposto a partir de janeiro de 2027 para pedreiro, faxineira, manicure e toda a população (Boatos.org, 20/12); cartilha da Receita Federal (18/12, via Fazenda): 'Ela incide sobre a venda de bens e serviços, não sobre transferências de dinheiro.'; autônomo em atividade permitida ao MEI com menos de R$ 55 mil em 2027 não paga CBS/IBS; CBS entra no lugar de PIS e Cofins em 1º/01/2027, governo propôs 1º/03 e falta o STF decidir (SouBrasília 20/12, NC News 21/12); manchetes Boatos.org, Exame (11/12), Metrópoles (19/12); foto Bruno Peres/Agência Brasil (Pix no celular); dica: imposto novo precisa de lei; fim: manda pro pedreiro ou manicure que se assustou",
+  "spec": "specs/2026-12-21_13h.json",
+  "video": "videos/2026-12-21_13h_instagram_tiktok.mp4",
+  "titulo_tiktok": "Imposto no Pix em janeiro? Verdade ou mentira #18",
+  "metricool": {
+   "tiktok": 478760380
+  },
+  "metricool_uuid": {
+   "tiktok": "5543947578983204082"
+  },
+  "agendado": "2026-12-21T13:00:00-03:00",
+  "obs": "Tema parente do #4 (06/12, split payment), com boato e fontes novos. Fora: datas do split payment (fontes divergem entre 2028 e 2033) e a parte política do post. O Boatos.org não informa alcance. 9 cenas para não deixar cena parada; voz: 'aceitar Pix' no fim da fala saía 'fixe', trocado por 'o Pix continua igual'."
  }
 ]
