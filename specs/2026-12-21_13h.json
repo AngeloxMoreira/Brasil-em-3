@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-21_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (20/12) · Receita Federal/Fazenda (18/12) · Exame (11/12) · Metrópoles (19/12) · SouBrasília (20/12/2026)",
+ "keywords": [
+  "Mentira",
+  "Pix",
+  "imposto",
+  "Receita",
+  "55",
+  "inteiro",
+  "março",
+  "lei"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "pics": "Pix",
+  "Pics": "Pix",
+  "pix": "Pix",
+  "PIX": "Pix",
+  "Mei": "MEI",
+  "mei": "MEI",
+  "Olhe": "Olha",
+  "posto": "post",
+  "chicagem": "checagem",
+  "taxação": "taxação",
+  "cofins": "Cofins",
+  "Pis": "PIS",
+  "pis": "PIS"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Pix vai ter imposto a partir de janeiro?",
+   "params": {
+    "lines": [
+     "*Pix* vai ter",
+     "*imposto* a partir",
+     "de *janeiro*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "O post fala em cobrar de pedreiro, faxineira, manicure... de todo mundo. Verdade ou mentira?",
+   "voice2": "Mentira. Ninguém vai pagar imposto só por mandar ou receber um Pix.",
+   "params": {
+    "claim": "Pix vai ter imposto em 2027 para pedreiro, faxineira, manicure e toda a população",
+    "who": "post que viralizou nas redes",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A checagem saiu ontem. A Receita Federal também já negou... e a confusão vem da reforma tributária.",
+   "params": {
+    "header": "Quem checou e noticiou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "20/12/2026",
+      "text": "Mensagem falsa sobre imposto do Pix em janeiro de 2027 distorce regras da Reforma Tributária",
+      "cue": "checagem"
+     },
+     {
+      "source": "Exame",
+      "domain": "exame.com",
+      "date": "11/12/2026",
+      "text": "Pix vai ser taxado em 2027? Receita nega e explica de onde veio o boato",
+      "cue": "Receita"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "19/12/2026",
+      "text": "Pix será taxado? Entenda o boato e o que muda com a reforma tributária",
+      "cue": "confusão"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na sexta, a Receita soltou uma cartilha. Tá lá: o imposto novo é sobre venda... não sobre transferência de dinheiro.",
+   "params": {
+    "name": "Receita Federal",
+    "role": "cartilha sobre a CBS · 18/12/2026",
+    "initials": "RF",
+    "color": "yellow",
+    "quote": "Ela incide sobre a venda de bens e serviços, não sobre transferências de dinheiro.",
+    "source": "via Ministério da Fazenda"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Ou seja: dividiu o churrasco, mandou dinheiro pra mãe, pagou o que devia pro amigo? O valor chega inteiro, tá?",
+   "params": {
+    "src": "assets/fotos/pix_receita.jpg",
+    "credit": "Bruno Peres/Agência Brasil",
+    "text": "Pix pra família: sem imposto",
+    "cue": "inteiro"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o pedreiro por conta própria? Faturando menos de 55 mil reais em 2027, não paga o imposto novo.",
+   "params": {
+    "title": "Pedreiro por conta própria",
+    "big_text": "R$ 55 MIL",
+    "sub_text": "NO ANO · ABAIXO DISSO, NÃO PAGA CBS",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "yellow",
+    "cue": "55",
+    "sub_cue": "paga"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "O que muda de verdade? Nas vendas, a CBS entra no lugar do PIS e da Cofins.",
+   "params": {
+    "header": "O POST X A REGRA",
+    "left": {
+     "label": "O post diz",
+     "lines": [
+      "imposto",
+      "no Pix"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "muda"
+    },
+    "right": {
+     "label": "A regra",
+     "lines": [
+      "CBS na venda",
+      "sai PIS/Cofins"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "lugar"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "headline",
+   "voice": "Tá marcada pra janeiro. O governo propôs março... e falta o STF decidir.",
+   "params": {
+    "source": "SouBrasília",
+    "text": "Governo propõe adiar a CBS e o IBS para 1º de março…",
+    "url": "soubrasilia.com",
+    "date": "20/12/2026",
+    "mark": "adiar março",
+    "cue": "março"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Imposto novo precisa de lei. Se o post não diz qual é... desconfia.",
+   "voice2": "Conhece um pedreiro, uma manicure que se assustou com isso? Manda esse vídeo pra ele: o Pix continua igual.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "CADÊ A LEI?",
+    "sub_text": "IMPOSTO NOVO PRECISA DE LEI",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "lei",
+    "sub_cue": "post",
+    "text2": [
+     "Pedreiro, manicure",
+     "se assustou?",
+     "*Manda esse vídeo:*",
+     "*o Pix continua igual*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Imposto no Pix em janeiro? Verdade ou mentira #18",
+  "tiktok": "Imposto no Pix a partir de janeiro de 2027? É mentira. A Receita Federal explica que a CBS incide sobre a venda de bens e serviços, não sobre transferências de dinheiro (cartilha de 18/12; checagem do Boatos.org, 20/12). Autônomo em atividade permitida ao MEI que fatura menos de R$ 55 mil em 2027 não paga CBS nem IBS, e o MEI segue no DAS fixo. O início da CBS está marcado para 1º/01/2027; o governo propôs 1º/03 e falta o STF decidir. Fonte: Boatos.org, Receita Federal, Exame, Metrópoles, SouBrasília. #pix #impostodopix #verdadeoumentira #fakenews #brasilem3"
+ }
+}
