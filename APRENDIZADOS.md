@@ -2,6 +2,18 @@
 
 Leia antes de escrever qualquer roteiro. O relatório de segunda-feira acrescenta aprendizados novos no topo, com data.
 
+## 21/12/2026 — relatório da semana 3 (14 a 20/12) e fim do teste do futebol
+
+Números: TikTok 3.755 views em 33 vídeos (média 114, contra 107), 5 compartilhamentos; Instagram 70 views em 19 Reels, **9 com 0 view**, e aviso de "atividade restrita na conta" nos carrosséis de 15 a 20/12 (o dono foi avisado); YouTube Shorts 2.968 views em 15 vídeos até 18/12 (média 198, contra 302). Seguidores: TikTok 14, Instagram 1, YouTube 601. Melhor vídeo: Flamengo tem técnico novo (851 views nas 3 redes, 2 compartilhamentos). Pior: maioridade penal (72). Relatório: https://claude.ai/artifact/GGfBKxnjKbaF1m8FQCsxgB
+
+**Teste do futebol (06 a 20/12), 13 vídeos contra 25:** TikTok 156 x 100 views, Instagram 23 x 2,8, YouTube 505 x 142; compartilhamentos empatados. No TikTok a vantagem pode ser do horário das 18h. Recomendação ao dono: manter às 18h com o filtro do item 1, sem ampliar para as 13h. **A decisão é dele; até lá, siga o PRODUCAO.md.**
+
+1. **Futebol, quando for o assunto: clube brasileiro de torcida grande e fato fechado.** Técnico anunciado, reforço acertado, resultado, decisão da Justiça. Futebol europeu só com ligação direta com clube daqui; seleção de base e eleição de clube ficam para trás. No YouTube, clube brasileiro fez média de 806 e o resto do futebol 143 (Endrick: 57 e 23).
+2. **Bolso: data ou valor que já vale, para muita gente.** Primeira tela com o benefício e a data ou o valor ("INSS de dezembro: só finais 1 e 2 antes do Natal", 731 nas 3 redes; salário mínimo R$ 1.743, 175 no TikTok e 2 compartilhamentos). Regra de documento e saúde de nicho só sem opção melhor (nova identidade 89, canetas 36 no TikTok).
+3. **Verdade ou mentira: cena que faz perguntar "isso aconteceu mesmo?".** Prefira vídeo falso com lugar ou líder conhecido (BYD em Camaçari 177, Trump 155, tornado em Pernambuco 147) a golpe com famoso ou marca (Wagner Moura 84, Sadia 81, Roberto Carlos 74). O vídeo do Raoni (49) foi exceção. Isto substitui a preferência por marca e dinheiro do item 3 de 14/12; o resto daquele item continua valendo.
+
+Continua valendo: política abre pelo efeito com data (média subiu de 75 para 95 no TikTok e de 69 para 172 no YouTube).
+
 ## 14/12/2026 — relatório da semana 2 (07 a 13/12)
 
 Números: TikTok 2.687 views em 26 vídeos (média 103, contra 135 na semana 1), 2 compartilhamentos; Instagram 261 views em 16 Reels, **7 com 0 view** (todos sobre governo, Congresso ou lei, inclusive bolso: salário mínimo, gasolina, 13º); YouTube Shorts 2.935 views até 10/12, Edições do dia com 1–2 views. Seguidores: TikTok 9, Instagram 1, YouTube 598. Melhor vídeo: Palmeiras 2 x 1 Toluca (1.089 views nas 3 redes). Pior: PL 2.720, bancos e políticos (19 no TikTok). Teste do futebol, semana 1: futebol +43% no TikTok, 9 vezes no Instagram, 5,5 vezes no YouTube, mas 0 compartilhamento. Vídeos de mais de 1 minuto (13h e 21h): 86–89 views, contra 113 dos de 30–40 s. Relatório: https://claude.ai/artifact/5nVhyoXgoGwXWForoirqy6
