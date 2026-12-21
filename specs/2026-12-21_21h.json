@@ -1,0 +1,249 @@
+{
+ "id": "2026-12-21_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "ge · CNN Brasil · Agência Senado · Metrópoles · Febraban · INSS (via IstoÉ, Notícias Concursos)",
+ "keywords": [
+  "Yuri Alberto",
+  "Corinthians",
+  "cento e sessenta e quatro milhões",
+  "quatro de janeiro",
+  "metade",
+  "primeiro emprego",
+  "FGTS",
+  "cento e cinco",
+  "trinta e cinco",
+  "duas horas",
+  "nove",
+  "onze",
+  "sem multa",
+  "imposto",
+  "amanhã",
+  "INSS",
+  "final um",
+  "final dois"
+ ],
+ "caption_fix": {
+  "Iuri": "Yuri",
+  "Yúri": "Yuri",
+  "éfe gê tê ésse": "FGTS",
+  "í ene ésse ésse": "INSS",
+  "Corintians": "Corinthians",
+  "Júlio": "Yuri",
+  "FGT": "FGTS",
+  "Iúri": "Yuri",
+  "Júria": "Yuri",
+  "Júri": "Yuri"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Iúri Alberto deixa o Corinthians.",
+   "voice2": "Segundo: primeiro emprego com FGTS menor. E o terceiro: banco abre só duas horas na véspera de Natal.",
+   "params": {
+    "items": [
+     {
+      "title": "Yuri Alberto sai do Corinthians",
+      "big": "R$ 164 MI",
+      "line": "Ele abre mão do que ia receber",
+      "color": "blue",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Primeiro emprego",
+      "big": "FGTS MENOR",
+      "line": "Congresso derrubou o veto",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Bancos no Natal",
+      "big": "SÓ 2 HORAS",
+      "line": "Na quinta, 24 de dezembro",
+      "color": "green",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Olha... o contrato ia até dois mil e trinta. Agora acaba dia quatro de janeiro.",
+   "voice2": "Vendeu antes disso, metade fica com o clube.",
+   "params": {
+    "title": "YURI ALBERTO · CORINTHIANS",
+    "big_text": "ATÉ 04/01",
+    "sub_text": "ERA ATÉ 2030",
+    "sub_cue": "Agora",
+    "color": "blue",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "Olha",
+    "text2": [
+     "Vendido antes:",
+     "*50% pro clube*"
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "legenda": false,
+   "voice": "Na despedida, ele escreveu isso aqui.",
+   "params": {
+    "name": "Yuri Alberto",
+    "role": "atacante, na despedida · 20/12",
+    "initials": "YA",
+    "color": "blue",
+    "quote": "Jamais, em tempo algum, eu sairia daqui pelas portas dos fundos.",
+    "source": "via ge e CNN Brasil"
+   }
+  },
+  {
+   "type": "split",
+   "legenda": false,
+   "voice": "Primeiro emprego, de dezoito a vinte e nove anos: a empresa paga metade do INSS.",
+   "voice2": "E o FGTS de cento e trinta e nove reais vira cento e cinco. Falta publicar, tá?",
+   "params": {
+    "header": "PRIMEIRO EMPREGO",
+    "left": {
+     "label": "Empresa",
+     "lines": [
+      "INSS patronal",
+      "de 20% pra 10%"
+     ],
+     "cue": "empresa"
+    },
+    "right": {
+     "label": "Jovem",
+     "lines": [
+      "FGTS: R$ 139",
+      "vira R$ 105",
+      "micro: R$ 35"
+     ],
+     "cue": "FGTS"
+    }
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Agora o banco: na quinta, abre às nove e fecha às onze. Dia trinta e um, não abre.",
+   "params": {
+    "title": "Bancos no fim de ano",
+    "cards": [
+     {
+      "big": "24/12",
+      "small": "9H ÀS 11H",
+      "color": "yellow",
+      "cue": "quinta"
+     },
+     {
+      "big": "30/12",
+      "small": "NORMAL",
+      "color": "green",
+      "cue": "trinta"
+     },
+     {
+      "big": "31/12",
+      "small": "FECHADO",
+      "color": "red",
+      "cue": "um"
+     }
+    ]
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Aí que tá: conta de luz que vence no feriado, paga depois, sem multa. Imposto, paga antes.",
+   "params": {
+    "header": "VENCE NO FERIADO?",
+    "vs_text": "×",
+    "left": {
+     "label": "ÁGUA, LUZ, FONE",
+     "lines": [
+      "Próximo dia útil",
+      "sem multa"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "conta"
+    },
+    "right": {
+     "label": "IMPOSTO",
+     "lines": [
+      "Pague antes"
+     ],
+     "color": "red",
+     "icon": "alert",
+     "cue": "Imposto"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O INSS começa a pagar dezembro.",
+   "voice2": "Primeiro o final um, pra quem recebe até um salário mínimo. Na quarta, o final dois.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "TERÇA, 22/12",
+    "sub_text": "INSS PAGA O FINAL 1",
+    "sub_cue": "pagar",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Até 1 salário mínimo",
+     "Quarta (23): *final 2*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pro aposentado de final um ou dois.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Yuri fora do Corinthians",
+      "color": "blue"
+     },
+     {
+      "label": "FGTS menor no 1º emprego",
+      "color": "yellow"
+     },
+     {
+      "label": "Banco só 2 h na quinta",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Yuri Alberto, FGTS e bancos",
+  "tiktok": "Os 3 assuntos de 21/12: Yuri Alberto deixa o Corinthians em 4 de janeiro e abre mão de R$ 164 milhões, segundo o clube (ge, CNN Brasil); o Congresso derrubou o veto ao contrato de primeiro emprego — para jovens de 18 a 29 anos, FGTS de 6%, 4% ou 2% e INSS da empresa de 10%, ainda falta publicar (Agência Senado, Metrópoles); e na véspera de Natal (24/12) as agências abrem só das 9h às 11h, com dia 31 fechado (Febraban). Amanhã (22/12) o INSS começa a pagar dezembro: final 1, até 1 salário mínimo. #brasilem3 #noticias #resumododia #corinthians #fgts #inss"
+ }
+}

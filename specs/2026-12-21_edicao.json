@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-21_edicao",
+  "periodo": "seg · 21/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: o Iúri Alberto deixa o Corinthians, o primeiro emprego com FGTS menor e o banco abrindo só duas horas.",
+  "outro": "Se inscreve, tá? Amanhã às nove e meia tem a edição de terça, com o INSS caindo na conta.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-21_06h_instagram_tiktok.mp4",
+      "titulo": "Primeiro emprego com FGTS menor: o que muda",
+      "area": "trabalho",
+      "dado": "18 A 29 ANOS",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-21_11h_instagram_tiktok.mp4",
+      "titulo": "Bancos no Natal: só 2 horas na quinta (24)",
+      "area": "bolso",
+      "dado": "9H ÀS 11H",
+      "cor": "green"
+    },
+    {
+      "video": "videos/2026-12-21_13h_instagram_tiktok.mp4",
+      "titulo": "Imposto no Pix em janeiro? É falso",
+      "area": "verdade ou mentira",
+      "dado": "MENTIRA",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-21_18h_instagram_tiktok.mp4",
+      "titulo": "Yuri Alberto abre mão de R$ 164 mi e deixa o Corinthians",
+      "area": "futebol",
+      "dado": "R$ 164 MI",
+      "cor": "blue"
+    }
+  ]
+}
