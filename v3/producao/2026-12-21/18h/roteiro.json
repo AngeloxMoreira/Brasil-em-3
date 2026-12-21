@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-21_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "21/12",
+  "destaques": [
+    "Yuri Alberto",
+    "Corinthians",
+    "quatro de janeiro",
+    "dezenove milhões",
+    "cento e quarenta e cinco milhões",
+    "cinco meses",
+    "Oitenta e sete gols",
+    "três títulos",
+    "metade",
+    "Europa"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Yuri Alberto abriu mão de cento e sessenta e quatro milhões pra sair do Corinthians.",
+      "titulo": "Yuri Alberto|abre mão de|*R$ 164 mi*"
+    },
+    {
+      "tipo": "print",
+      "fala": "O acordo saiu no domingo. O contrato ia até dois mil e trinta, e agora acaba no dia quatro de janeiro. Daqui a duas semanas.",
+      "imagem": "print_gazeta_corte.png",
+      "veiculo": "Gazeta Esportiva *•* 20/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Na conta do clube: dezenove milhões atrasados, mais cento e quarenta e cinco milhões que ele ainda ia receber.",
+      "numero": "*R$ 164* mi",
+      "rotulo": "19 mi atrasados|+ 145 mi até 2030"
+    },
+    {
+      "tipo": "print",
+      "fala": "O motivo da briga? Pagamento atrasado. E não é só ele: já são cinco meses sem pagar direito de imagem ao elenco.",
+      "imagem": "print_ge_corte.png",
+      "veiculo": "ge *•* 21/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Só que o cara sai gigante. Oitenta e sete gols, o maior artilheiro do Corinthians neste século.",
+      "numero": "*87* gols",
+      "rotulo": "maior artilheiro|do clube no século"
+    },
+    {
+      "tipo": "foto",
+      "fala": "Três títulos, com gol nas três decisões. A última em Brasília, neste estádio: dois a zero no Flamengo.",
+      "imagem": "mane_garrincha_vazio.jpg",
+      "credito": "Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "Na despedida, ele escreveu: jamais, em tempo algum, eu sairia daqui pelas portas dos fundos.",
+      "citacao": "Jamais, em tempo algum, eu sairia daqui pelas portas dos fundos.",
+      "autor": "Yuri Alberto",
+      "cargo": "atacante, em nota de despedida",
+      "fonte": "via ge e CNN Brasil · 20/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Agora corre o relógio. Vendeu até o dia quatro, o Corinthians fica com metade. Depois, ele sai de graça.",
+      "numero": "*50%*",
+      "rotulo": "de uma venda, só|até 4 de janeiro"
+    },
+    {
+      "tipo": "print",
+      "fala": "A prioridade dele é a Europa, mas ainda não tem proposta. No Brasil ele até ouve... menos os rivais paulistas.",
+      "imagem": "print_terra_corte.png",
+      "veiculo": "Terra *•* 21/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "E pra quem torce pro Corinthians: ele sai pela porta da frente? Manda pro seu amigo do Timão que ainda não sabe do acordo.",
+      "texto": "Sai pela|*porta da frente*?"
+    }
+  ],
+  "capa": {
+    "titulo": "Yuri Alberto|abre mão de|*R$ 164 mi*",
+    "chamada": "E deixa o Corinthians em 4 de janeiro ➜",
+    "imagem": "print_gazeta_corte.png"
+  }
+}
