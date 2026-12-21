@@ -1702,5 +1702,51 @@
    "youtube": "1794919912920926440"
   },
   "agendado": "2026-12-21T18:00:00-03:00"
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 75.1,
+  "assunto": "O dia em 3: Yuri Alberto deixa o Corinthians em 04/01 e abre mão de R$ 164 mi (venda até 04/01 dá 50% ao clube; quote 'Jamais, em tempo algum, eu sairia daqui pelas portas dos fundos.') — futebol primeiro; primeiro emprego com FGTS menor (18 a 29 anos; R$ 139 → R$ 105, R$ 35 na micro; INSS patronal 20% → 10%; falta publicar); bancos na véspera de Natal só das 9h às 11h, 31/12 fechado, conta de consumo que vence no feriado sem multa e imposto antes. Amanhã: INSS começa a pagar dezembro em 22/12 (final 1, até 1 salário mínimo; final 2 em 23/12) — IstoÉ, Notícias Concursos, Terra Brasil Notícias, G7 concordam. Fim: manda pro aposentado de final 1 ou 2",
+  "spec": "specs/2026-12-21_21h.json",
+  "video": "videos/2026-12-21_21h_instagram_tiktok.mp4",
+  "carrossel": "specs/2026-12-21_carrossel.json",
+  "titulo_tiktok": "O dia em 3: Yuri Alberto, FGTS e bancos",
+  "metricool": {
+   "tiktok": 479522690,
+   "instagram_carrossel": 479522713
+  },
+  "metricool_uuid": {
+   "tiktok": "4732066863076360323",
+   "instagram_carrossel": "4488110338223591095"
+  },
+  "agendado": "2026-12-21T21:00:00-03:00",
+  "obs": "1ª versão 93,2 s: enxugadas todas as falas (75,1 s). Voz: 'Yuri' saía 'Júlio/Júria' — escrito 'Iúri' na fala (whisper ouve 'Iuri') com caption_fix para 'Yuri'; 'Terça, final um' saía 'com certeza' — trocado por 'Primeiro o final um'. Não verificado na tabela oficial do INSS (só imprensa). Avisos de cena longa só em cenas com voice2/animadas (split 14,6 s)."
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 222.3,
+  "assunto": "Edição do dia 21/12: primeiro emprego com FGTS menor (06h), bancos no Natal (11h), verdade ou mentira #18 imposto no Pix é falso (13h), Yuri Alberto deixa o Corinthians (18h, v3); intro: 'Hoje: o artilheiro do Corinthians de saída, o primeiro emprego com FGTS menor e o banco abrindo só duas horas.'; outro: edição de terça às nove e meia, com o INSS caindo na conta",
+  "spec": "specs/2026-12-21_edicao.json",
+  "video": "videos/semana/2026-12-21_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-21_06h",
+   "2026-12-21_11h",
+   "2026-12-21_13h",
+   "2026-12-21_18h"
+  ],
+  "metricool_ids": {
+   "youtube": 479542254
+  },
+  "uuid": "-1828772823709761252",
+  "agendado": "2026-12-21T21:30:00-03:00",
+  "obs": "Intro sem o nome do jogador: a voz dizia 'Iúlio Albert'. semana.py reaproveita out/<id>/voz se existir — apague a pasta ao mudar intro/outro."
  }
 ]
