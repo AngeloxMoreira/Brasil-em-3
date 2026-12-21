@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-21_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Febraban · InfoMoney · O Antagonista · ND Mais",
+ "keywords": [
+  "duas",
+  "greve",
+  "quinta",
+  "multa",
+  "segunda",
+  "imposto",
+  "quarta",
+  "Natal"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Véspera de Natal: banco abre só duas horas.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "Véspera de Natal:",
+     "banco abre só",
+     "*2 horas*"
+    ],
+    "icon": "clock",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... não é greve, tá? É o horário de fim de ano.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "InfoMoney",
+      "domain": "infomoney.com.br",
+      "date": "21/12",
+      "text": "Como será o funcionamento dos bancos no Natal e no Ano-Novo? Veja horários",
+      "cue": "Olha"
+     },
+     {
+      "source": "ND Mais",
+      "domain": "ndmais.com.br",
+      "date": "15/12",
+      "text": "Bancos vão parar por oito dias? Não é greve: veja quando as agências abrem…",
+      "cue": "greve"
+     },
+     {
+      "source": "O Antagonista",
+      "domain": "oantagonista.com.br",
+      "date": "14/12",
+      "text": "Bancos fecham no dia 31 e abrem só por duas horas na véspera de Natal…",
+      "cue": "horário"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Na quinta-feira, abre às 9 e fecha às 11. Dia 30, normal. Dia 31, não abre.",
+   "legenda": false,
+   "params": {
+    "title": "DIA 24, EM OUTRO FUSO: 8H ÀS 10H",
+    "cards": [
+     {
+      "big": "24/12",
+      "small": "9H ÀS 11H",
+      "color": "yellow",
+      "cue": "quinta"
+     },
+     {
+      "big": "30/12",
+      "small": "NORMAL",
+      "color": "green",
+      "cue": "trinta"
+     },
+     {
+      "big": "31/12",
+      "small": "FECHADO",
+      "color": "red",
+      "cue": "não"
+     }
+    ]
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "E a conta de luz que vence no Natal... tem multa?",
+   "voice2": "Não. Pode pagar na segunda, sem juros.",
+   "legenda": false,
+   "params": {
+    "label": "SERÁ QUE É VERDADE?",
+    "claim": "Conta de luz que vence no Natal tem multa",
+    "who": "vale também pra água e telefone",
+    "verdict": "MENTIRA",
+    "cue": "não",
+    "pausa": 1.8
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Já o imposto não espera: tem que pagar antes.",
+   "legenda": false,
+   "params": {
+    "name": "Raphael Mielle",
+    "role": "diretor de Serviços e Segurança da Febraban",
+    "initials": "RM",
+    "color": "blue",
+    "quote": "Nossa recomendação é que o cliente se organize com antecedência, especialmente no caso de tributos.",
+    "source": "via portal.febraban.org.br · 11/12"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Conhece alguém que só resolve na agência?",
+   "voice2": "Fala pra ir até quarta, que o horário é normal.",
+   "legenda": false,
+   "params": {
+    "title": "Só resolve na agência?",
+    "big_text": "VAI ATÉ QUARTA",
+    "color": "green",
+    "icon": "people",
+    "icon_color": "white",
+    "cue": "agência",
+    "text2": [
+     "Fala pra ir até",
+     "*quarta, dia 23*:",
+     "horário normal"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Precisa ir ao banco esta semana? Na véspera de Natal, quinta (24), a agência abre só 2 horas.\nSegundo a Febraban: dia 24, das 9h às 11h (das 8h às 10h nos estados com fuso diferente de Brasília). Dia 25, fechado. Dia 30 é o último dia normal do ano; dia 31 não abre, e a agência só volta na segunda, 4 de janeiro.\nConta de água, luz ou telefone que vence em 25/12, 31/12 ou 1º/1 pode ser paga no próximo dia útil, sem acréscimo. Imposto é diferente: pague antes, pra não ter juros e multa. O Pix funciona todos os dias.\nManda pra quem só resolve as coisas na agência: até quarta (23) o horário é normal.\nFonte: Febraban (11/12), InfoMoney (21/12), O Antagonista (14/12), ND Mais (15/12)\n#brasilem3 #noticias #bancos #natal #boleto",
+  "tiktok_title": "Bancos no Natal: só 2 horas na quinta (24)",
+  "tiktok": "Bancos no Natal 2026: dia 24, agência abre das 9h às 11h (8h às 10h onde o fuso é outro); dia 31 não abre e volta em 4/1. Conta de água, luz e telefone que vence no feriado fica pro próximo dia útil, sem juros; imposto tem que pagar antes. Fonte: Febraban, InfoMoney. #brasilem3 #noticias #bancos #natal #boleto",
+  "youtube_title": "Bancos no Natal: só 2 horas na quinta (24) e a conta que vence no feriado #shorts",
+  "youtube_desc": "Horário dos bancos no Natal e no Ano-Novo de 2026, segundo a Febraban: na quinta, 24/12, as agências abrem das 9h às 11h nos estados com o horário de Brasília e das 8h às 10h nos estados com 1 ou 2 horas de diferença. Em 25/12 não há atendimento. 30/12 é o último dia com expediente normal; em 31/12 as agências não abrem, e o atendimento volta na segunda, 04/01/2027. Contas de consumo (água, energia, telefone) que vencem em 25/12, 31/12 ou 1º/01 podem ser pagas no próximo dia útil, sem acréscimo. Impostos com vencimento nesses dias devem ser pagos antes, para evitar juros e multa. O Pix funciona 24 horas, todos os dias.\nRaphael Mielle, diretor de Serviços e Segurança da Febraban: \"Nossa recomendação é que o cliente se organize com antecedência, especialmente no caso de tributos.\"\nFontes: Febraban (11/12), InfoMoney (21/12), O Antagonista (14/12), ND Mais (15/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #bancos #natal #shorts",
+  "youtube_tags": [
+   "bancos no Natal",
+   "horário dos bancos",
+   "Febraban",
+   "véspera de Natal",
+   "boleto",
+   "conta de luz",
+   "Pix",
+   "notícias"
+  ],
+  "first_comment": "Você ainda vai na agência ou resolve tudo no celular? 👇"
+ }
+}
