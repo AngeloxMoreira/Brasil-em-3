@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-21_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Agência Senado · Metrópoles · Portal N10 · JM Online (17 a 20/12)",
+ "keywords": [
+  "primeiro",
+  "emprego",
+  "FGTS",
+  "veto",
+  "Congresso",
+  "INSS",
+  "metade",
+  "139",
+  "105",
+  "35",
+  "experiência",
+  "vaga",
+  "estudo",
+  "garantias",
+  "publicar",
+  "valer"
+ ],
+ "caption_fix": {
+  "Irajar": "Irajá",
+  "Iraja": "Irajá",
+  "Fgts": "FGTS",
+  "Inss": "INSS"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Primeiro emprego pode ter FGTS menor.",
+   "params": {
+    "lines": [
+     "*Primeiro emprego*",
+     "pode ter *FGTS menor*",
+     "dos 18 aos 29 anos"
+    ],
+    "icon": "people",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Na quinta, o Congresso derrubou o veto do governo.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Senado",
+      "domain": "senado.leg.br",
+      "date": "17/12",
+      "text": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
+      "cue": "quinta"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "17/12",
+      "text": "Congresso derruba veto e cria contrato de primeiro emprego com FGTS menor",
+      "cue": "derrubou"
+     },
+     {
+      "source": "JM Online",
+      "domain": "jmonline.com.br",
+      "date": "20/12",
+      "text": "Primeiro emprego: veto derrubado prevê FGTS menor e muda o custo das contratações",
+      "cue": "governo"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Pra empresa, INSS pela metade. Pro jovem, o FGTS de 139 reais vira 105... ou 35, na microempresa.",
+   "params": {
+    "header": "Por mês, no salário mínimo",
+    "left": {
+     "label": "Empresa",
+     "lines": [
+      "INSS patronal",
+      "de 20% pra 10%",
+      "FGTS menor"
+     ],
+     "cue": "empresa"
+    },
+    "right": {
+     "label": "Jovem",
+     "lines": [
+      "FGTS: R$ 139",
+      "vira R$ 105",
+      "micro: R$ 35"
+     ],
+     "cue": "jovem"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "O autor, senador Irajá: sem experiência, o jovem não achava vaga.",
+   "params": {
+    "name": "Irajá",
+    "role": "senador (PSD-TO), autor do projeto",
+    "initials": "IR",
+    "color": "blue",
+    "quote": "O mercado não queria oportunizar vaga na primeira oportunidade de trabalho ao jovem…",
+    "source": "via Agência Senado · 17/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "quote",
+   "voice": "O governo vetou: diz que atrapalha o estudo e diminui garantias.",
+   "params": {
+    "name": "Governo federal",
+    "role": "na justificativa do veto, em junho",
+    "initials": "GF",
+    "color": "yellow",
+    "quote": "jornada incompatível com o estudo […] estabelece diminuição de garantias laborais",
+    "source": "via Agência Senado · 17/12"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Ainda falta publicar, tá? Só aí começa a valer.",
+   "voice2": "Conhece alguém atrás do primeiro emprego? Mostra antes de assinar.",
+   "params": {
+    "title": "Próximo passo",
+    "big_text": "PUBLICAÇÃO",
+    "sub_text": "SÓ DEPOIS COMEÇA A VALER",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "publicar",
+    "sub_cue": "valer",
+    "text2": [
+     "Procurando o",
+     "primeiro emprego?",
+     "*Veja antes*",
+     "*de assinar*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Primeiro emprego com FGTS menor: a regra vale para quem tem de 18 a 29 anos e nunca teve carteira assinada.\nO depósito mensal cai de 8% para 6% (4% em pequena empresa e 2% em microempresa). No salário mínimo de 2027, de R$ 1.743, são cerca de R$ 105 por mês no lugar de R$ 139, ou R$ 35 em microempresa. O INSS pago pela empresa cai de 20% para 10%.\nO autor, senador Irajá, diz que o mercado não abria vaga para quem não tem experiência. O governo, que tinha vetado, diz que a jornada é \"incompatível com o estudo\" e que há \"diminuição de garantias laborais\". Só vale depois de promulgada e publicada.\nTem alguém em casa procurando o primeiro emprego? Mostra antes de assinar.\nFonte: Agência Senado, Metrópoles, Portal N10, JM Online\n#brasilem3 #noticias #primeiroemprego #fgts #carteiraassinada",
+  "instagram_first_comment": "Você aceitaria um FGTS menor pra conseguir o primeiro emprego?",
+  "tiktok_title": "Primeiro emprego com FGTS menor: o que muda",
+  "tiktok": "Primeiro emprego: o Congresso derrubou o veto (17/12) e o contrato para jovens de 18 a 29 anos volta com FGTS de 6%, 4% ou 2% (hoje, 8%) e INSS da empresa de 10% (hoje, 20%). Só vale depois de publicado. Fonte: Agência Senado, Metrópoles, Portal N10. #brasilem3 #noticias #primeiroemprego #fgts #trabalho",
+  "youtube_title": "Primeiro emprego com FGTS menor: o que muda para quem tem de 18 a 29 anos #shorts",
+  "youtube_desc": "Primeiro emprego: o Congresso derrubou na quinta-feira (17/12) o veto ao Contrato de Primeiro Emprego (PL 5.228/2019), para jovens de 18 a 29 anos sem emprego formal anterior.\nO FGTS cai de 8% para 6%; em pequenas empresas e entidades sem fins lucrativos, 4%; em microempresas, 2%. Conta do canal com o salário mínimo de 2027 (R$ 1.743): cerca de R$ 139 por mês com 8%, R$ 105 com 6% e R$ 35 com 2%. A contribuição da empresa ao INSS cai de 20% para 10%; segundo Metrópoles e Portal N10, essa redução não vale para MEI e empresas do Simples Nacional.\nO contrato vai de 6 meses a 2 anos e, em regra, esses jovens podem ser até 10% dos empregados.\nO senador Irajá (PSD-TO), autor do projeto, disse: \"O mercado não queria oportunizar vaga na primeira oportunidade de trabalho ao jovem\". O governo, ao vetar, justificou que o trabalho possui \"jornada incompatível com o estudo\" e \"estabelece diminuição de garantias laborais\" (Agência Senado).\nO texto segue para promulgação e entra em vigor na data da publicação, segundo o Portal N10.\nFontes: Agência Senado, Metrópoles, Portal N10, JM Online.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #primeiroemprego #shorts",
+  "youtube_tags": [
+   "primeiro emprego",
+   "FGTS",
+   "contrato de primeiro emprego",
+   "jovens",
+   "carteira assinada",
+   "INSS",
+   "notícias"
+  ]
+ }
+}

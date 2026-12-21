@@ -6,7 +6,7 @@ from num2words import num2words
 PRON = {
     r"\bONU\b": "ônu", r"\bIDH\b": "i dê agá", r"\bSTF\b": "ésse tê éfe", r"\bPSG\b": "pê ésse gê", r"\bSTJ\b": "ésse tê jóta",
     r"\bTSE\b": "tê ésse é", r"\bPF\b": "pê éfe", r"\bPECs\b": "péquis", r"\bPEC\b": "péqui", r"\bCPI\b": "cê pê í",
-    r"\bINSS\b": "í ene ésse ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
+    r"\bINSS\b": "í ene ésse ésse", r"\bFGTS\b": "éfe gê tê ésse", r"\bIBGE\b": "í bê gê é", r"\bPIB\b": "píbi", r"\bEUA\b": "Estados Unidos",
     r"\bMEC\b": "méqui", r"\bSUS\b": "sus", r"\bPL\b": "pê éle", r"\bPT\b": "pê tê", r"\bMDB\b": "ême dê bê",
     r"\bPSD\b": "pê ésse dê", r"\bUnião Europeia\b": "União Europeia", r"\bOMS\b": "ó ême ésse",
     r"\btrave\b": "trávi", r"\bBrasil em 3\b": "Brasil em três", r"\bSérie B\b": "Série bê", r"\bCPFs\b": "cê pê efes", r"\bCPF\b": "cê pê éfe", r"\bBB\b": "bê bê", r"\bAlckmin\b": "Alquimin", r"\bPRF\b": "pê érre éfe",
