@@ -1637,5 +1637,26 @@
   },
   "agendado": "2026-12-21T06:00:00-03:00",
   "obs": "Votação foi na quinta (17/12), ainda repercutindo em 20/12 (JM Online, Portal N10); escolhida por ter efeito direto. Descartados: marco da IA na Câmara hoje (só tramitação), 4 ministros confirmados por Lula em 20/12 (pouco efeito prático), adiamento da CBS/IBS (saiu no 21h de 20/12). Fora: placar do Senado (49 a 14 x 49 a 17), quem assinou o veto (Lula x Alckmin), requisito de estudo e indenização na demissão (fontes divergem). 1ª versão 46,5 s, 2ª 42,3 s: enxugada para 39,2 s. FGTS → 'éfe gê tê ésse' no textnorm (a voz errava). Aviso restante: split de 9,5 s, animado."
+ },
+ {
+  "data": "2026-12-21",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/serviço",
+  "duracao": 36.4,
+  "assunto": "Bancos no Natal e Ano-Novo: agências abrem só 2 horas na véspera de Natal (quinta, 24/12, 9h às 11h; 8h às 10h nos estados com 1 ou 2 h de diferença); 25/12 fechado; 30/12 último dia normal; 31/12 não abre; volta em 04/01/2027; conta de água, luz e telefone que vence em 25/12, 31/12 ou 1º/01 fica para o próximo dia útil sem acréscimo; imposto tem que ser pago antes; Pix 24h (Febraban, 11/12); quote Raphael Mielle, diretor de Serviços e Segurança da Febraban; manchetes InfoMoney (21/12), ND Mais (15/12), O Antagonista (14/12)",
+  "spec": "specs/2026-12-21_11h.json",
+  "video": "videos/2026-12-21_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 478415906,
+   "youtube": 478415960
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-7169284819137181467",
+   "youtube": "3393534316307433196"
+  },
+  "agendado": "2026-12-21T11:00:00-03:00",
+  "obs": "Calendário é de 11/12, escolhido por ser a semana em que vale e ter cobertura de hoje (InfoMoney, Ulti). Interação: true_false com pausa ('conta de luz que vence no Natal tem multa?'). Fora: TED em 24/12 (fontes divergem), Pix só na legenda. Sem foto: a da Agência Brasil sobre bancos mostra pessoas. Voz: 'paga multa' saía 'a monta' e 'das 9 às 11' saía engolido — trocados por 'tem multa' e 'abre às 9 e fecha às 11'. Avisos restantes: cards 6,7 s, true_false 7,8 s, final 6,4 s (animados)."
  }
 ]
