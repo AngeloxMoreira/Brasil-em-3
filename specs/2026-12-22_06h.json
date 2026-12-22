@@ -1,0 +1,168 @@
+{
+ "id": "2026-12-22_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "Agência Brasil · CNN Brasil · O Tempo · Agência Câmara (21/12)",
+ "keywords": [
+  "celular",
+  "cinco",
+  "anos",
+  "segunda",
+  "durar",
+  "pouco",
+  "funciona",
+  "consertar",
+  "recusar",
+  "obsolescência",
+  "quinze",
+  "sancionar",
+  "vetar",
+  "peça"
+ ],
+ "caption_fix": {
+  "Arco Verde": "Arcoverde",
+  "arco verde": "Arcoverde",
+  "Julio": "Júlio"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Peça de celular garantida por cinco anos. A Câmara aprovou.",
+   "params": {
+    "lines": [
+     "*Peça de celular*",
+     "garantida por *5 anos*",
+     "a Câmara aprovou"
+    ],
+    "icon": "check",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Foi na segunda: o projeto contra produto feito pra durar pouco.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "21/12",
+      "text": "Congresso aprova tornar obsolescência programada uma prática abusiva",
+      "cue": "segunda"
+     },
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "21/12",
+      "text": "Câmara aprova projeto para impedir redução proposital da vida útil de eletrônicos",
+      "cue": "projeto"
+     },
+     {
+      "source": "O Tempo",
+      "domain": "otempo.com.br",
+      "date": "21/12",
+      "text": "Projeto aprovado na Câmara impede autorizada de recusar celular já consertado em outra oficina",
+      "cue": "durar"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O relator, Júlio Arcoverde, diz que não dá pra jogar fora o que ainda funciona.",
+   "params": {
+    "name": "Júlio Arcoverde",
+    "role": "deputado (PP-PI), relator do projeto",
+    "initials": "JA",
+    "color": "blue",
+    "quote": "Não parece razoável que um bem ainda passível de utilização tenha de ser descartado…",
+    "source": "via Agência Brasil · 21/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "icons",
+   "voice": "Na prática: você escolhe a oficina... e a autorizada não pode recusar por isso.",
+   "params": {
+    "card_text": "NA PRÁTICA",
+    "items": [
+     {
+      "icon": "clock",
+      "label": "Peças: 5 anos",
+      "color": "yellow",
+      "cue": "prática"
+     },
+     {
+      "icon": "house",
+      "label": "Oficina livre",
+      "color": "green",
+      "cue": "escolhe"
+     },
+     {
+      "icon": "cross",
+      "label": "Sem recusa",
+      "color": "red",
+      "cue": "recusar"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Já a indústria disse na Câmara, em 2023, que isso não existe.",
+   "params": {
+    "name": "Humberto Barbato",
+    "role": "presidente-executivo da Abinee (indústria eletroeletrônica)",
+    "initials": "HB",
+    "color": "yellow",
+    "quote": "não existe uma obsolescência programada, existem necessidades que o consumidor tem",
+    "source": "em audiência na Câmara · 16/08/2023 (Agência Câmara)"
+   },
+   "fundo": "vinho"
+  },
+  {
+   "type": "big_fact",
+   "voice": "Agora, o Lula tem quinze dias úteis pra sancionar ou vetar, tá?",
+   "voice2": "Conhece alguém que trocou de aparelho por falta de peça? Manda pra ele.",
+   "params": {
+    "title": "Próximo passo",
+    "big_text": "SANÇÃO",
+    "sub_text": "15 DIAS ÚTEIS PRA DECIDIR",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "Lula",
+    "sub_cue": "quinze",
+    "text2": [
+     "Trocou de aparelho",
+     "por falta de peça?",
+     "*Manda pra quem*",
+     "*passou por isso*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Peça de celular garantida por 5 anos e conserto onde você quiser: é o que prevê o projeto aprovado pela Câmara.\nO texto (PL 805/2024) obriga fabricantes e importadores a oferecer peças, ferramentas e manuais por pelo menos 5 anos, contados da chegada do produto ao mercado. A autorizada não pode recusar aparelho consertado em outra oficina, a não ser que o conserto de fora tenha comprometido, sem solução, a qualidade ou a segurança. Manter ou não a garantia de fábrica fica a critério do consumidor.\nO relator, deputado Júlio Arcoverde, diz que \"não parece razoável que um bem ainda passível de utilização tenha de ser descartado\". A Abinee, que representa a indústria eletroeletrônica, disse em 2023 na Câmara que \"não existe uma obsolescência programada\". Agora o presidente tem 15 dias úteis para sancionar ou vetar; se virar lei, vale 180 dias após a publicação.\nConhece alguém que trocou de celular por falta de peça? Manda pra ele.\nFonte: Agência Brasil, CNN Brasil, O Tempo, Agência Câmara\n#brasilem3 #noticias #celular #direitoaoreparo #consumidor",
+  "instagram_first_comment": "Você já teve celular recusado na autorizada por ter consertado fora?",
+  "tiktok_title": "Peça de celular por 5 anos: o que a Câmara aprovou",
+  "tiktok": "Direito ao reparo: a Câmara aprovou na segunda (21/12) o PL 805/2024 — peças por 5 anos, conserto onde você quiser e autorizada proibida de recusar aparelho consertado fora. Vai à sanção. Fonte: Agência Brasil, CNN Brasil, O Tempo. #brasilem3 #noticias #celular #direitoaoreparo #consumidor",
+  "youtube_title": "Peça de celular por 5 anos: Câmara aprova direito ao reparo #shorts",
+  "youtube_desc": "Direito ao reparo: a Câmara aprovou na segunda-feira (21/12), em votação simbólica, o PL 805/2024, do Senado (autor: senador Ciro Nogueira, PP-PI). O texto vai à sanção presidencial.\nO projeto inclui a obsolescência programada (quando o fabricante reduz de propósito a vida útil de um produto) no Código de Defesa do Consumidor como prática abusiva. Fabricantes, produtores e importadores terão de garantir peças, ferramentas, informações e manuais de reparo por no mínimo 5 anos, contados da chegada do produto ao mercado.\nO consumidor escolhe onde consertar, e a decisão de manter a garantia de fábrica fica a critério dele. A assistência autorizada não pode recusar aparelho já consertado em outra oficina, a não ser que o conserto anterior tenha comprometido, sem solução, a qualidade ou a segurança do produto.\nO relator, deputado Júlio Arcoverde (PP-PI), disse: \"Não parece razoável que um bem ainda passível de utilização tenha de ser descartado simplesmente porque o acesso a uma peça, a uma ferramenta ou a uma informação técnica foi restringido\" (Agência Brasil). Em audiência na Câmara em 16/08/2023, o presidente-executivo da Abinee, Humberto Barbato, afirmou: \"não existe uma obsolescência programada, existem necessidades que o consumidor tem\" (Agência Câmara).\nO presidente tem 15 dias úteis para sancionar ou vetar, total ou parcialmente. Se sancionada, a lei vale 180 dias após a publicação (CNN Brasil).\nFontes: Agência Brasil, CNN Brasil, O Tempo, Agência Câmara.\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #direitoaoreparo #shorts",
+  "youtube_tags": [
+   "direito ao reparo",
+   "obsolescência programada",
+   "celular",
+   "conserto",
+   "assistência técnica",
+   "Câmara dos Deputados",
+   "notícias"
+  ]
+ }
+}
