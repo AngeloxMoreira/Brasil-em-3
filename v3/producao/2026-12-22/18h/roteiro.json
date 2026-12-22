@@ -1,0 +1,78 @@
+{
+  "id": "2026-12-22_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "22/12",
+  "destaques": [
+    "Flamengo",
+    "Palmeiras",
+    "Botafogo",
+    "Inter Miami",
+    "Grêmio",
+    "Pluri",
+    "seis",
+    "trezentos milhões",
+    "décimo oitavo",
+    "Brasileirão"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O Flamengo é o time que mais fatura nas Américas. Quase dois bilhões.",
+      "titulo": "Flamengo|fatura|*R$ 1,97 bi*|e lidera as Américas"
+    },
+    {
+      "tipo": "print",
+      "fala": "O levantamento é da Pluri e saiu hoje. Em dois mil e vinte e cinco, foi um bilhão e novecentos e setenta milhões. E tem seis brasileiros no top dez.",
+      "imagem": "print_cnn_corte.png",
+      "veiculo": "CNN Brasil *•* 22/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Logo atrás vem o Palmeiras, com um bilhão e seiscentos milhões. Depois o River Plate. E o Botafogo em quarto.",
+      "numero": "*R$ 1,61* bi",
+      "rotulo": "Palmeiras, 2º lugar|nas Américas"
+    },
+    {
+      "tipo": "print",
+      "fala": "Aí que tá a distância: o Flamengo fatura mais que Vasco, Santos e Grêmio somados. Uns trezentos milhões a mais.",
+      "imagem": "print_netfla_corte.png",
+      "veiculo": "Netfla *•* 22/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "O Grêmio foi na contramão. Em oito anos, encolheu quinze por cento em dólar e caiu do oitavo pro vigésimo sexto lugar.",
+      "numero": "*8º* → *26º*",
+      "rotulo": "Grêmio no ranking|entre 2017 e 2025"
+    },
+    {
+      "tipo": "print",
+      "fala": "Tem gringo no meio, claro. O Inter Miami, time do Messi, ficou em quinto. Na frente de Corinthians e São Paulo.",
+      "imagem": "print_cnn_messi_corte.png",
+      "veiculo": "CNN Brasil *•* 22/12"
+    },
+    {
+      "tipo": "foto",
+      "fala": "Na soma, o Brasileirão já fatura mais que a liga americana inteira. Detalhe: são vinte clubes daqui contra trinta de lá.",
+      "imagem": "mane_garrincha_vazio.jpg",
+      "credito": "Marcello Casal Jr./Agência Brasil"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Só que a Europa é outro planeta. Com esse dinheiro todo, lá o Flamengo seria só o décimo oitavo do ranking.",
+      "numero": "*18º*",
+      "rotulo": "seria o lugar do Flamengo|entre os ricos da Europa"
+    },
+    {
+      "tipo": "final",
+      "fala": "E aí, seu time apareceu bem? Manda pro grupo do futebol, que cada um vai querer ver a posição do seu clube.",
+      "texto": "Seu time ficou|*em que posição*?"
+    }
+  ],
+  "capa": {
+    "titulo": "Flamengo|fatura|*R$ 1,97 bi*",
+    "chamada": "E lidera as Américas. Veja o seu time ➜",
+    "imagem": "print_cnn_corte.png"
+  }
+}

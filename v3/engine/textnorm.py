@@ -19,6 +19,7 @@ PRON = {
     r"\bdeepfakes?\b": "dípfeiqui", r"\bDeepfakes?\b": "Dípfeiqui", r"\bINPC\b": "í ene pê cê",
     r"\bECA\b": "éca", r"\bJair\b": "Jaír",
     r"\bSundowns\b": "Sândauns", r"\bMamelodi\b": "Mamelódi", r"\bWilliams\b": "Uíliams", r"\bEnrique\b": "Enríque", r"\bFerran\b": "Ferrán",
+    r"\bInter Miami\b": "Ínter Maiâmi", r"\bMessi\b": "Méssi", r"\bRiver Plate\b": "Ríver Plêiti",
 }
 
 # números antes de substantivo feminino: "42 horas" -> "quarenta e duas horas"
