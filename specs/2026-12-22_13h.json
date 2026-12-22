@@ -1,0 +1,186 @@
+{
+ "id": "2026-12-22_13h",
+ "formato": "numero",
+ "min_dur": 61,
+ "fonte": "Caixa via Agência Brasil (03/11 e 16/12) · IstoÉ Dinheiro (17/12) · SBT News · NSC Total (07/12/2026)",
+ "keywords": [
+  "bilhão",
+  "Mega",
+  "Virada",
+  "cinquenta",
+  "milhões",
+  "quina",
+  "181",
+  "golpe",
+  "Caixa",
+  "31"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "mega": "Mega",
+  "virada": "Virada",
+  "caixa": "Caixa",
+  "Bolão": "bolão",
+  "loterica": "lotérica"
+ },
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Um bilhão de reais na Mega da Virada... e a chance de levar é de uma em cinquenta milhões.",
+   "params": {
+    "top_text": "MEGA DA VIRADA",
+    "big_text": "R$ 1 BI",
+    "bottom_text": "chance: 1 em 50 milhões",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Olha, ainda dá tempo: dá pra apostar até as dez da noite do dia 31. O sorteio é no dia primeiro, às onze da manhã.",
+   "params": {
+    "src": "assets/fotos/mega_virada.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+    "text": "Apostas até 31/12, 22h",
+    "cue": "dez"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A Caixa fala em mais de um bilhão... e, desde o dia 16, quem joga na Mega só joga na da Virada.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "text": "Venda exclusiva para o prêmio de R$ 1 bi da Mega da Virada começa hoje",
+      "cue": "Caixa"
+     },
+     {
+      "source": "IstoÉ Dinheiro",
+      "domain": "istoedinheiro.com.br",
+      "date": "17/12/2026",
+      "text": "Mega da Virada 2026 tem apostas exclusivas e prêmio estimado em R$ 1 bilhão",
+      "cue": "16"
+     },
+     {
+      "source": "SBT News",
+      "domain": "sbtnews.sbt.com.br",
+      "date": "07/12/2026",
+      "text": "Mega da Virada 2026: prêmio pode render R$ 6 milhões por mês",
+      "cue": "joga"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Aí que tá: o jogo simples, de seis reais, tem uma chance em cinquenta milhões.",
+   "voice2": "É sortear um nome só... entre mais gente do que mora no estado de São Paulo inteiro.",
+   "params": {
+    "title": "Jogo de R$ 6",
+    "big_text": "1 EM 50 MI",
+    "sub_text": "CHANCE DE ACERTAR OS 6 NÚMEROS",
+    "color": "yellow",
+    "cue": "chance",
+    "sub_cue": "cinquenta",
+    "text2": [
+     "Um nome entre",
+     "mais gente que o",
+     "*estado de SP*",
+     "*inteiro*"
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Detalhe: esse prêmio não acumula. Se ninguém acertar os seis... o dinheiro vai pra quem fez a quina.",
+   "params": {
+    "header": "NÃO ACUMULA",
+    "left": {
+     "label": "Ninguém fez 6?",
+     "lines": [
+      "sem ganhador",
+      "na sena"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "ninguém"
+    },
+    "right": {
+     "label": "O prêmio",
+     "lines": [
+      "vai pra",
+      "quem fez 5"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "quina"
+    },
+    "vs_text": "→"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "No ano passado, deu um bilhão e noventa milhões, dividido entre seis apostas. Mais de 181 milhões pra cada uma.",
+   "params": {
+    "title": "Mega da Virada 2025",
+    "big_text": "R$ 181,8 MI",
+    "sub_text": "PARA CADA UMA DAS 6 APOSTAS",
+    "color": "green",
+    "icon": "chart_up",
+    "icon_color": "green",
+    "cue": "181",
+    "sub_cue": "cada"
+   },
+   "legenda": false
+  },
+  {
+   "type": "icons",
+   "voice": "E cuidado com golpe: aposta só na lotérica, no site ou no aplicativo da Caixa. Perfil vendendo bolão na rede social... desconfia.",
+   "params": {
+    "card_text": "Onde apostar",
+    "items": [
+     {"icon": "building", "label": "Lotérica", "color": "green", "cue": "lotérica"},
+     {"icon": "globe", "label": "Site da Caixa", "color": "green", "cue": "site"},
+     {"icon": "check", "label": "App Loterias Caixa", "color": "green", "cue": "aplicativo"}
+    ],
+    "merge_text": "SÓ CAIXA"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "No bolão da lotérica, a cota mínima é de sete reais... e pode ter taxa de serviço.",
+   "voice2": "Tem alguém aí que organiza o bolão da família todo ano? Manda pra ele: o prazo acaba dia 31, às dez da noite.",
+   "params": {
+    "title": "Bolão na lotérica",
+    "big_text": "COTA R$ 7",
+    "sub_text": "MÍNIMO · DE 2 A 100 COTAS",
+    "color": "yellow",
+    "icon": "people",
+    "icon_color": "yellow",
+    "cue": "sete",
+    "sub_cue": "taxa",
+    "text2": [
+     "Organiza o bolão",
+     "da família?",
+     "*Prazo: 31/12*",
+     "*até as 22h*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Boa sorte... e amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Boa sorte... e amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Mega da Virada de R$ 1 bi: sua chance é 1 em 50 milhões",
+  "tiktok": "Mega da Virada de R$ 1 bilhão: o jogo simples de R$ 6 tem 1 chance em 50.063.860. Apostas até as 22h de 31/12 em lotéricas, no site e no app Loterias Caixa; sorteio em 1º/01/2027, às 11h, em São Paulo. O prêmio não acumula: sem sena, vai pra quina. Em 2025, foram R$ 1,09 bi divididos entre 6 apostas (mais de R$ 181,8 mi cada). Bolão: cota mínima de R$ 7, de 2 a 100 cotas, com taxa de serviço. Desconfie de perfil vendendo bolão fora dos canais da Caixa. Fonte: Caixa via Agência Brasil, IstoÉ Dinheiro, SBT News, NSC Total. #megadavirada #loteria #bolao #brasilem3 #noticias"
+ }
+}
