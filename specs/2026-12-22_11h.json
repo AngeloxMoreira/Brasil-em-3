@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-22_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Sefaz-SP · Agência SP · Metrópoles · Seu Dinheiro · JP1",
+ "keywords": [
+  "janeiro",
+  "placa",
+  "zero",
+  "Pix",
+  "Fazenda",
+  "11"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "IPVA 2027 de São Paulo saiu. Desconto, só em janeiro.",
+   "legenda": false,
+   "params": {
+    "top_text": "IPVA 2027 · SÃO PAULO",
+    "big_text": "3%",
+    "bottom_text": "DE DESCONTO · SÓ EM JANEIRO",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Olha... já dá pra ver o valor do seu carro pela placa.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "18/12",
+      "text": "IPVA 2027: Governo de SP divulga tabela de valores venais dos veículos",
+      "cue": "tabela"
+     },
+     {
+      "source": "Seu Dinheiro",
+      "domain": "seudinheiro.com",
+      "date": "18/12",
+      "text": "IPVA 2027: SP divulga tabela de valores e datas para pagamento…",
+      "cue": "valor"
+     },
+     {
+      "source": "JP1",
+      "domain": "sampi.net.br",
+      "date": "21/12",
+      "text": "Quanto vai custar seu IPVA? Tabela de 2027 já pode ser consultada",
+      "cue": "placa"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Final um paga dia 11... e o final zero, dia 22.",
+   "legenda": false,
+   "params": {
+    "title": "À VISTA COM 3% · POR FINAL DE PLACA",
+    "cards": [
+     {
+      "big": "11/01",
+      "small": "FINAL 1",
+      "color": "yellow",
+      "cue": "um"
+     },
+     {
+      "big": "15/01",
+      "small": "FINAL 5",
+      "color": "white",
+      "cue": "11"
+     },
+     {
+      "big": "22/01",
+      "small": "FINAL 0",
+      "color": "green",
+      "cue": "zero"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "voice": "Carro de 80 mil, à vista... chuta quanto dá?",
+   "voice2": "3.104 reais. 96 a menos.",
+   "legenda": false,
+   "params": {
+    "title": "CARRO DE R$ 80 MIL, À VISTA",
+    "options": [
+     "R$ 2.400",
+     "R$ 3.104",
+     "R$ 3.200"
+    ],
+    "correct": 1,
+    "reveal_stamp": "R$ 96 A MENOS"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "No Pix, cuidado com link: o código só sai no site da Fazenda.",
+   "legenda": false,
+   "params": {
+    "name": "Secretaria da Fazenda de SP",
+    "role": "comunicado oficial · 18/12",
+    "initials": "SP",
+    "color": "blue",
+    "quote": "Ao obter o QR code, gerado exclusivamente no site da Sefaz-SP…",
+    "source": "via agenciasp.sp.gov.br"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Conhece alguém com placa final um?",
+   "voice2": "Manda o vídeo: o desconto dele acaba dia 11.",
+   "legenda": false,
+   "params": {
+    "title": "Placa final 1?",
+    "big_text": "VENCE 11/01",
+    "color": "green",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "placa",
+    "text2": [
+     "Placa final 1:",
+     "*3% só até 11/01*",
+     "manda pra ele"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Tem carro em São Paulo? O valor do IPVA 2027 já saiu, e o desconto de 3% é só em janeiro.\nSegundo a Secretaria da Fazenda de SP, a cota única com 3% vence de 11/01 (placa final 1) a 22/01 (final 0). Em fevereiro dá pra pagar à vista sem desconto, ou parcelar em até 5 vezes, também sem desconto. Carro de passeio paga 4% do valor venal: um carro de R$ 80 mil sai por R$ 3.104 à vista em janeiro.\nConsulta pela placa no site da Fazenda (Sivei). No Pix, o QR code só é gerado no site da Sefaz-SP: desconfie de link por mensagem.\nNovidade: híbrido flex volta a pagar, com 1% em 2027.\nManda pra quem tem placa final 1: o desconto vence já no dia 11.\nFonte: Sefaz-SP via Agência SP (18/12), Metrópoles, Seu Dinheiro, JP1\n#brasilem3 #noticias #ipva #ipva2027 #saopaulo",
+  "tiktok_title": "IPVA 2027 SP: desconto de 3% só em janeiro",
+  "tiktok": "IPVA 2027 em São Paulo: tabela saiu, consulta pela placa no site da Fazenda. Cota única com 3% de 11/01 (final 1) a 22/01 (final 0). Carro de R$ 80 mil paga R$ 3.104 à vista. Pix só com QR code do site da Sefaz-SP. Fonte: Sefaz-SP, Agência SP. #brasilem3 #noticias #ipva #ipva2027 #saopaulo",
+  "youtube_title": "IPVA 2027 SP: desconto de 3% só em janeiro, veja a data da sua placa #shorts",
+  "youtube_desc": "IPVA 2027 em São Paulo: a Secretaria da Fazenda divulgou em 18/12 a tabela de valores venais dos veículos (base Fipe, 14.045 marcas, modelos e versões). Dá pra consultar o valor venal pela placa no Sivei, no site da Fazenda; o valor do imposto sai na segunda quinzena de dezembro em pixveiculos.fazenda.sp.gov.br e nos bancos.\nCota única com 3% de desconto em janeiro, por final de placa: final 1 dia 11, 2 dia 12, 3 dia 13, 4 dia 14, 5 dia 15, 6 dia 18, 7 dia 19, 8 dia 20, 9 dia 21, 0 dia 22. Em fevereiro, cota única sem desconto; ou parcelamento em até 5 vezes sem desconto, de janeiro a maio.\nAlíquota de carro de passeio: 4% do valor venal. Exemplo (conta do canal): carro de R$ 80 mil = R$ 3.200, ou R$ 3.104 com 3% de desconto. Híbridos flex e a hidrogênio: 1% em 2027, 2% em 2028, 3% em 2029 e 4% em 2030.\nPix: o QR code é gerado exclusivamente no site da Sefaz-SP. Desconfie de link recebido por mensagem.\nFontes: Sefaz-SP via Agência SP (18/12), Metrópoles (18/12), Seu Dinheiro (18/12), JP1 (21/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #ipva #saopaulo #shorts",
+  "youtube_tags": [
+   "IPVA 2027",
+   "IPVA SP",
+   "IPVA São Paulo",
+   "desconto IPVA",
+   "calendário IPVA",
+   "Sefaz-SP",
+   "valor venal",
+   "notícias"
+  ],
+  "first_comment": "Qual é o final da sua placa? Já sabe quanto vai pagar? 👇"
+ }
+}
