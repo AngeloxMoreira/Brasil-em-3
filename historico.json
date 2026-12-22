@@ -1824,5 +1824,50 @@
    "instagram_tiktok": "481081726",
    "youtube": "481081752"
   }
+ },
+ {
+  "data": "2026-12-22",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 79.5,
+  "assunto": "O dia em 3: Flamengo lidera receitas das Américas, R$ 1,97 bi em 2025 (Palmeiras 2º, R$ 1,61 bi; mais que Vasco + Santos + Grêmio; na Europa seria o 18º — Pluri via CNN Brasil) — futebol primeiro; IPVA 2027 SP com 3% só em janeiro (11/01 final 1 a 22/01 final 0; carro de R$ 80 mil = R$ 3.104; Pix só pelo site da Sefaz-SP); direito ao conserto: peça, ferramenta e manual por 5 anos, você escolhe a oficina, autorizada não pode recusar, falta sanção (headline CNN Brasil 21/12). Amanhã: superlua, a maior de 2026, cheia às 22h28 de 23/12, olhar pro leste após o pôr do sol (Correio Braziliense, DGABC, Perfil, Star Walk concordam). Fim: manda pra quem tem placa final um, desconto acaba dia 11",
+  "spec": "specs/2026-12-22_21h.json",
+  "video": "videos/2026-12-22_21h_instagram_tiktok.mp4",
+  "carrossel": "specs/2026-12-22_carrossel.json",
+  "titulo_tiktok": "O dia em 3: Flamengo, IPVA e conserto",
+  "metricool": {
+   "tiktok": 481461505,
+   "instagram_carrossel": 481461525
+  },
+  "metricool_uuid": {
+   "tiktok": "2042820828935964553",
+   "instagram_carrossel": "-5600665374966395827"
+  },
+  "agendado": "2026-12-22T21:00:00-03:00",
+  "obs": "1ª versão 90,2 s; falas enxugadas (82,6 s) e de novo (79,5 s) regerando só as falas mudadas. Fora por divergência: % de tamanho/brilho da superlua (14%/30% x 8%/16%) e 'maior desde 2018/quase 8 anos'. Bolsa Família de dezembro já foi pago (10/12). Voz: whisper ouviu 'do Rio Terceiro' em 'E o terceiro' (s6, ratio 0,87) e 'IP-V' em IPVA; aceito. headline.mark tem de ser string, não lista."
+ },
+ {
+  "data": "2026-12-22",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 214.1,
+  "assunto": "Edição do dia 22/12: direito ao conserto (06h), IPVA 2027 SP (11h), Mega da Virada R$ 1 bi (13h), Flamengo lidera receitas das Américas (18h, v3); intro: 'Hoje: o Flamengo no topo das Américas, o IPVA de São Paulo e a peça de celular garantida por cinco anos.'; outro: edição de quarta às nove e meia, com a superlua de Natal",
+  "spec": "specs/2026-12-22_edicao.json",
+  "video": "videos/semana/2026-12-22_edicao_youtube.mp4",
+  "capitulos": [
+   "2026-12-22_06h",
+   "2026-12-22_11h",
+   "2026-12-22_13h",
+   "2026-12-22_18h"
+  ],
+  "metricool_ids": {
+   "youtube": 481468100
+  },
+  "uuid": "-2931937941192488657",
+  "agendado": "2026-12-22T21:30:00-03:00"
  }
 ]
