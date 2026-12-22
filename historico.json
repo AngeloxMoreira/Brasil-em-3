@@ -1790,5 +1790,23 @@
   },
   "agendado": "2026-12-22T11:00:00-03:00",
   "obs": "Descartados: ceia de Natal mais cara (já foi o 11h de 14/12; pesquisas divergem: FecomercioSP 7,27%, Apas 5,5%, Fipe 1,38%), INSS de dezembro (já saiu no 21h de 21/12 e na semana anterior), Bolsa Família 2027 (06h de 18/12). IPVA só de SP (maior frota: 17,1 mi tributáveis); MG e RJ só na pesquisa. Fora por divergência: total de isentos por idade (10,4 mi na Agência SP x 13,9 mi no Metrópoles), alíquota de elétricos. Híbrido flex 1% em 2027 só na legenda. Sem fala nominal de autoridade nas fontes: quote é do texto oficial da Sefaz-SP. Sem foto (cenas de prova: repercussão + quote). PRON novo: IPVA. 1ª versão 42,9 s: falas enxugadas (36,8 s). Avisos restantes: quiz 8,8 s e big_fact 5,6 s (animados, com voice2)."
+ },
+ {
+  "data": "2026-12-22",
+  "horario": "13h",
+  "formato": "numero",
+  "area": "bolso/loteria",
+  "redes": "tiktok",
+  "duracao": 70.9,
+  "assunto": "Mega da Virada 2026 (extra, sem boato checado nas últimas 48 h): prêmio estimado em mais de R$ 1 bilhão (Caixa via Agência Brasil, 03/11); jogo simples de R$ 6 com 1 chance em 50.063.860 (comparação: mais gente que o estado de SP); apostas até 22h de 31/12, sorteio 1º/01/2027 às 11h em SP; vendas exclusivas desde 16/12; não acumula (sem sena, vai pra quina); 2025: R$ 1,09 bi para 6 apostas, mais de R$ 181,8 mi cada; golpe: só canais da Caixa; bolão com cota mínima de R$ 7, 2 a 100 cotas, com taxa; repercussão Agência Brasil, IstoÉ Dinheiro (17/12), SBT News (07/12); foto Fabio Rodrigues-Pozzebom/Agência Brasil; fim: manda pra quem organiza o bolão da família, prazo 31/12 às 22h",
+  "spec": "specs/2026-12-22_13h.json",
+  "video": "videos/2026-12-22_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 480688610
+  },
+  "metricool_uuid": {
+   "tiktok": "1419088657285861037"
+  },
+  "tiktok_title": "Mega da Virada de R$ 1 bi: sua chance é 1 em 50 milhões"
  }
 ]
