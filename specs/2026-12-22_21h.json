@@ -1,0 +1,261 @@
+{
+ "id": "2026-12-22_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Pluri via CNN Brasil · Sefaz-SP · Agência Brasil · Correio Braziliense",
+ "keywords": [
+  "Flamengo",
+  "Palmeiras",
+  "quase dois bilhões",
+  "décimo oitavo",
+  "IPVA",
+  "São Paulo",
+  "janeiro",
+  "três por cento",
+  "três mil cento e quatro",
+  "cinco anos",
+  "oficina",
+  "autorizada",
+  "superlua",
+  "amanhã",
+  "leste",
+  "final um"
+ ],
+ "caption_fix": {
+  "í pê vê á": "IPVA",
+  "IPVÁ": "IPVA",
+  "Sefaz": "Sefaz"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Flamengo é o time que mais fatura nas Américas.",
+   "voice2": "Segundo: o IPVA de São Paulo. E o terceiro: peça de celular garantida por cinco anos.",
+   "params": {
+    "items": [
+     {
+      "title": "Flamengo lidera as Américas",
+      "big": "R$ 1,97 BI",
+      "line": "Receita de 2025, segundo a Pluri",
+      "color": "red",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "IPVA 2027 em São Paulo",
+      "big": "3% EM JANEIRO",
+      "line": "Desconto só na cota única",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Direito ao conserto",
+      "big": "5 ANOS",
+      "line": "Peça, ferramenta e manual",
+      "color": "green",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "bars",
+   "legenda": false,
+   "voice": "Olha... o Flamengo faturou quase dois bilhões no ano passado. O Palmeiras, um bilhão e seiscentos milhões.",
+   "params": {
+    "header": "Receita em 2025 (Pluri)",
+    "items": [
+     {
+      "label": "Flamengo",
+      "value": 1.97,
+      "display": "R$ 1,97 bi",
+      "color": "red",
+      "cue": "Flamengo"
+     },
+     {
+      "label": "Palmeiras",
+      "value": 1.61,
+      "display": "R$ 1,61 bi",
+      "color": "green",
+      "cue": "Palmeiras"
+     }
+    ],
+    "max": 2.3,
+    "decimals": 2
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Aí que tá: é mais do que Vasco, Santos e Grêmio somados.",
+   "voice2": "Só que na Europa... o Flamengo seria só o décimo oitavo.",
+   "params": {
+    "title": "FLAMENGO FATURA MAIS QUE",
+    "big_text": "3 RIVAIS",
+    "sub_text": "VASCO + SANTOS + GRÊMIO",
+    "sub_cue": "Vasco",
+    "color": "red",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "Aí",
+    "text2": [
+     "Na Europa:",
+     "*seria o 18º*"
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Agora o IPVA de São Paulo: três por cento de desconto, só em janeiro.",
+   "params": {
+    "title": "IPVA SP · À VISTA COM 3%",
+    "cards": [
+     {
+      "big": "11/01",
+      "small": "FINAL 1",
+      "color": "yellow",
+      "cue": "desconto"
+     },
+     {
+      "big": "22/01",
+      "small": "FINAL 0",
+      "color": "green",
+      "cue": "só"
+     },
+     {
+      "big": "FEV",
+      "small": "SEM DESCONTO",
+      "color": "red",
+      "cue": "janeiro"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Na prática: carro de oitenta mil, à vista em janeiro, dá três mil cento e quatro reais.",
+   "voice2": "No Pix, o código só sai no site da Fazenda, tá?",
+   "params": {
+    "title": "CARRO DE R$ 80 MIL",
+    "big_text": "R$ 3.104",
+    "sub_text": "À VISTA EM JANEIRO",
+    "sub_cue": "janeiro",
+    "color": "yellow",
+    "icon": "cart",
+    "icon_color": "white",
+    "cue": "prática",
+    "text2": [
+     "Pix: código só",
+     "*no site da Sefaz-SP*"
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "legenda": false,
+   "voice": "E o terceiro: a Câmara aprovou peça, ferramenta e manual por cinco anos, no mínimo.",
+   "params": {
+    "source": "CNN Brasil",
+    "text": "Câmara aprova projeto para impedir redução proposital da vida útil de eletrônicos",
+    "date": "21/12/2026",
+    "mark": "vida útil",
+    "cue": "terceiro",
+    "color": "green"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Ou seja: você escolhe a oficina... e a autorizada não pode recusar. Falta a sanção.",
+   "params": {
+    "header": "SE VIRAR LEI",
+    "vs_text": "×",
+    "left": {
+     "label": "VOCÊ",
+     "lines": [
+      "Escolhe",
+      "a oficina"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "oficina"
+    },
+    "right": {
+     "label": "AUTORIZADA",
+     "lines": [
+      "Não pode",
+      "recusar"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "autorizada"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Tem superlua... a maior do ano.",
+   "voice2": "Cheia às dez e vinte e oito da noite. Olha pro leste, depois do pôr do sol.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "SUPERLUA",
+    "sub_text": "QUARTA, 23/12",
+    "sub_cue": "maior",
+    "color": "blue",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Cheia às *22h28*",
+     "Olhe pro *leste*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem tem placa final um: o desconto acaba dia onze.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Flamengo no topo",
+      "color": "red"
+     },
+     {
+      "label": "IPVA com 3% em janeiro",
+      "color": "yellow"
+     },
+     {
+      "label": "Peça garantida por 5 anos",
+      "color": "green"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Flamengo, IPVA e conserto",
+  "tiktok": "Os 3 assuntos de 22/12: o Flamengo é o clube que mais fatura nas Américas, R$ 1,97 bilhão em 2025, com o Palmeiras em 2º (Pluri, via CNN Brasil); o IPVA 2027 de São Paulo saiu, com 3% de desconto só em janeiro, de 11/01 (final 1) a 22/01 (final 0) (Sefaz-SP); e a Câmara aprovou peças, ferramentas e manuais por pelo menos 5 anos e conserto na oficina que você escolher — falta a sanção (Agência Brasil, CNN Brasil). Amanhã (23/12): superlua, a maior de 2026, cheia às 22h28 de Brasília (Correio Braziliense). #brasilem3 #noticias #resumododia #flamengo #ipva #superlua"
+ }
+}

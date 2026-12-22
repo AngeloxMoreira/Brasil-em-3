@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-22_edicao",
+  "periodo": "ter · 22/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: o Flamengo no topo das Américas, o IPVA de São Paulo e a peça de celular garantida por cinco anos.",
+  "outro": "Se inscreve, tá? Amanhã às nove e meia tem a edição de quarta, com a superlua de Natal.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-22_06h_instagram_tiktok.mp4",
+      "titulo": "Peça de celular garantida por 5 anos: Câmara aprova direito ao conserto",
+      "area": "consumidor",
+      "dado": "5 ANOS",
+      "cor": "green"
+    },
+    {
+      "video": "videos/2026-12-22_11h_instagram_tiktok.mp4",
+      "titulo": "IPVA 2027 em SP: desconto de 3% só em janeiro",
+      "area": "bolso",
+      "dado": "3% À VISTA",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-22_13h_instagram_tiktok.mp4",
+      "titulo": "Mega da Virada de R$ 1 bi: 1 chance em 50 milhões",
+      "area": "loteria",
+      "dado": "R$ 1 BI",
+      "cor": "gold"
+    },
+    {
+      "video": "videos/2026-12-22_18h_instagram_tiktok.mp4",
+      "titulo": "Flamengo fatura R$ 1,97 bi e lidera as Américas",
+      "area": "futebol",
+      "dado": "R$ 1,97 BI",
+      "cor": "red"
+    }
+  ]
+}
