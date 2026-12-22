@@ -1748,5 +1748,26 @@
   "uuid": "-1828772823709761252",
   "agendado": "2026-12-21T21:30:00-03:00",
   "obs": "Intro sem o nome do jogador: a voz dizia 'Iúlio Albert'. semana.py reaproveita out/<id>/voz se existir — apague a pasta ao mudar intro/outro."
+ },
+ {
+  "data": "2026-12-22",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política/consumidor",
+  "duracao": 39.7,
+  "assunto": "Direito ao reparo: Câmara aprovou em 21/12 (votação simbólica) o PL 805/2024 (Senado, autor Ciro Nogueira) — obsolescência programada vira prática abusiva no CDC; peças, ferramentas e manuais por no mínimo 5 anos desde a chegada do produto ao mercado; consumidor escolhe a oficina; autorizada não pode recusar aparelho consertado fora (salvo dano sem solução); vai à sanção (15 dias úteis), vale 180 dias após publicação; relator Júlio Arcoverde (PP-PI): 'Não parece razoável que um bem ainda passível de utilização tenha de ser descartado…' x Abinee (Humberto Barbato, audiência na Câmara 16/08/2023): 'não existe uma obsolescência programada, existem necessidades que o consumidor tem'; manchetes Agência Brasil, CNN Brasil, O Tempo (21/12)",
+  "spec": "specs/2026-12-22_06h.json",
+  "video": "videos/2026-12-22_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 479925028,
+   "youtube": 479925054
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-5690145545176464485",
+   "youtube": "5150687258124437936"
+  },
+  "agendado": "2026-12-22T06:00:00-03:00",
+  "obs": "Escolhido por ter efeito direto (celular de todo mundo). Descartados: bancos não podem negar conta a políticos (página não abriu, pouco efeito), MDB com 3 ministérios (sem efeito prático), marco da IA adiado para 2027 (tramitação), 48 desembargadores e socorro ao BRB. Fora por divergência: multa máxima (R$ 50 mil x R$ 50 milhões), prazo de até 20 anos e proibição do pareamento de peças (fontes divergem se caiu). Foto da Agência Brasil descartada (pessoa em destaque). Fala da Abinee é de 2023 (dita na tela). 1ª versão 42,7 s; enxugada para 39,7 s. Avisos restantes: icons 6,3 s (animado), quote 5,8 s, big_fact 9,3 s (com voice2/text2)."
  }
 ]
