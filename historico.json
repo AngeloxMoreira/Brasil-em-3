@@ -1769,5 +1769,26 @@
   },
   "agendado": "2026-12-22T06:00:00-03:00",
   "obs": "Escolhido por ter efeito direto (celular de todo mundo). Descartados: bancos não podem negar conta a políticos (página não abriu, pouco efeito), MDB com 3 ministérios (sem efeito prático), marco da IA adiado para 2027 (tramitação), 48 desembargadores e socorro ao BRB. Fora por divergência: multa máxima (R$ 50 mil x R$ 50 milhões), prazo de até 20 anos e proibição do pareamento de peças (fontes divergem se caiu). Foto da Agência Brasil descartada (pessoa em destaque). Fala da Abinee é de 2023 (dita na tela). 1ª versão 42,7 s; enxugada para 39,7 s. Avisos restantes: icons 6,3 s (animado), quote 5,8 s, big_fact 9,3 s (com voice2/text2)."
+ },
+ {
+  "data": "2026-12-22",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/serviço",
+  "duracao": 36.8,
+  "assunto": "IPVA 2027 em São Paulo: Sefaz-SP divulgou a tabela de valores venais em 18/12 (Fipe, 14.045 modelos); consulta pela placa no Sivei; cota única com 3% de desconto só em janeiro, por final de placa (final 1 dia 11 … final 0 dia 22); fevereiro sem desconto; até 5 parcelas sem desconto; carro de passeio 4% — quiz: carro de R$ 80 mil à vista = R$ 3.104 (R$ 96 a menos, conta do canal); quote da Sefaz-SP (via Agência SP, 18/12) 'Ao obter o QR code, gerado exclusivamente no site da Sefaz-SP…'; manchetes Metrópoles (18/12), Seu Dinheiro (18/12), JP1 (21/12); fim: 'conhece alguém com placa final um? o desconto dele acaba dia 11'",
+  "spec": "specs/2026-12-22_11h.json",
+  "video": "videos/2026-12-22_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 480343588,
+   "youtube": 480343627
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "3835991936789267837",
+   "youtube": "1653162461961798163"
+  },
+  "agendado": "2026-12-22T11:00:00-03:00",
+  "obs": "Descartados: ceia de Natal mais cara (já foi o 11h de 14/12; pesquisas divergem: FecomercioSP 7,27%, Apas 5,5%, Fipe 1,38%), INSS de dezembro (já saiu no 21h de 21/12 e na semana anterior), Bolsa Família 2027 (06h de 18/12). IPVA só de SP (maior frota: 17,1 mi tributáveis); MG e RJ só na pesquisa. Fora por divergência: total de isentos por idade (10,4 mi na Agência SP x 13,9 mi no Metrópoles), alíquota de elétricos. Híbrido flex 1% em 2027 só na legenda. Sem fala nominal de autoridade nas fontes: quote é do texto oficial da Sefaz-SP. Sem foto (cenas de prova: repercussão + quote). PRON novo: IPVA. 1ª versão 42,9 s: falas enxugadas (36,8 s). Avisos restantes: quiz 8,8 s e big_fact 5,6 s (animados, com voice2)."
  }
 ]
