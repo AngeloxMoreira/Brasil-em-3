@@ -1948,5 +1948,45 @@
    "youtube": "1821792324789881329"
   },
   "agendado": "2026-12-23T18:00:00-03:00"
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 77.9,
+  "assunto": "O dia em 3: Botafogo anuncia Pezzolano para a Série B (campeão da B com o Cruzeiro em 2022, 78 pontos; contrato até dez/2027, renova se subir; Inter, ex-time dele, também caiu) — futebol primeiro; Hugo Motta investigado pela PF no caso Master (Mendonça/STF autorizou; PF apura hotel em Lisboa, empréstimo à empresa da cunhada e projetos; quote da nota de Motta, 21/12); malha fina do IR (141 mil restituições, R$ 498 mi, 30/12, média ~R$ 3.500, conta ou Pix do CPF); amanhã: bancos 9h–11h (horário de Brasília) na véspera de Natal, 25/12 fechado (Febraban via InfoMoney e Metrópoles, 21/12); poll com 3 opções; fim: 'manda pra quem ainda precisa ir na agência antes do Natal'",
+  "spec": "specs/2026-12-23_21h.json",
+  "carrossel": "specs/2026-12-23_carrossel.json",
+  "video": "videos/2026-12-23_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 483365894,
+   "instagram_carrossel": 483365914
+  },
+  "metricool_uuid": {
+   "tiktok": "2056000836391357538",
+   "instagram_carrossel": "-6391071348663367081"
+  },
+  "agendado": "2026-12-23T21:00:00-03:00",
+  "obs": "1ª versão com 90,2 s (acima de 80): tirei a fala 2 do big_fact do Pezzolano (contrato foi para o sub_text) e a do big_fact da média do IR, e enxuguei icons e cards; 77,9 s. voice.py agora reaproveita falas já geradas (cache por fala em out/<id>/voz/<chave>.json), só as alteradas foram regeradas. PRON Pezzolano→Pezolano adicionado ao motor v2. Carrossel: 2 bullets cortados na 1ª versão, reescritos. Avisos de cena longa (recap3 12,4 s, big_fact amanhã 9,6 s com voice2) como nos dia_em_3 anteriores."
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 197.7,
+  "assunto": "Edição do dia 23/12: Hugo Motta investigado pela PF (06h), malha fina do IR R$ 498 mi (11h), verdade ou mentira #19 Cristiano Ronaldo no Flamengo é falso (13h), Botafogo anuncia Pezzolano (18h, v3); intro: 'Hoje: o técnico novo do Botafogo, o presidente da Câmara investigado e o dinheiro da malha fina.'; outro: 'Se inscreve, tá? Amanhã às nove e meia tem a edição da véspera de Natal.'",
+  "spec": "specs/2026-12-23_edicao.json",
+  "video": "videos/semana/2026-12-23_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 483371351
+  },
+  "metricool_uuid": {
+   "youtube": "-1339537803599786299"
+  },
+  "agendado": "2026-12-23T21:30:00-03:00"
  }
 ]
