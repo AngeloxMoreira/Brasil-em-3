@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-23_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "SBT News · Gazeta do Povo · CartaCapital · Diario de Pernambuco (21 e 22/12)",
+ "keywords": [
+  "Motta",
+  "investigado",
+  "Mendonça",
+  "Master",
+  "Lisboa",
+  "cunhada",
+  "projetos",
+  "nega",
+  "contexto",
+  "investigação",
+  "acusação",
+  "condenação",
+  "fevereiro",
+  "reeleição"
+ ],
+ "caption_fix": {
+  "Mota": "Motta",
+  "mota": "Motta",
+  "Mendonsa": "Mendonça",
+  "Cunhada": "cunhada",
+  "APF": "a PF",
+  "Mendonso": "Mendonça",
+  "Apura": "apura",
+  "Projetos": "projetos",
+  "Hotel": "hotel"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Hugo Motta, presidente da Câmara, vai ser investigado pela PF.",
+   "params": {
+    "lines": [
+     "*Hugo Motta*",
+     "vai ser investigado",
+     "pela *PF*"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Quem autorizou foi o ministro André Mendonça, do STF, no caso do Banco Master.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "SBT News",
+      "domain": "sbtnews.sbt.com.br",
+      "date": "21/12",
+      "text": "Mendonça autoriza investigação de Hugo Motta no caso Master",
+      "cue": "autorizou"
+     },
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "21/12",
+      "text": "Mendonça autoriza PF a investigar Motta no caso Master, diz jornal",
+      "cue": "STF"
+     },
+     {
+      "source": "CartaCapital",
+      "domain": "cartacapital.com.br",
+      "date": "22/12",
+      "text": "Motta alega não temer investigação da PF no Caso Master",
+      "cue": "Master"
+     }
+    ]
+   }
+  },
+  {
+   "type": "icons",
+   "voice": "A PF apura: hotel em Lisboa, empréstimo pra empresa da cunhada... e projetos na Câmara.",
+   "params": {
+    "card_text": "O QUE A PF APURA",
+    "items": [
+     {
+      "icon": "globe",
+      "label": "Hotel em Lisboa",
+      "color": "yellow",
+      "cue": "hotel"
+     },
+     {
+      "icon": "coin",
+      "label": "Empréstimo à cunhada",
+      "color": "yellow",
+      "cue": "empréstimo"
+     },
+     {
+      "icon": "ballot",
+      "label": "Projetos na Câmara",
+      "color": "yellow",
+      "cue": "projetos"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "O Motta nega. Diz que as conversas foram tiradas de contexto.",
+   "params": {
+    "name": "Hugo Motta",
+    "role": "presidente da Câmara (Republicanos-PB)",
+    "initials": "HM",
+    "color": "blue",
+    "quote": "Repudio a tentativa de atribuir conversas descontextualizadas a qualquer relação de interesse espúrio",
+    "source": "em nota · 21/12 (via Diario de Pernambuco)"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "photo",
+   "voice": "Detalhe: inquérito é investigação... não é acusação nem condenação.",
+   "params": {
+    "src": "assets/fotos/stf_fachada.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/ Agência Brasil/Arquivo",
+    "text": "Investigar não é condenar",
+    "cue": "inquérito"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Em fevereiro, ele tenta a reeleição pro comando da Câmara.",
+   "voice2": "Tem amigo que acompanha política? Manda pra ele... e diz: isso pesa na eleição?",
+   "params": {
+    "title": "Próximo passo",
+    "big_text": "FEVEREIRO",
+    "sub_text": "ELEIÇÃO PRO COMANDO DA CÂMARA",
+    "color": "yellow",
+    "icon": "ballot",
+    "icon_color": "yellow",
+    "cue": "fevereiro",
+    "sub_cue": "reeleição",
+    "text2": [
+     "Isso pesa",
+     "na eleição?",
+     "*Manda pra quem*",
+     "*acompanha política*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Hugo Motta, presidente da Câmara, vai ser investigado pela Polícia Federal.\nO ministro André Mendonça, do STF, autorizou na sexta (18/12) a abertura de um inquérito, a pedido da PF e com parecer favorável da PGR, sobre a relação de Motta com Daniel Vorcaro, ex-dono do Banco Master. A PF apura, com base em mensagens do celular de Vorcaro, uma hospedagem em Lisboa paga pelo banqueiro, um empréstimo do Master a uma empresa ligada à cunhada do deputado e a atuação em projetos de interesse do banco na Câmara. A notícia foi revelada pelo UOL na segunda (21/12).\nEm nota, Motta disse que a investigação \"servirá para demonstrar o que venho afirmando\" e que repudia \"a tentativa de atribuir conversas descontextualizadas a qualquer relação de interesse espúrio\". Inquérito é investigação: não é acusação nem condenação.\nEm fevereiro, Motta tenta a reeleição para o comando da Câmara.\nTem amigo que acompanha política? Manda pra ele.\nFonte: SBT News, Gazeta do Povo, CartaCapital, Diario de Pernambuco\n#brasilem3 #noticias #hugomotta #bancomaster #camaradosdeputados",
+  "instagram_first_comment": "Pra você, a investigação deve pesar na eleição da Câmara em fevereiro?",
+  "tiktok_title": "Hugo Motta investigado pela PF: o que se sabe",
+  "tiktok": "Hugo Motta, presidente da Câmara, vai ser investigado pela PF no caso Master: Mendonça (STF) autorizou o inquérito em 18/12. A PF apura hotel em Lisboa, empréstimo a empresa ligada à cunhada e projetos na Câmara. Motta nega e diz que as conversas foram descontextualizadas. Fonte: SBT News, Gazeta do Povo, CartaCapital. #brasilem3 #noticias #hugomotta #bancomaster #camaradosdeputados",
+  "youtube_title": "Hugo Motta investigado pela PF no caso Master: o que se sabe #shorts",
+  "youtube_desc": "Hugo Motta (Republicanos-PB), presidente da Câmara dos Deputados, vai ser investigado pela Polícia Federal. O ministro André Mendonça, do STF, autorizou na sexta-feira (18/12) a abertura de inquérito a pedido da PF, com parecer favorável da PGR, sobre a relação do deputado com Daniel Vorcaro, ex-dono do Banco Master. A decisão foi revelada pelo UOL na segunda-feira (21/12) e o inquérito corre sob sigilo.\n\nO que a PF apura, com base em mensagens do celular de Vorcaro: hospedagem em Lisboa paga pelo banqueiro (2024), empréstimo do Master a uma empresa ligada à cunhada do deputado e a atuação em projetos de interesse do banco na Câmara.\n\nO outro lado: em nota (21/12), Motta disse que a abertura do inquérito \"servirá para demonstrar o que venho afirmando\" e que repudia \"a tentativa de atribuir conversas descontextualizadas a qualquer relação de interesse espúrio\". A abertura de inquérito não é acusação nem condenação.\n\nPróximo passo: em fevereiro de 2027, Motta disputa a reeleição para a presidência da Câmara.\n\nFontes: SBT News (21/12), Gazeta do Povo (21/12), CartaCapital (22/12), Diario de Pernambuco (22/12). Foto: Fabio Rodrigues-Pozzebom/Agência Brasil.\n\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #hugomotta #bancomaster #shorts",
+  "youtube_tags": [
+   "Hugo Motta",
+   "Banco Master",
+   "Vorcaro",
+   "André Mendonça",
+   "Polícia Federal",
+   "Câmara dos Deputados",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
