@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-23_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (22/12) · Gazeta Esportiva (20/12) · Metrópoles (27/09/2026)",
+ "keywords": [
+  "Mentira",
+  "Flamengo",
+  "Romário",
+  "clonada",
+  "2027",
+  "assistência",
+  "voz",
+  "Portugal",
+  "clube"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Al Nassr": "Al-Nassr",
+  "Al Nasser": "Al-Nassr",
+  "al Nassr": "Al-Nassr",
+  "Alnassr": "Al-Nassr",
+  "Romario": "Romário",
+  "Tiktok": "TikTok",
+  "tiktok": "TikTok",
+  "Boatos.org": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "Boatos ponto org": "Boatos.org",
+  "posto": "post"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Cristiano Ronaldo no Flamengo em 2027?",
+   "params": {
+    "lines": [
+     "*Cristiano Ronaldo*",
+     "no *Flamengo*",
+     "em 2027?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse vídeo rodou no TikTok, com a voz do Romário dizendo que tá praticamente fechado. Verdade ou mentira?",
+   "voice2": "Mentira. A voz do Romário foi clonada.",
+   "params": {
+    "claim": "Romário diz que o Flamengo vai anunciar Cristiano Ronaldo para 2027",
+    "who": "vídeo que viralizou no TikTok",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A checagem saiu ontem. E detalhe: no sábado, o Cristiano tava em campo pelo Al Nassr... e ainda deu assistência.",
+   "params": {
+    "header": "Quem checou e noticiou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "22/12/2026",
+      "text": "Vídeo usa voz clonada de Romário para inventar negociação de Cristiano Ronaldo com o Flamengo",
+      "cue": "checagem"
+     },
+     {
+      "source": "Gazeta Esportiva",
+      "domain": "gazetaesportiva.com",
+      "date": "20/12/2026",
+      "text": "Com assistência de Cristiano, Al-Nassr bate Al-Kholood e vai à final da Supercopa Saudita",
+      "cue": "assistência"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "O contrato dele com o clube da Arábia Saudita vai até 2027.",
+   "params": {
+    "title": "Contrato com o Al-Nassr",
+    "big_text": "ATÉ 2027",
+    "sub_text": "RENOVADO EM JUNHO DE 2025",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "yellow",
+    "cue": "2027",
+    "sub_cue": "até"
+   },
+   "legenda": false
+  },
+  {
+   "type": "versus",
+   "voice": "Aí que tá: as imagens são de verdade, do Cristiano chegando no treino. O que é falso é a voz... e o roteiro.",
+   "params": {
+    "header": "O QUE TEM NO VÍDEO",
+    "left": {
+     "label": "Imagens",
+     "lines": [
+      "reais",
+      "chegada ao treino"
+     ],
+     "color": "green",
+     "icon": "check",
+     "cue": "verdade"
+    },
+    "right": {
+     "label": "Voz e roteiro",
+     "lines": [
+      "falsos",
+      "voz clonada"
+     ],
+     "color": "red",
+     "icon": "cross",
+     "cue": "falso"
+    },
+    "vs_text": "X"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "E não é a primeira vez. Em setembro, por outro vídeo falso, o próprio Romário reclamou nas redes.",
+   "params": {
+    "name": "Romário",
+    "role": "ex-jogador · sobre outro vídeo falso, em setembro",
+    "initials": "R",
+    "color": "yellow",
+    "quote": "Infelizmente, não é a primeira vez que fazem isso usando minha imagem e minha voz",
+    "source": "via Metrópoles · 27/09/2026"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Repara na fala. O Romário do vídeo pergunta: estou a mentir? Isso é português de Portugal.",
+   "voice2": "E contratação de verdade sai primeiro nas redes do clube. Tem flamenguista na família comemorando? Manda esse vídeo pra ele.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "REPARA NA FALA",
+    "sub_text": "\"ESTOU A MENTIR?\" NÃO É DE CARIOCA",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "fala",
+    "sub_cue": "mentir",
+    "text2": [
+      "Contratação de verdade",
+      "sai no *perfil do clube*",
+      "*Manda pro flamenguista*",
+      "*que comemorou*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Cristiano Ronaldo no Flamengo? Verdade ou mentira #19",
+  "tiktok": "Cristiano Ronaldo no Flamengo em 2027? É mentira: o vídeo que viralizou usa voz clonada de Romário sobre imagens reais de Cristiano chegando ao treino do Al-Nassr (checagem do Boatos.org, 22/12). Cristiano jogou e deu assistência pelo Al-Nassr no sábado (20/12) e tem contrato com o clube saudita até 2027. Fonte: Boatos.org, Gazeta Esportiva, Metrópoles. #flamengo #cristianoronaldo #verdadeoumentira #fakenews #brasilem3"
+ }
+}
