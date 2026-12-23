@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-23_edicao",
+  "periodo": "qua · 23/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Hoje: o técnico novo do Botafogo, o presidente da Câmara investigado e o dinheiro da malha fina.",
+  "outro": "Se inscreve, tá? Amanhã às nove e meia tem a edição da véspera de Natal.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-23_06h_instagram_tiktok.mp4",
+      "titulo": "Hugo Motta vai ser investigado pela PF no caso Master",
+      "area": "política",
+      "dado": "INQUÉRITO",
+      "cor": "blue"
+    },
+    {
+      "video": "videos/2026-12-23_11h_instagram_tiktok.mp4",
+      "titulo": "Malha fina do IR: R$ 498 milhões na conta dia 30",
+      "area": "bolso",
+      "dado": "R$ 498 MI",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-23_13h_instagram_tiktok.mp4",
+      "titulo": "Cristiano Ronaldo no Flamengo? Verdade ou mentira #19",
+      "area": "checagem",
+      "dado": "FALSO",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-23_18h_instagram_tiktok.mp4",
+      "titulo": "Botafogo anuncia Pezzolano para a Série B",
+      "area": "futebol",
+      "dado": "PEZZOLANO",
+      "cor": "white"
+    }
+  ]
+}

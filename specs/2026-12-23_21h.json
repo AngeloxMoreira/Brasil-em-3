@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-23_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Estadão · ESPN · SBT News · Diario de Pernambuco · Receita Federal · Febraban",
+ "keywords": [
+  "Botafogo",
+  "Pezzolano",
+  "Cruzeiro",
+  "setenta e oito",
+  "Inter",
+  "Motta",
+  "Mendonça",
+  "Lisboa",
+  "cunhada",
+  "contexto",
+  "fevereiro",
+  "malha fina",
+  "trinta",
+  "Pix",
+  "nove",
+  "onze",
+  "amanhã"
+ ],
+ "caption_fix": {
+  "Pezolano": "Pezzolano",
+  "Pessolano": "Pezzolano",
+  "Peçolano": "Pezzolano",
+  "Mota": "Motta",
+  "Mendonsa": "Mendonça",
+  "APF": "a PF"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Botafogo já tem técnico pra Série B.",
+   "voice2": "Segundo: o STF autorizou a PF a investigar o presidente da Câmara. E o terceiro: dinheiro da malha fina caindo dia trinta.",
+   "params": {
+    "items": [
+     {
+      "title": "Botafogo anuncia técnico",
+      "big": "PEZZOLANO",
+      "line": "O nome pra Série B de 2027",
+      "color": "white",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Hugo Motta investigado",
+      "big": "INQUÉRITO",
+      "line": "Autorizado no STF, caso Master",
+      "color": "blue",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Malha fina do IR",
+      "big": "R$ 498 MI",
+      "line": "Na conta em 30/12",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Olha... o Pezzolano foi campeão da Série B com o Cruzeiro, com setenta e oito pontos.",
+   "params": {
+    "title": "CAMPEÃO DA SÉRIE B EM 2022",
+    "big_text": "78 PONTOS",
+    "sub_text": "COM O CRUZEIRO · CONTRATO ATÉ DEZ/2027",
+    "sub_cue": "Cruzeiro",
+    "color": "blue",
+    "icon": "chart_up",
+    "icon_color": "white",
+    "cue": "Olha"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Aí que tá: o Inter, o último time dele, também caiu. Vão se reencontrar na Série B.",
+   "params": {
+    "header": "SÉRIE B 2027",
+    "vs_text": "×",
+    "left": {
+     "label": "BOTAFOGO",
+     "lines": [
+      "Técnico novo:",
+      "Pezzolano"
+     ],
+     "color": "white",
+     "icon": "people",
+     "cue": "Inter"
+    },
+    "right": {
+     "label": "INTER",
+     "lines": [
+      "Ex-time dele,",
+      "também caiu"
+     ],
+     "color": "red",
+     "icon": "chart_down",
+     "cue": "caiu"
+    }
+   }
+  },
+  {
+   "type": "icons",
+   "legenda": false,
+   "voice": "Agora, a política: a PF apura um hotel em Lisboa, um empréstimo pra empresa da cunhada... e projetos na Câmara.",
+   "params": {
+    "card_text": "O QUE A PF APURA",
+    "items": [
+     {
+      "icon": "globe",
+      "label": "Hotel em Lisboa",
+      "color": "yellow",
+      "cue": "hotel"
+     },
+     {
+      "icon": "coin",
+      "label": "Empréstimo à cunhada",
+      "color": "yellow",
+      "cue": "empréstimo"
+     },
+     {
+      "icon": "ballot",
+      "label": "Projetos na Câmara",
+      "color": "yellow",
+      "cue": "projetos"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "O Motta nega e diz que as conversas foram tiradas de contexto. Detalhe: inquérito é investigação, não é condenação.",
+   "params": {
+    "name": "Hugo Motta",
+    "role": "presidente da Câmara (Republicanos-PB)",
+    "initials": "HM",
+    "color": "blue",
+    "quote": "Repudio a tentativa de atribuir conversas descontextualizadas a qualquer relação de interesse espúrio",
+    "source": "em nota · 21/12 (via Diario de Pernambuco)"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "E a malha fina: cento e quarenta e um mil restituições, quatrocentos e noventa e oito milhões no total.",
+   "params": {
+    "title": "LOTE RESIDUAL DO IR",
+    "cards": [
+     {
+      "big": "141 MIL",
+      "small": "RESTITUIÇÕES",
+      "color": "yellow",
+      "cue": "cento"
+     },
+     {
+      "big": "R$ 498 MI",
+      "small": "NO TOTAL",
+      "color": "green",
+      "cue": "quatrocentos"
+     },
+     {
+      "big": "30/12",
+      "small": "PAGAMENTO",
+      "color": "yellow",
+      "cue": "total"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Na prática: dá uns três mil e quinhentos pra cada um, na conta ou no Pix do CPF.",
+   "params": {
+    "title": "MÉDIA POR RESTITUIÇÃO",
+    "big_text": "≈ R$ 3.500",
+    "sub_text": "CONTA OU PIX DO CPF",
+    "sub_cue": "conta",
+    "color": "green",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "prática"
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? Véspera de Natal, banco abre só duas horas.",
+   "voice2": "Das nove às onze, no horário de Brasília. Dia vinte e cinco, fechado.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "9H ÀS 11H",
+    "sub_text": "BANCOS NA QUINTA, 24/12",
+    "sub_cue": "banco",
+    "color": "red",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Horário de *Brasília*",
+     "Dia 25: *fechado*"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem ainda precisa ir na agência antes do Natal.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Pezzolano no Botafogo",
+      "color": "white"
+     },
+     {
+      "label": "Motta investigado",
+      "color": "blue"
+     },
+     {
+      "label": "Malha fina dia 30",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Botafogo, Motta e malha fina",
+  "tiktok": "Os 3 assuntos de 23/12: o Botafogo anunciou Paulo Pezzolano, campeão da Série B com o Cruzeiro em 2022, como técnico para 2027, com contrato até dez/2027 (Estadão, ESPN); o ministro André Mendonça (STF) autorizou a PF a investigar Hugo Motta, presidente da Câmara, no caso Master — Motta nega e diz que as conversas foram tiradas de contexto (SBT News, Diario de Pernambuco); e a Receita paga em 30/12 o lote residual da malha fina: 141.594 restituições, R$ 498,5 milhões (Receita Federal, Agência Brasil). Amanhã (24/12): bancos abrem só das 9h às 11h, horário de Brasília (Febraban, via InfoMoney). #brasilem3 #noticias #resumododia #botafogo #impostoderenda #natal"
+ }
+}

@@ -17,7 +17,7 @@ PRON = {
     r"\bAbin\b": "abín", r"\bFBI\b": "éfe bê í", r"\bAbic\b": "abíqui", r"\bBoatos\.org\b": "Boatos ponto órg", r"\bInmet\b": "inméti", r"\bApac\b": "apáqui",
     r"\bLCI\b": "éle cê í", r"\bLCA\b": "éle cê á", r"\bCSLL\b": "cê ésse éle éle", r"\bbig techs\b": "bíg téquis", r"\bBig techs\b": "Bíg téquis",
     r"\bdeepfakes?\b": "dípfeiqui", r"\bDeepfakes?\b": "Dípfeiqui", r"\bINPC\b": "í ene pê cê",
-    r"\bECA\b": "éca", r"\bMEIs\b": "mêis", r"\bMEI\b": "mêi", r"\bJair\b": "Jaír",
+    r"\bECA\b": "éca", r"\bMEIs\b": "mêis", r"\bMEI\b": "mêi", r"\bJair\b": "Jaír", r"\bPezzolano\b": "Pezolano",
     r"\bBBC\b": "bê bê cê", r"\bCBS\b": "cê bê ésse", r"\bIBS\b": "í bê ésse", r"\bIPI\b": "í pê í", r"\bDAS\b": "dás",r"\bPIS\b": "pís", r"\bCofins\b": "cofíns", r"\bCNH\b": "cê ene agá", r"\bIPVA\b": "í pê vê á", r"\bTr[aâ]mpi?\b": "Trump",
 }
 

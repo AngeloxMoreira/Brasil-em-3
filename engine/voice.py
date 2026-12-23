@@ -33,6 +33,11 @@ def gen_lines(lines, out_dir):
     report = {}
     for key, text in lines:
         say = spoken(text)
+        cache = os.path.join(out_dir, f"{key}.json")
+        if os.path.exists(cache) and os.path.exists(os.path.join(out_dir, f"{key}.wav")):
+            c = json.load(open(cache))
+            if c.get("spoken") == say:  # fala igual já gerada: reaproveita (permite retomar/refazer só uma fala)
+                report[key] = c; print(f"{key} reaproveitada ratio={c['ratio']}", flush=True); continue
         expected = words_for_check(say)
         best = None
         for attempt, seed in enumerate([3, 7, 13, 21, 42]):
@@ -59,6 +64,7 @@ def gen_lines(lines, out_dir):
         score, a, words, ratio = best
         sf.write(os.path.join(out_dir, f"{key}.wav"), a, tts.sr)
         report[key] = {"text": text, "spoken": say, "dur": len(a) / tts.sr, "ratio": round(ratio, 3), "words": words}
+        json.dump(report[key], open(cache, "w"), ensure_ascii=False)
     return report
 
 def main(spec_path):
