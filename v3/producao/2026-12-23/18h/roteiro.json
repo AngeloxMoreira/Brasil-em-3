@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-23_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "23/12",
+  "destaques": [
+    "Botafogo",
+    "Pezzolano",
+    "Série B",
+    "Tite",
+    "Cruzeiro",
+    "quarta",
+    "Libertadores",
+    "setenta e oito",
+    "Inter",
+    "Série A"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "O Botafogo já tem técnico pra Série B: Paulo Pezzolano, que subiu o Cruzeiro.",
+      "titulo": "Botafogo|anuncia|*Pezzolano*|pra Série B"
+    },
+    {
+      "tipo": "print",
+      "fala": "O anúncio saiu hoje de manhã. Ele chega no lugar do Tite, que durou só onze jogos no clube.",
+      "imagem": "print_terra_corte.png",
+      "veiculo": "Estadão via Terra *•* 23/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Olha o tamanho do buraco. É a quarta queda da história do Botafogo... dois anos depois de ganhar a Libertadores e o Brasileiro.",
+      "numero": "*4ª* queda",
+      "rotulo": "do Botafogo|pra Série B"
+    },
+    {
+      "tipo": "print",
+      "fala": "O contrato vai até dezembro de dois mil e vinte e sete. Detalhe: se o time subir, renova sozinho por mais um ano.",
+      "imagem": "print_espn_corte.png",
+      "veiculo": "ESPN *•* 23/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "E por que ele? Na nota oficial, o próprio Botafogo explica a aposta.",
+      "citacao": "Pezzolano construiu uma trajetória marcada por conquistas e acessos em diferentes mercados do futebol.",
+      "autor": "Botafogo",
+      "cargo": "nota oficial do clube",
+      "fonte": "via Estadão · 23/12"
+    },
+    {
+      "tipo": "print",
+      "fala": "Aí que tá: ele é especialista em acesso. Em dois mil e vinte e dois, foi campeão da Série B com o Cruzeiro.",
+      "imagem": "print_otempo_corte.png",
+      "veiculo": "O Tempo *•* 23/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Foram setenta e oito pontos naquela campanha. E ele também já subiu um time no Uruguai e o Valladolid, na Espanha.",
+      "numero": "*78* pontos",
+      "rotulo": "do Cruzeiro campeão|da Série B em 2022"
+    },
+    {
+      "tipo": "print",
+      "fala": "Agora, o curioso. O último clube dele foi o Inter, que demitiu ele este ano... e também caiu. Vai reencontrar o ex-time na Série B.",
+      "imagem": "print_opovo_corte.png",
+      "veiculo": "Agência Brasil via O Povo *•* 03/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "E aí, ele sobe o Botafogo de primeira? Manda pro botafoguense que tá contando os dias pra voltar pra Série A.",
+      "texto": "Ele sobe o Botafogo|*de primeira*?"
+    }
+  ],
+  "capa": {
+    "titulo": "Botafogo|anuncia|*Pezzolano*",
+    "chamada": "O técnico que subiu o Cruzeiro, agora na Série B ➜",
+    "imagem": "print_terra_corte.png"
+  }
+}
