@@ -1869,5 +1869,26 @@
   },
   "uuid": "-2931937941192488657",
   "agendado": "2026-12-22T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "entenda",
+  "area": "política",
+  "duracao": 39.6,
+  "assunto": "Hugo Motta (Republicanos-PB), presidente da Câmara, vai ser investigado pela PF no caso Master: André Mendonça (STF) autorizou o inquérito na sexta (18/12), a pedido da PF e com parecer favorável da PGR; revelado pelo UOL em 21/12; a PF apura hotel em Lisboa pago por Vorcaro, empréstimo do Master a empresa ligada à cunhada e atuação em projetos na Câmara; quote da nota de Motta (21/12): 'Repudio a tentativa de atribuir conversas descontextualizadas a qualquer relação de interesse espúrio' (via Diario de Pernambuco); foto STF (Pozzebom/Agência Brasil, arquivo); próximo passo: eleição da presidência da Câmara em fevereiro, Motta candidato à reeleição; manchetes SBT News e Gazeta do Povo (21/12), CartaCapital (22/12)",
+  "spec": "specs/2026-12-23_06h.json",
+  "video": "videos/2026-12-23_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 481888864,
+   "youtube": 481888889
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "6759243571189337247",
+   "youtube": "-5166735835712435615"
+  },
+  "agendado": "2026-12-23T06:00:00-03:00",
+  "obs": "Formato: o rodízio pedia ganha_perde (06h anterior foi entenda), mas o selo 'QUEM GANHA E QUEM PERDE' num inquérito contra político nomeado soaria como julgamento; ficou entenda para manter a neutralidade. Senado teve sessão não deliberativa em 22/12 e não houve fato político com efeito direto mais forte. Descartados: Orçamento 2027/emendas (já no 06h de 18/12; fala de Lula é de 18/12), recesso parlamentar (procedimento), marco da IA adiado (tramitação). Fora por divergência entre fontes: valores do empréstimo (R$ 22 mi x repasses de R$ 43,7 mi x contrato de R$ 66 mi), custo do hotel (R$ 18,2 mil x R$ 91,2 mil), data do parecer da PGR, data exata da eleição (1º/02 em 2 fontes; vídeo diz só 'fevereiro'). Nenhuma fonte trouxe fala literal da PF, da PGR, de Mendonça ou de opositor: o lado da PF está na cena icons ('O que a PF apura'), atribuído, com o mesmo espaço da fala de Motta. 1ª versão 41,0 s: cena 1 enxugada (só ela regravada) para 39,6 s. Avisos restantes: repercussao 5,6 s, icons 6,2 s, big_fact 9,6 s com text2 (animados)."
  }
 ]
