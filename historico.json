@@ -1890,5 +1890,19 @@
   },
   "agendado": "2026-12-23T06:00:00-03:00",
   "obs": "Formato: o rodízio pedia ganha_perde (06h anterior foi entenda), mas o selo 'QUEM GANHA E QUEM PERDE' num inquérito contra político nomeado soaria como julgamento; ficou entenda para manter a neutralidade. Senado teve sessão não deliberativa em 22/12 e não houve fato político com efeito direto mais forte. Descartados: Orçamento 2027/emendas (já no 06h de 18/12; fala de Lula é de 18/12), recesso parlamentar (procedimento), marco da IA adiado (tramitação). Fora por divergência entre fontes: valores do empréstimo (R$ 22 mi x repasses de R$ 43,7 mi x contrato de R$ 66 mi), custo do hotel (R$ 18,2 mil x R$ 91,2 mil), data do parecer da PGR, data exata da eleição (1º/02 em 2 fontes; vídeo diz só 'fevereiro'). Nenhuma fonte trouxe fala literal da PF, da PGR, de Mendonça ou de opositor: o lado da PF está na cena icons ('O que a PF apura'), atribuído, com o mesmo espaço da fala de Motta. 1ª versão 41,0 s: cena 1 enxugada (só ela regravada) para 39,6 s. Avisos restantes: repercussao 5,6 s, icons 6,2 s, big_fact 9,6 s com text2 (animados)."
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/serviço",
+  "duracao": 38.9,
+  "assunto": "Lote residual do IR (malha fina) de dezembro: Receita abriu a consulta em 22/12; 141.594 restituições, R$ 498,5 mi (R$ 332,27 mi para prioridades), pagamento em 30/12 na conta ou Pix do CPF; média ~R$ 3.520 (conta do canal); consulta em Meu Imposto de Renda; fora da lista: extrato no e-CAC e retificadora; BB guarda 1 ano (Receita 18/12, Agência Brasil 22/12, O Pantaneiro, InvestNews); quiz da média",
+  "spec": "specs/2026-12-23_11h.json",
+  "metricool_ids": {
+   "instagram_tiktok": 482318715,
+   "youtube": 482318748
+  }
  }
 ]
