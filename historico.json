@@ -1904,5 +1904,25 @@
    "instagram_tiktok": 482318715,
    "youtube": 482318748
   }
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "futebol/checagem",
+  "duracao": 61.8,
+  "redes": "tiktok",
+  "assunto": "Verdade ou mentira #19: é falso que o Flamengo vai anunciar Cristiano Ronaldo para 2027 — vídeo do TikTok usa voz clonada de Romário sobre imagens reais de Cristiano chegando ao treino do Al-Nassr (Boatos.org, 22/12); Cristiano jogou e deu assistência pelo Al-Nassr em 20/12 (Gazeta Esportiva), contrato até 2027 (renovado em junho/2025); quote de Romário de setembro, sobre outro vídeo falso: 'Infelizmente, não é a primeira vez que fazem isso usando minha imagem e minha voz' (via Metrópoles, 27/09); como não cair: repara na fala ('estou a mentir?' é português de Portugal) e contratação de verdade sai nas redes do clube; fim: 'manda pro flamenguista que comemorou'",
+  "titulo": "Cristiano Ronaldo no Flamengo? Verdade ou mentira #19",
+  "spec": "specs/2026-12-23_13h.json",
+  "video": "videos/2026-12-23_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 482584773
+  },
+  "metricool_uuid": {
+   "tiktok": "-1898420323301568569"
+  },
+  "agendado": "2026-12-23T13:00:00-03:00",
+  "obs": "Sem checagem nova em g1/Lupa/Aos Fatos/Estadão/UOL acessível nesta sessão (listagens bloqueadas); Boatos.org lido. Descartados: Janja casa de praia (política), bebê-sapo (exterior). Cena de foto da Agência Brasil (silhueta com celular) trocada por versus para não sugerir que a foto era do Cristiano. Avisos de cena longa (true_false 12,7 s com pausa, big_fact final 14,2 s com voice2) como nos verdade anteriores. Duração 61,8 s, pouca folga sobre 61 s."
  }
 ]
