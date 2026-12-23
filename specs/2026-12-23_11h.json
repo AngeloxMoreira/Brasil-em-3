@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-23_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "Receita Federal · Agência Brasil · O Pantaneiro · InvestNews",
+ "keywords": [
+  "498",
+  "30",
+  "141",
+  "Pix",
+  "Banco do Brasil",
+  "pendência"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Caiu na malha fina? A Receita paga 498 milhões dia 30.",
+   "legenda": false,
+   "params": {
+    "top_text": "MALHA FINA DO IR",
+    "big_text": "R$ 498 MI",
+    "bottom_text": "NA CONTA DIA 30/12",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A consulta abriu ontem, pra quem corrigiu a declaração.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "22/12",
+      "text": "Receita abre consulta a lote da malha fina do Imposto de renda",
+      "cue": "Receita"
+     },
+     {
+      "source": "O Pantaneiro",
+      "domain": "opantaneiro.com.br",
+      "date": "22/12",
+      "text": "Receita abre consulta a lote da malha fina com R$ 498 milhões",
+      "cue": "abriu"
+     },
+     {
+      "source": "InvestNews",
+      "domain": "investnews.com.br",
+      "date": "21/12",
+      "text": "Receita Federal libera consulta a lote residual do IR. Veja quem recebe",
+      "cue": "corrigiu"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quiz",
+   "voice": "141 mil restituições. Quanto dá cada uma?",
+   "voice2": "Uns 3.500 pra cada um.",
+   "legenda": false,
+   "params": {
+    "title": "141 MIL RESTITUIÇÕES · MÉDIA DE CADA",
+    "options": [
+     "R$ 350",
+     "R$ 3.500",
+     "R$ 35 MIL"
+    ],
+    "correct": 1,
+    "reveal_stamp": "≈ R$ 3.520 CADA"
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "Pra ver se é você: aplicativo da Receita, Meu Imposto de Renda.",
+   "params": {
+    "source": "Receita Federal",
+    "text": "Receita Federal abre consulta ao lote residual de restituição do IRPF 2026 nesta terça-feira (22)",
+    "url": "gov.br/receitafederal",
+    "date": "18/12/2026",
+    "mark": "consulta lote residual",
+    "cue": "Meu"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Cai na conta ou no Pix do CPF.",
+   "params": {
+    "src": "assets/fotos/ir_malha_fina.jpg",
+    "credit": "Bruno Peres/Agência Brasil",
+    "text": "Conta ou Pix do CPF",
+    "cue": "conta"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Não tá na lista? Pode ter pendência na declaração.",
+   "voice2": "Manda pra quem caiu na malha fina: sai dia 30.",
+   "legenda": false,
+   "params": {
+    "title": "Não tá na lista?",
+    "big_text": "EXTRATO NO E-CAC",
+    "sub_text": "PENDÊNCIA? RETIFICA E ESPERA O PRÓXIMO LOTE",
+    "sub_cue": "pendência",
+    "color": "green",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "lista",
+    "text2": [
+     "Caiu na malha fina?",
+     "*Dinheiro sai 30/12*",
+     "manda pra quem esperava"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Caiu na malha fina do Imposto de Renda? Tem restituição saindo no dia 30.\nA Receita Federal abriu em 22/12 a consulta ao lote residual de dezembro: 141.594 restituições, R$ 498,5 milhões no total, pagas em 30/12 na conta ou na chave Pix do tipo CPF informada na declaração. Na média, dá uns R$ 3.500 cada (conta do canal).\nPra ver se é você: site ou aplicativo da Receita, em Meu Imposto de Renda > Consultar a Restituição. Não tá na lista? Confere o extrato da declaração no e-CAC: se tiver pendência, dá pra mandar uma retificadora e esperar os próximos lotes.\nSe o crédito não cair, o dinheiro fica um ano disponível no Banco do Brasil (bb.com.br/irpf).\nManda pra quem caiu na malha fina esse ano.\nFonte: Receita Federal (18/12), Agência Brasil (22/12), O Pantaneiro, InvestNews\n#brasilem3 #noticias #impostoderenda #restituicao #malhafina",
+  "tiktok_title": "Malha fina do IR: R$ 498 mi na conta dia 30/12",
+  "tiktok": "Restituição da malha fina: Receita abriu a consulta ao lote residual de dezembro, 141.594 restituições, R$ 498,5 milhões, pagamento em 30/12 na conta ou Pix do CPF. Consulta em Meu Imposto de Renda, no site ou app da Receita. Fonte: Receita Federal, Agência Brasil. #brasilem3 #noticias #impostoderenda #restituicao #malhafina",
+  "youtube_title": "Malha fina do IR: R$ 498 milhões caem na conta dia 30/12, veja se é você #shorts",
+  "youtube_desc": "Restituição do Imposto de Renda: a Receita Federal abriu na terça (22/12) a consulta ao lote residual de dezembro. São 141.594 restituições, que somam R$ 498,5 milhões, com pagamento em 30 de dezembro, na conta bancária ou na chave Pix do tipo CPF informada na declaração.\nO lote inclui quem caiu na malha fina e regularizou a declaração, além de restituições residuais de anos anteriores. Prioridades por lei (R$ 332,27 milhões): 24.690 contribuintes de 60 a 79 anos, 5.195 com 80 anos ou mais, 3.661 com deficiência ou doença grave e 5.678 com o magistério como maior fonte de renda. Outros 90.968 usaram a declaração pré-preenchida e/ou escolheram receber por Pix; 11.402 não têm prioridade.\nMédia por restituição (conta do canal): cerca de R$ 3.520.\nComo consultar: site da Receita (gov.br/receitafederal) > Meu Imposto de Renda > Consultar a Restituição, ou o aplicativo da Receita. Se não estiver na lista, confira o extrato da declaração no e-CAC; havendo pendência, envie uma declaração retificadora e aguarde os próximos lotes.\nSe o crédito não for feito, o valor fica disponível por um ano no Banco do Brasil (bb.com.br/irpf, 4004-0001 nas capitais e 0800-729-0001 nas demais localidades). Depois disso, o pedido é feito no e-CAC.\nFontes: Receita Federal (18/12), Agência Brasil (22/12), O Pantaneiro (22/12), InvestNews (21/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #impostoderenda #restituicao #shorts",
+  "youtube_tags": [
+   "restituição imposto de renda",
+   "lote residual",
+   "malha fina",
+   "IRPF 2026",
+   "Receita Federal",
+   "restituição dezembro",
+   "notícias"
+  ],
+  "first_comment": "Você caiu na malha fina esse ano? Seu nome saiu no lote? 👇"
+ }
+}
