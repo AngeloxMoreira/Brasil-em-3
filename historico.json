@@ -1924,5 +1924,29 @@
   },
   "agendado": "2026-12-23T13:00:00-03:00",
   "obs": "Sem checagem nova em g1/Lupa/Aos Fatos/Estadão/UOL acessível nesta sessão (listagens bloqueadas); Boatos.org lido. Descartados: Janja casa de praia (política), bebê-sapo (exterior). Cena de foto da Agência Brasil (silhueta com celular) trocada por versus para não sugerir que a foto era do Cristiano. Avisos de cena longa (true_false 12,7 s com pausa, big_fact final 14,2 s com voice2) como nos verdade anteriores. Duração 61,8 s, pouca folga sobre 61 s."
+ },
+ {
+  "data": "2026-12-23",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 57.5,
+  "ranking": 1,
+  "nota": 18,
+  "assunto": "Botafogo anuncia Paulo Pezzolano (uruguaio, 43) como técnico para a Série B 2027 (23/12, ~11h): contrato até dez/2027 com renovação automática por mais um ano se subir; substitui Tite (11 jogos); quarta queda da história do clube, dois anos após Libertadores e Brasileiro de 2024 (Agência Brasil via O Povo, 03/12); campeão da Série B com o Cruzeiro em 2022 com 78 pontos, também subiu o Valladolid e o Montevideo City Torque; quote da nota oficial do Botafogo 'Pezzolano construiu uma trajetória marcada por conquistas e acessos em diferentes mercados do futebol.' (via Estadão/Terra); virada: o ex-clube dele, o Inter, também caiu e vai reencontrá-lo na Série B; prints Estadão via Terra, ESPN, O Tempo (23/12), O Povo (03/12); fim: 'ele sobe o Botafogo de primeira? manda pro botafoguense que tá contando os dias pra voltar pra Série A'",
+  "spec": "v3/producao/2026-12-23/18h/roteiro.json",
+  "video": "videos/2026-12-23_18h_instagram_tiktok.mp4",
+  "obs": "Sem pauta do dia (07h do v3 não rodou): pauta curta em v3/pautas/2026-12-23.md. Neymar renovou com o Santos (21/12 à noite, fora das 24 h). Fora por divergência: campanha no Inter (44 jogos 17-12-15 x 46 jogos 18-12-16; demissão em setembro x outubro), antecedência do acesso com o Cruzeiro (7 x 6 rodadas), horário da estreia no Carioca. Nenhuma fonte trouxe fala de Pezzolano ou de Rodrigo Caetano: citação é da nota oficial do clube. Voz: 'Pezzolano' saía 'Peçolano' no whisper (conferência 0,74); PRON novo Pezzolano→Pezolano e gancho reescrito ('O Botafogo… Paulo Pezzolano, que subiu o Cruzeiro'), 0,86. Print do Lance! deu erro 500; Tupi cortava a manchete. Prints recortados com ~100 px de respiro no topo para o rótulo do veículo não cobrir a manchete. Duração 57,5 s (sem folga para 61 s).",
+  "posts": {
+   "instagram_tiktok": "483016982",
+   "youtube": "483017003"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "8413982958265781477",
+   "youtube": "1821792324789881329"
+  },
+  "agendado": "2026-12-23T18:00:00-03:00"
  }
 ]
