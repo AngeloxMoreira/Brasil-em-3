@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-24_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (23/12) · O Povo/AFP (22/12) · Band (21/12)",
+ "keywords": [
+  "Mentira",
+  "Força",
+  "Delta",
+  "Cuba",
+  "Mérida",
+  "furacão",
+  "Guantánamo",
+  "treinamento",
+  "busca"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Boatos ponto org": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "Guantanamo": "Guantánamo",
+  "Merida": "Mérida",
+  "posto": "post"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "A Força Delta dos Estados Unidos entrou em Cuba?",
+   "params": {
+    "lines": [
+     "*Força Delta*",
+     "dos EUA",
+     "entrou em *Cuba*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse post rodou no Facebook, com helicóptero, soldado e tudo. Verdade ou mentira?",
+   "voice2": "Mentira. Os vídeos são de outro lugar.",
+   "params": {
+    "claim": "\"Última hora\": a Força Delta dos EUA entrou em Cuba para tomar o controle do país",
+    "who": "post que viralizou no Facebook",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "A checagem do Boatos ponto org saiu ontem. E o que os jornais noticiaram de verdade foi outra coisa: treino militar americano perto de Cuba.",
+   "params": {
+    "header": "Quem checou e noticiou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "23/12/2026",
+      "text": "Vídeos de exercícios militares nos EUA e no México são usados para inventar fake news…",
+      "cue": "checagem"
+     },
+     {
+      "source": "O Povo (AFP)",
+      "domain": "opovo.com.br",
+      "date": "22/12/2026",
+      "text": "Forças americanas fazem exercícios militares perto de Cuba",
+      "cue": "jornais"
+     },
+     {
+      "source": "Band",
+      "domain": "band.com.br",
+      "date": "21/12/2026",
+      "text": "EUA enviam tropas a Guantánamo e ampliam pressão sobre Cuba",
+      "cue": "treino"
+     }
+    ]
+   }
+  },
+  {
+   "type": "versus",
+   "voice": "Aí que tá: um vídeo é de uma demonstração militar nos Estados Unidos, na Carolina do Norte, no ano passado. O outro mostra soldados do México, em Mérida, simulando um furacão.",
+   "params": {
+    "header": "DE ONDE SÃO OS VÍDEOS",
+    "left": {
+     "label": "Vídeo 1",
+     "lines": [
+      "Nos EUA",
+      "junho de 2025"
+     ],
+     "color": "blue",
+     "icon": "globe",
+     "cue": "demonstração"
+    },
+    "right": {
+     "label": "Vídeo 2",
+     "lines": [
+      "Mérida, México",
+      "simulação de furacão"
+     ],
+     "color": "gold",
+     "icon": "globe",
+     "cue": "México"
+    },
+    "vs_text": "+"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Até a checagem, nenhuma confirmação independente de que a Força Delta entrou em Cuba. O que existe é pressão: os Estados Unidos mandaram tropas pra Guantánamo... uma base americana dentro da ilha.",
+   "params": {
+    "title": "O que é real",
+    "big_text": "GUANTÁNAMO",
+    "sub_text": "BASE DOS EUA DENTRO DE CUBA",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "yellow",
+    "cue": "Guantánamo",
+    "sub_cue": "base"
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "E o Comando Sul, que cuida das forças americanas na região, disse em comunicado na terça que é treinamento no Caribe.",
+   "params": {
+    "name": "Comando Sul dos EUA",
+    "role": "porta-voz · comunicado de 22/12",
+    "initials": "CS",
+    "color": "yellow",
+    "quote": "…realizando uma série de atividades de treinamento marítimo e anfíbio no Caribe…",
+    "source": "via O Povo (AFP) · 22/12/2026"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desconfia de post de última hora que não diz onde nem quando o vídeo foi gravado. Tira um print e joga na busca por imagem do Google.",
+   "voice2": "Chegou no grupo da família? Responde com esse vídeo, tá?",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "DESCONFIA",
+    "sub_text": "FAZ A BUSCA POR IMAGEM",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "Desconfia",
+    "sub_cue": "busca",
+    "text2": [
+     "Chegou no",
+     "grupo da família?",
+     "*Responde com*",
+     "*esse vídeo*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Força Delta em Cuba? Verdade ou mentira #20",
+  "tiktok": "Força Delta dos EUA entrou em Cuba? É mentira: o post que viralizou usa um vídeo de demonstração militar na Carolina do Norte (junho de 2025) e outro de soldados mexicanos simulando um furacão em Mérida (checagem do Boatos.org, 23/12). O real: os EUA fazem treinamento militar no Caribe, perto de Guantánamo (Comando Sul, 22/12). Fonte: Boatos.org, O Povo/AFP, Band. #cuba #forcadelta #verdadeoumentira #fakenews #brasilem3"
+ }
+}
