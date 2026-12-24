@@ -2050,5 +2050,21 @@
   },
   "agendado": "2026-12-24T13:00:00-03:00",
   "obs": "Boatos das últimas 48 h: só Boatos.org legível (Aos Fatos e g1 bloqueados nesta sessão); Força Delta (23/12) era a única checagem brasileira de 22-24/12 além do Cristiano/Flamengo (já usado) e do bebê-sapo (ficção, exterior). Descartado: golpe da taxa de embarque da Gol (g1 21/12, mais de 48 h, página não lida). Sem nota de desmentido oficial: a quote é do Comando Sul sobre o treinamento real. Sem foto da Agência Brasil (sem matéria de 22-24/12 sobre o assunto). 'junho' saía como 'julho' na voz: fala trocada para 'no ano passado' (a tela mostra junho de 2025). Versus: 'Carolina do Norte' cortava atrás do '+', trocado por 'Nos EUA'. 188 palavras, 73,7 s; avisos de cena longa como nos verdade anteriores."
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "futebol",
+  "duracao": 62.8,
+  "ranking": 1,
+  "nota": 18,
+  "assunto": "Richarlison deixa o Tottenham e vai para o Trabzonspor (anúncio na manhã de 24/12; chega em 01/01/2027): 134 jogos e 32 gols pelo Tottenham; vai jogar ao lado de Salah; o Vasco queria o jogador para 2027 e a conversa não avançou; quote dos stories de 31/08 'Só não queiram decidir por mim.' (O Liberal, Diário do Litoral); valor fora por divergência (10 mi x 12 mi de euros). Fontes: Lance!, Estadão via Jovem Pan, Agência Estado via Futebol Interior, ESPN (24/12)",
+  "posts": {
+   "instagram_tiktok": "484680510",
+   "youtube": "484680560"
+  }
  }
 ]
