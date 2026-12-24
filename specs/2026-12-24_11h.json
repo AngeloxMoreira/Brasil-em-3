@@ -1,0 +1,140 @@
+{
+ "id": "2026-12-24_11h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "IBGE · Agência Brasil · SBT News · CNN Brasil",
+ "keywords": [
+  "tomate",
+  "ceia",
+  "teto",
+  "cebola",
+  "Não",
+  "clima",
+  "105"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Tomate 16% mais caro em um mês... bem na semana da ceia.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "Ceia mais cara:",
+     "*tomate +16%*",
+     "em um mês"
+    ],
+    "icon": "cart",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "É a prévia da inflação: 5,08% no ano. Acima do teto.",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "23/12",
+      "text": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+      "cue": "prévia"
+     },
+     {
+      "source": "SBT News",
+      "domain": "sbtnews.sbt.com.br",
+      "date": "23/12",
+      "text": "Prévia da inflação acelera em dezembro e fecha 2026 em 5,08%",
+      "cue": "inflação"
+     },
+     {
+      "source": "Portal do Agronegócio",
+      "domain": "portaldoagronegocio.com.br",
+      "date": "23/12",
+      "text": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 em 5,08%, pressionado pela alta dos alimentos…",
+      "cue": "Acima"
+     }
+    ]
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "E a carne? Subiu mais que o tomate?",
+   "voice2": "Não. Carne, 2,5%. Cebola, quase 16.",
+   "legenda": false,
+   "params": {
+    "label": "SERÁ QUE É VERDADE?",
+    "claim": "A carne subiu mais que o tomate",
+    "who": "prévia da inflação de dezembro · IBGE",
+    "verdict": "MENTIRA",
+    "cue": "Não",
+    "pausa": 1.5
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Uma economista explicou o motivo: o clima.",
+   "legenda": false,
+   "params": {
+    "name": "Andréa Angelo",
+    "role": "estrategista de inflação da Warren Investimentos",
+    "initials": "AA",
+    "color": "blue",
+    "quote": "A gente teve os choques dos alimentos, sendo explicado principalmente pelo… El Niño",
+    "source": "em entrevista à CNN Brasil · 23/12"
+   }
+  },
+  {
+   "type": "photo",
+   "voice": "Na prática: o que custava cem reais... hoje custa 105.",
+   "legenda": false,
+   "params": {
+    "src": "assets/fotos/inflacao_supermercado_dez.jpg",
+    "credit": "Valter Campanato/Agência Brasil",
+    "text": "R$ 100 → R$ 105",
+    "cue": "custava"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Vai no mercado hoje?",
+   "voice2": "Compara tomate e cebola... e manda pra quem faz a ceia.",
+   "legenda": false,
+   "params": {
+    "title": "Vai no mercado hoje?",
+    "big_text": "COMPARA O PREÇO",
+    "color": "green",
+    "icon": "cart",
+    "icon_color": "white",
+    "cue": "mercado",
+    "text2": [
+     "Fazendo a ceia?",
+     "*Compara tomate*",
+     "*e cebola*"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Boa ceia.",
+ "cta_yt": "Esse foi o Brasil em três. Boa ceia.",
+ "post": {
+  "instagram": "Vai fazer a ceia? O tomate subiu 16,5% em um mês e a cebola, 15,8%.\nÉ a prévia da inflação de dezembro (IPCA-15), divulgada pelo IBGE em 23/12: alta de 0,67% no mês e 5,08% em 12 meses, acima do teto da meta (4,5%). Alimentos e bebidas subiram 1,34% no mês; a carne, 2,47%. Na prática, o que custava R$ 100 um ano atrás hoje custa uns R$ 105.\nO que ficou mais caro na sua ceia este ano?\nFonte: IBGE via Agência Brasil (23/12), SBT News, Portal do Agronegócio, CNN Brasil\n#brasilem3 #noticias #inflacao #ceiadenatal #precos #supermercado",
+  "tiktok_title": "Tomate +16% na ceia: inflação fecha 2026 em 5,08%",
+  "tiktok": "Prévia da inflação (IPCA-15) de dezembro: tomate +16,5%, cebola +15,8%, carne +2,5% no mês. Em 12 meses, 5,08%, acima do teto da meta de 4,5%. Fonte: IBGE via Agência Brasil. #brasilem3 #noticias #inflacao #ceiadenatal #precos",
+  "youtube_title": "Tomate 16% mais caro na ceia: prévia da inflação fecha 2026 em 5,08% #shorts",
+  "youtube_desc": "Prévia da inflação de dezembro de 2026 (IPCA-15), divulgada pelo IBGE em 23/12: alta de 0,67% no mês (contra 0,22% em novembro) e 5,08% em 12 meses, acima do teto da meta de inflação (meta de 3%, com tolerância até 4,5%). Alimentos e bebidas subiram 1,34% no mês, quase metade da alta. Na ceia: tomate +16,52%, cebola +15,76%, batata-inglesa +11,81%, carnes +2,47%. Fora da mesa, passagem aérea subiu 12,47% e energia elétrica residencial, 1,39%. Em 2026, alimentação e bebidas acumulam 8,13%. O IPCA fechado de dezembro sai em 12 de janeiro.\nAndréa Angelo, estrategista de inflação da Warren Investimentos, à CNN Brasil: \"A gente teve os choques dos alimentos, sendo explicado principalmente pelo… El Niño\".\nFontes: IBGE via Agência Brasil (23/12), SBT News (23/12), Portal do Agronegócio (23/12), CNN Brasil (23/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #inflacao #ceiadenatal #shorts",
+  "youtube_tags": [
+   "inflação",
+   "IPCA-15",
+   "prévia da inflação",
+   "preço do tomate",
+   "ceia de Natal",
+   "IBGE",
+   "supermercado",
+   "notícias"
+  ],
+  "first_comment": "O que ficou mais caro na sua ceia este ano? 👇"
+ }
+}
