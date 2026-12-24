@@ -2009,5 +2009,26 @@
   },
   "agendado": "2026-12-24T06:00:00-03:00",
   "obs": "Rodízio: 06h anterior foi entenda, então ganha_perde (hook_text → repercussao → split → quote → photo → big_fact). Provas: repercussão com Agência Brasil, CNN Brasil e Gazeta do Povo (23/12); fala real de Carlos Bolsonaro (via Área VIP); foto da Agência Brasil (fachada do Planalto, Antônio Cruz) baixada por fotos.py da matéria do indulto. Nenhuma fonte trouxe fala literal do governo, Planalto ou Ministério da Justiça (8+ matérias lidas); o lado do governo é o próprio decreto, atribuído, na cena photo. Fora por divergência: frações de pena (1/5–1/3 x 1/5–1/4 x 1/8), exceção para lavagem de dinheiro (BPMoney diverge), se mães/avós precisam ter filho com deficiência; número do decreto (só 2 fontes menores). Matérias da Gazeta do Povo e Bahia Notícias de 2025 descartadas. Fato paralelo: Daniel Silveira pediu indulto a Moraes (Metrópoles, 23/12 22h). 1ª versão 42,8 s; enxugadas as cenas 1, 2, 3 e 5 até 38,6 s. Avisos restantes: repercussao 6,2 s, split 5,7 s, big_fact 7,5 s com text2 (animados)."
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/preços",
+  "duracao": 39.6,
+  "assunto": "Prévia da inflação (IPCA-15) de dezembro, IBGE 23/12: 0,67% no mês (0,22% em nov) e 5,08% em 12 meses, acima do teto da meta (4,5%); alimentos e bebidas +1,34% no mês; na ceia: tomate +16,52%, cebola +15,76%, batata +11,81%, carnes +2,47%; passagem aérea +12,47%; alimentos +8,13% em 2026; tradução: R$ 100 viram ~R$ 105; fim: compara tomate e cebola antes da ceia",
+  "spec": "specs/2026-12-24_11h.json",
+  "video": "videos/2026-12-24_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 484128223,
+   "youtube": 484128255
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-112537873655118791",
+   "youtube": "-7254607831375330531"
+  },
+  "agendado": "2026-12-24T11:00:00-03:00",
+  "obs": "Rodízio: 11h anterior foi numero, então entenda (hook_text → repercussao → true_false com pausa → quote → photo → big_fact com text2). Provas: repercussão Agência Brasil, SBT News e Portal do Agronegócio (23/12); fala real de Andréa Angelo (Warren) à CNN Brasil 23/12, cortada com '…'; foto da Agência Brasil (supermercado, Valter Campanato, sem pessoas) via fotos.py. Interação: 'a carne subiu mais que o tomate?' → não (2,47% x 16,52%, em variação %, não em impacto: os dois tiveram 0,07 p.p.). Descartados: salário mínimo de 2027 (Decreto 13.219, DOU extra 23/12, já coberto em 19/12 sem valor novo) e fim da desoneração da gasolina em 31/12 (sem fato novo). 1ª versão 43,8 s; enxugadas cenas 1, 2, 4, 5 e cta até 39,6 s. Avisos: hook 5,5 s, repercussao 5,9 s, true_false 9,5 s (pausa), big_fact 6,1 s (text2). Na geração, o HF limitou o download do faster-whisper (429); resolvido baixando com nova tentativa e HF_HUB_OFFLINE=1."
  }
 ]
