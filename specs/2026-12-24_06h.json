@@ -1,0 +1,167 @@
+{
+ "id": "2026-12-24_06h",
+ "formato": "ganha_perde",
+ "assunto": 1,
+ "fonte": "Agência Brasil · CNN Brasil · Gazeta do Povo · Área VIP (22 e 23/12)",
+ "keywords": [
+  "indulto",
+  "Natal",
+  "Bolsonaro",
+  "fora",
+  "quarto",
+  "oito",
+  "anos",
+  "violência",
+  "facção",
+  "presos",
+  "políticos",
+  "democracia",
+  "juiz"
+ ],
+ "caption_fix": {
+  "Indulto": "indulto",
+  "indulte": "indulto",
+  "Diario": "Diário",
+  "facao": "facção",
+  "Facção": "facção",
+  "Juiz": "juiz"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Saiu ontem o indulto de Natal... e Bolsonaro ficou de fora.",
+   "params": {
+    "lines": [
+     "*Indulto de Natal*",
+     "saiu ontem",
+     "*Bolsonaro* fica de fora"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Edição extra do Diário Oficial... e quarto ano seguido sem o 8 de janeiro.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "23/12",
+      "text": "Lula assina indulto de Natal que exclui crimes contra a democracia",
+      "cue": "Edição"
+     },
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "23/12",
+      "text": "Lula assina indulto de Natal e deixa de fora condenados pelo 8 de Janeiro…",
+      "cue": "quarto"
+     },
+     {
+      "source": "Gazeta do Povo",
+      "domain": "gazetadopovo.com.br",
+      "date": "23/12",
+      "text": "Lula equipara condenados pelo 8 de janeiro a líderes de facções…",
+      "cue": "janeiro"
+     }
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "voice": "Até oito anos, sem violência, pode ter perdão. Golpe e facção, não.",
+   "params": {
+    "header": "Indulto de Natal 2026",
+    "left": {
+     "label": "Pode pedir",
+     "lines": [
+      "Até 8 anos",
+      "sem violência",
+      "idoso, gestante"
+     ],
+     "cue": "oito"
+    },
+    "right": {
+     "label": "Fica de fora",
+     "lines": [
+      "8 de janeiro",
+      "e golpe",
+      "líder de facção"
+     ],
+     "cue": "Golpe"
+    }
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "Carlos Bolsonaro reclamou na véspera: pra ele, são presos políticos.",
+   "params": {
+    "name": "Carlos Bolsonaro",
+    "role": "senador eleito, filho de Jair Bolsonaro",
+    "initials": "CB",
+    "color": "blue",
+    "quote": "Lula, mais uma vez, não concede indulto de Natal aos presos políticos…",
+    "source": "no X · 22/12 (via Área VIP)"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "photo",
+   "voice": "O governo responde no próprio decreto: crime contra a democracia não entra.",
+   "params": {
+    "src": "assets/fotos/planalto_indulto.jpg",
+    "credit": "Antônio Cruz/ Agência Brasil",
+    "text": "Crime contra a democracia: fora",
+    "cue": "decreto"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "E ninguém sai direto.",
+   "voice2": "Família esperando o indulto? Manda esse vídeo... o juiz decide caso a caso.",
+   "params": {
+    "title": "Não é automático",
+    "big_text": "CASO A CASO",
+    "sub_text": "QUEM DECIDE É O JUIZ",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "direto",
+    "sub_cue": "direto",
+    "text2": [
+     "Família esperando",
+     "o indulto?",
+     "*Manda esse vídeo*",
+     "*pra ela*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Indulto de Natal 2026: quem foi condenado a até 8 anos por crime sem violência pode pedir o perdão da pena — mas não é automático.\nO decreto saiu em edição extra do Diário Oficial na quarta (23/12). Ficam de fora os condenados pelo 8 de janeiro e pela trama golpista, incluindo Jair Bolsonaro, além de líderes de facção, crimes hediondos e violência contra a mulher. É o quarto ano seguido sem indulto para o 8 de janeiro.\nCarlos Bolsonaro criticou na véspera: \"Lula, mais uma vez, não concede indulto de Natal aos presos políticos…\". O governo manteve no decreto a exclusão dos crimes contra a democracia.\nCada caso é analisado pelo juiz da execução penal.\nConhece uma família esperando esse indulto? Manda esse vídeo.\nFonte: Agência Brasil, CNN Brasil, Gazeta do Povo, Área VIP\n#brasilem3 #noticias #indulto #natal #justica",
+  "instagram_first_comment": "Pra você, o indulto de Natal deveria ter alguma exceção ou a regra está certa?",
+  "tiktok_title": "Indulto de Natal 2026: quem pode e quem fica de fora",
+  "tiktok": "Indulto de Natal 2026 saiu em 23/12: pena de até 8 anos sem violência pode ser perdoada; 8 de janeiro, Bolsonaro, golpe e líderes de facção ficam de fora pelo 4º ano. Carlos Bolsonaro fala em presos políticos; o governo manteve a exclusão de crimes contra a democracia. Não é automático: o juiz decide. Fonte: Agência Brasil, CNN Brasil, Gazeta do Povo. #brasilem3 #noticias #indulto #bolsonaro #8dejaneiro",
+  "youtube_title": "Indulto de Natal 2026: Bolsonaro e 8 de janeiro ficam de fora #shorts",
+  "youtube_desc": "Indulto de Natal 2026: o presidente Lula assinou o decreto de indulto natalino, publicado em edição extra do Diário Oficial da União na quarta-feira (23/12).\n\nQuem pode pedir: condenados a até 8 anos de prisão por crimes cometidos sem violência ou grave ameaça, que já cumpriram parte da pena, além de regras específicas para idosos, gestantes, pessoas com doença grave ou deficiência e mães e avós responsáveis por crianças.\n\nQuem fica de fora: condenados por crimes contra o Estado Democrático de Direito, como os atos de 8 de janeiro e a trama golpista (o que inclui Jair Bolsonaro, condenado a 27 anos e 3 meses), líderes de facções e crimes da Lei Antifacção, crimes hediondos, tortura, tráfico, terrorismo, racismo e violência contra a mulher. É o quarto ano seguido (desde 2023) em que os condenados do 8 de janeiro ficam fora do indulto.\n\nO que cada lado diz: Carlos Bolsonaro, senador eleito, escreveu no X em 22/12: \"Lula, mais uma vez, não concede indulto de Natal aos presos políticos do 8 de janeiro\". O governo manteve no decreto a exclusão dos crimes contra a democracia, repetindo a regra dos anos anteriores.\n\nO indulto não é automático: cada caso é analisado pelo juiz da execução penal.\n\nFontes: Agência Brasil (23/12), CNN Brasil (23/12), Gazeta do Povo (23/12), Área VIP (23/12). Foto: Antônio Cruz/Agência Brasil.\n\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #indulto #bolsonaro #shorts",
+  "youtube_tags": [
+   "indulto de Natal",
+   "indulto 2026",
+   "Bolsonaro",
+   "8 de janeiro",
+   "Lula",
+   "decreto",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
