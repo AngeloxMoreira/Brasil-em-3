@@ -2030,5 +2030,25 @@
   },
   "agendado": "2026-12-24T11:00:00-03:00",
   "obs": "Rodízio: 11h anterior foi numero, então entenda (hook_text → repercussao → true_false com pausa → quote → photo → big_fact com text2). Provas: repercussão Agência Brasil, SBT News e Portal do Agronegócio (23/12); fala real de Andréa Angelo (Warren) à CNN Brasil 23/12, cortada com '…'; foto da Agência Brasil (supermercado, Valter Campanato, sem pessoas) via fotos.py. Interação: 'a carne subiu mais que o tomate?' → não (2,47% x 16,52%, em variação %, não em impacto: os dois tiveram 0,07 p.p.). Descartados: salário mínimo de 2027 (Decreto 13.219, DOU extra 23/12, já coberto em 19/12 sem valor novo) e fim da desoneração da gasolina em 31/12 (sem fato novo). 1ª versão 43,8 s; enxugadas cenas 1, 2, 4, 5 e cta até 39,6 s. Avisos: hook 5,5 s, repercussao 5,9 s, true_false 9,5 s (pausa), big_fact 6,1 s (text2). Na geração, o HF limitou o download do faster-whisper (429); resolvido baixando com nova tentativa e HF_HUB_OFFLINE=1."
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "mundo/checagem",
+  "duracao": 73.7,
+  "redes": "tiktok",
+  "assunto": "Verdade ou mentira #20: é falso que a Força Delta dos EUA entrou em Cuba 'para tomar o controle do país' — post do Facebook usa vídeo de demonstração militar em Fort Bragg, Carolina do Norte (11/06/2025, publicado no DVIDS) e vídeo de soldados mexicanos em Mérida simulando furacão (Plano DN-III-E, Quadratín 16/06/2026) (Boatos.org, 23/12); sem confirmação independente da entrada; o real: EUA enviaram tropas a Guantánamo (Band 21/12) e o Comando Sul anunciou treinamento marítimo e anfíbio no Caribe (O Povo/AFP 22/12; quote '…realizando uma série de atividades de treinamento marítimo e anfíbio no Caribe…'); como não cair: desconfia de 'última hora' sem onde/quando e faz busca por imagem; fim: 'chegou no grupo da família? responde com esse vídeo'",
+  "titulo": "Força Delta em Cuba? Verdade ou mentira #20",
+  "spec": "specs/2026-12-24_13h.json",
+  "video": "videos/2026-12-24_13h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 484361574
+  },
+  "metricool_uuid": {
+   "tiktok": "3823534444391776605"
+  },
+  "agendado": "2026-12-24T13:00:00-03:00",
+  "obs": "Boatos das últimas 48 h: só Boatos.org legível (Aos Fatos e g1 bloqueados nesta sessão); Força Delta (23/12) era a única checagem brasileira de 22-24/12 além do Cristiano/Flamengo (já usado) e do bebê-sapo (ficção, exterior). Descartado: golpe da taxa de embarque da Gol (g1 21/12, mais de 48 h, página não lida). Sem nota de desmentido oficial: a quote é do Comando Sul sobre o treinamento real. Sem foto da Agência Brasil (sem matéria de 22-24/12 sobre o assunto). 'junho' saía como 'julho' na voz: fala trocada para 'no ano passado' (a tela mostra junho de 2025). Versus: 'Carolina do Norte' cortava atrás do '+', trocado por 'Nos EUA'. 188 palavras, 73,7 s; avisos de cena longa como nos verdade anteriores."
  }
 ]
