@@ -1988,5 +1988,26 @@
    "youtube": "-1339537803599786299"
   },
   "agendado": "2026-12-23T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "06h",
+  "assunto_n": 1,
+  "formato": "ganha_perde",
+  "area": "política",
+  "duracao": 38.6,
+  "assunto": "Indulto de Natal 2026: Lula assinou o decreto (nº 13.218 segundo Cardinot e ContraFatos; número não citado no vídeo), publicado em edição extra do DOU em 23/12; pode beneficiar condenados a até 8 anos por crime sem violência que cumpriram parte da pena (regras para idosos, gestantes, doença grave, mães e avós); ficam de fora 8 de janeiro e trama golpista (inclui Jair Bolsonaro, 27 anos e 3 meses), líderes de facção/Lei Antifacção, hediondos, violência contra a mulher; 4º ano seguido sem indulto para o 8/1 (desde 2023); não é automático, o juiz da execução analisa caso a caso. Lados: Carlos Bolsonaro (senador eleito, PL) no X em 22/12: 'Lula, mais uma vez, não concede indulto de Natal aos presos políticos…'; governo: exclusão dos crimes contra a democracia mantida no decreto (cena photo do Planalto, mesmo espaço).",
+  "spec": "specs/2026-12-24_06h.json",
+  "video": "videos/2026-12-24_06h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 483782538,
+   "youtube": 483782551
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-7670710933968828163",
+   "youtube": "-3721371950864119733"
+  },
+  "agendado": "2026-12-24T06:00:00-03:00",
+  "obs": "Rodízio: 06h anterior foi entenda, então ganha_perde (hook_text → repercussao → split → quote → photo → big_fact). Provas: repercussão com Agência Brasil, CNN Brasil e Gazeta do Povo (23/12); fala real de Carlos Bolsonaro (via Área VIP); foto da Agência Brasil (fachada do Planalto, Antônio Cruz) baixada por fotos.py da matéria do indulto. Nenhuma fonte trouxe fala literal do governo, Planalto ou Ministério da Justiça (8+ matérias lidas); o lado do governo é o próprio decreto, atribuído, na cena photo. Fora por divergência: frações de pena (1/5–1/3 x 1/5–1/4 x 1/8), exceção para lavagem de dinheiro (BPMoney diverge), se mães/avós precisam ter filho com deficiência; número do decreto (só 2 fontes menores). Matérias da Gazeta do Povo e Bahia Notícias de 2025 descartadas. Fato paralelo: Daniel Silveira pediu indulto a Moraes (Metrópoles, 23/12 22h). 1ª versão 42,8 s; enxugadas as cenas 1, 2, 3 e 5 até 38,6 s. Avisos restantes: repercussao 6,2 s, split 5,7 s, big_fact 7,5 s com text2 (animados)."
  }
 ]
