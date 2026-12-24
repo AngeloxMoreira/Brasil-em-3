@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-24_18h",
+  "slot": "18h",
+  "ordem": "3 DE 3",
+  "editoria": "FUTEBOL",
+  "data": "24/12",
+  "destaques": [
+    "Richarlison",
+    "Pombo",
+    "Turquia",
+    "Trabzonspor",
+    "Tottenham",
+    "trinta e dois",
+    "Salah",
+    "Vasco",
+    "Seleção",
+    "São Januário"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Richarlison tá fora do Tottenham. O Pombo vai jogar na Turquia.",
+      "titulo": "Richarlison|vai jogar|na *Turquia*"
+    },
+    {
+      "tipo": "print",
+      "fala": "O Trabzonspor anunciou hoje de manhã, véspera de Natal. Ele chega no clube turco no dia primeiro de janeiro.",
+      "imagem": "print_lance_corte.png",
+      "veiculo": "Lance! *•* 24/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Foram quatro anos e meio em Londres: trinta e dois gols em cento e trinta e quatro jogos. Menos de um gol a cada quatro partidas.",
+      "numero": "*32* gols",
+      "rotulo": "em 134 jogos|pelo Tottenham"
+    },
+    {
+      "tipo": "print",
+      "fala": "E olha o parceiro de ataque que ele vai ter por lá: o egípcio Mohamed Salah.",
+      "imagem": "print_jovempan_corte.png",
+      "veiculo": "Estadão via Jovem Pan *•* 24/12"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "Detalhe: essa saída vinha sendo cozinhada desde agosto. Na época, ele mandou um recado bem direto nas redes.",
+      "citacao": "Só não queiram decidir por mim.",
+      "autor": "Richarlison",
+      "cargo": "atacante, nos stories do Instagram",
+      "fonte": "via O Liberal · 31/08"
+    },
+    {
+      "tipo": "print",
+      "fala": "Aí que tá: o Vasco também queria o Richarlison pra dois mil e vinte e sete. A conversa não andou... e o clube turco levou.",
+      "imagem": "print_futint_corte.png",
+      "veiculo": "Agência Estado via Futebol Interior *•* 24/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "E pra quem esqueceu: foi ele o camisa nove da Seleção na Copa de dois mil e vinte e dois. Aquele golaço contra a Sérvia, lembra?",
+      "numero": "camisa *9*",
+      "rotulo": "da Seleção|na Copa de 2022"
+    },
+    {
+      "tipo": "print",
+      "fala": "Lá na Inglaterra a notícia também rodou. A ESPN confirmou: o Tottenham fechou o acordo com os turcos.",
+      "imagem": "print_espn_corte.png",
+      "veiculo": "ESPN *•* 24/12"
+    },
+    {
+      "tipo": "final",
+      "fala": "E aí, foi a escolha certa trocar a Premier League pela Turquia? Manda pro vascaíno que sonhava com o Pombo em São Januário.",
+      "texto": "Foi a escolha|*certa*?"
+    }
+  ],
+  "capa": {
+    "titulo": "Richarlison|vai pra|*Turquia*",
+    "chamada": "Agora vai jogar com Salah ➜",
+    "imagem": "print_lance_corte.png"
+  }
+}

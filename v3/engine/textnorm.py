@@ -19,6 +19,7 @@ PRON = {
     r"\bdeepfakes?\b": "dípfeiqui", r"\bDeepfakes?\b": "Dípfeiqui", r"\bINPC\b": "í ene pê cê",
     r"\bECA\b": "éca", r"\bJair\b": "Jaír",
     r"\bSundowns\b": "Sândauns", r"\bMamelodi\b": "Mamelódi", r"\bWilliams\b": "Uíliams", r"\bEnrique\b": "Enríque", r"\bFerran\b": "Ferrán",
+    r"\bESPN\b": "ê ésse pê ene", r"\bTrabzonspor\b": "Trábizonspor", r"\bTottenham\b": "Tótenam", r"\bMohamed Salah\b": "Morramêd Salá", r"\bSalah\b": "Salá", r"\bPremier League\b": "Prêmier Lig",
     r"\bInter Miami\b": "Ínter Maiâmi", r"\bMessi\b": "Méssi", r"\bRiver Plate\b": "Ríver Plêiti",
 }
 
