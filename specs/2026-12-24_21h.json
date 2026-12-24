@@ -1,0 +1,269 @@
+{
+ "id": "2026-12-24_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Lance! · Estadão · Agência Brasil · CNN Brasil · IBGE · Febraban",
+ "keywords": [
+  "Richarlison",
+  "Turquia",
+  "trinta e dois",
+  "Salá",
+  "Vasco",
+  "indulto",
+  "oito anos",
+  "oito de janeiro",
+  "juiz",
+  "cinco por cento",
+  "tomate",
+  "cebola",
+  "batata",
+  "Natal",
+  "Pix",
+  "segunda",
+  "sem multa"
+ ],
+ "caption_fix": {
+  "Richarlyson": "Richarlison",
+  "Ricarlison": "Richarlison",
+  "Tótenam": "Tottenham",
+  "Totenham": "Tottenham",
+  "Trábizonspor": "Trabzonspor",
+  "Trabizonspor": "Trabzonspor",
+  "Salá": "Salah",
+  "Richardison": "Richarlison",
+  "seia": "ceia",
+  "naceia": "na ceia",
+  "PIX": "Pix"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Richarlison troca o Tottenham pela Turquia.",
+   "voice2": "Segundo: saiu o indulto de Natal. E o terceiro: a ceia ficou mais cara.",
+   "params": {
+    "items": [
+     {
+      "title": "Richarlison de time novo",
+      "big": "TRABZONSPOR",
+      "line": "Sai do Tottenham em 1º/01",
+      "color": "white",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Indulto de Natal",
+      "big": "DECRETO",
+      "line": "Assinado por Lula, no DOU",
+      "color": "blue",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Prévia da inflação",
+      "big": "+0,67%",
+      "line": "Em dezembro, puxada pela comida",
+      "color": "yellow",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Olha... trinta e dois gols em cento e trinta e quatro jogos pelo Tottenham. Agora, vai jogar do lado do Salah.",
+   "params": {
+    "title": "PELO TOTTENHAM",
+    "big_text": "32 GOLS",
+    "sub_text": "EM 134 JOGOS · AGORA, AO LADO DE SALAH",
+    "sub_cue": "Agora",
+    "color": "white",
+    "icon": "chart_up",
+    "icon_color": "white",
+    "cue": "Olha"
+   }
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Aí que tá: o Vasco queria ele pra dois mil e vinte e sete... e a conversa não avançou.",
+   "params": {
+    "header": "QUEM QUERIA RICHARLISON",
+    "vs_text": "×",
+    "left": {
+     "label": "VASCO",
+     "lines": [
+      "Queria pra 2027",
+      "Não avançou"
+     ],
+     "color": "white",
+     "icon": "people",
+     "cue": "Vasco"
+    },
+    "right": {
+     "label": "TRABZONSPOR",
+     "lines": [
+      "Anunciou hoje,",
+      "chega dia 1º"
+     ],
+     "color": "red",
+     "icon": "check",
+     "cue": "conversa"
+    }
+   }
+  },
+  {
+   "type": "split",
+   "legenda": false,
+   "voice": "Agora, o indulto: pode valer pra quem pegou até oito anos, por crime sem violência.",
+   "voice2": "Fica de fora o oito de janeiro, a trama golpista... e chefe de facção.",
+   "params": {
+    "header": "INDULTO DE NATAL 2026",
+    "left": {
+     "label": "PODE ENTRAR",
+     "lines": [
+      "Pena até 8 anos",
+      "Sem violência"
+     ],
+     "cue": "oito"
+    },
+    "right": {
+     "label": "FICA DE FORA",
+     "lines": [
+      "8 de janeiro",
+      "Trama golpista",
+      "Chefe de facção"
+     ],
+     "cue": "Fica"
+    }
+   }
+  },
+  {
+   "type": "icons",
+   "legenda": false,
+   "voice": "Detalhe: não é automático, tá? Quem decide é o juiz da execução... caso a caso.",
+   "params": {
+    "card_text": "NÃO É AUTOMÁTICO",
+    "items": [
+     {
+      "icon": "building",
+      "label": "Juiz da execução",
+      "color": "yellow",
+      "cue": "juiz"
+     },
+     {
+      "icon": "check",
+      "label": "Caso a caso",
+      "color": "yellow",
+      "cue": "caso"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "No bolso: a prévia da inflação tá em cinco por cento em doze meses. Cem reais viraram uns cento e cinco.",
+   "params": {
+    "title": "INFLAÇÃO EM 12 MESES",
+    "big_text": "5,08%",
+    "sub_text": "TETO DA META: 4,5% · R$ 100 → R$ 105",
+    "sub_cue": "Cem",
+    "color": "yellow",
+    "icon": "chart_up",
+    "icon_color": "white",
+    "cue": "bolso"
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Na ceia, num mês só: tomate subiu dezesseis e meio por cento, cebola quase dezesseis, batata quase doze.",
+   "params": {
+    "title": "NA CEIA, EM 1 MÊS",
+    "cards": [
+     {
+      "big": "+16,5%",
+      "small": "TOMATE",
+      "color": "red",
+      "cue": "tomate"
+     },
+     {
+      "big": "+15,8%",
+      "small": "CEBOLA",
+      "color": "red",
+      "cue": "cebola"
+     },
+     {
+      "big": "+11,8%",
+      "small": "BATATA",
+      "color": "red",
+      "cue": "batata"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? É Natal: agência de banco fechada. O Pix funciona normal.",
+   "voice2": "E conta que vence dia vinte e cinco... dá pra pagar na segunda, sem multa.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "BANCO FECHADO",
+    "sub_text": "SEXTA, 25/12 · PIX FUNCIONA",
+    "sub_cue": "Pix",
+    "color": "red",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã",
+    "text2": [
+     "Conta do dia 25:",
+     "paga *segunda*, sem multa"
+    ]
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem tem conta pra pagar no Natal.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Richarlison na Turquia",
+      "color": "white"
+     },
+     {
+      "label": "Indulto de Natal",
+      "color": "blue"
+     },
+     {
+      "label": "Ceia mais cara",
+      "color": "yellow"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Feliz Natal, e amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Feliz Natal, e amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: Richarlison, indulto e ceia",
+  "tiktok": "Os 3 assuntos de 24/12: Richarlison deixa o Tottenham (32 gols em 134 jogos) e vai para o Trabzonspor, da Turquia, onde joga ao lado de Salah a partir de 1º/01 — o Vasco queria o jogador para 2027 e a conversa não avançou (Lance!, Estadão, ESPN); Lula assinou o indulto de Natal: pode valer para penas de até 8 anos por crime sem violência, com 8 de janeiro, trama golpista, facção e hediondos de fora, e não é automático — o juiz analisa caso a caso (Agência Brasil, CNN Brasil); e a prévia da inflação de dezembro (IPCA-15) foi de 0,67%, com 5,08% em 12 meses, acima do teto da meta; tomate +16,5%, cebola +15,8%, batata +11,8% no mês (IBGE). Amanhã (25/12): agências bancárias fechadas, Pix funciona e contas de consumo que vencem no Natal podem ser pagas no dia útil seguinte sem acréscimo (Febraban, via Agência Brasil). #brasilem3 #noticias #resumododia #richarlison #indulto #natal"
+ }
+}
