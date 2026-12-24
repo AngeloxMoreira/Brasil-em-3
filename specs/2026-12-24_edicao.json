@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-24_edicao",
+  "periodo": "qui · 24/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "Na véspera de Natal: quem fica de fora do indulto, a ceia mais cara e o novo time do Richarlison.",
+  "outro": "Se inscreve, tá? Todo dia às nove e meia tem a edição completa. Feliz Natal.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-24_06h_instagram_tiktok.mp4",
+      "titulo": "Indulto de Natal 2026: quem pode ser beneficiado e quem fica de fora",
+      "area": "política",
+      "dado": "INDULTO",
+      "cor": "blue"
+    },
+    {
+      "video": "videos/2026-12-24_11h_instagram_tiktok.mp4",
+      "titulo": "Prévia da inflação: tomate 16% mais caro na semana da ceia",
+      "area": "bolso",
+      "dado": "+0,67%",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-24_13h_instagram_tiktok.mp4",
+      "titulo": "Força Delta em Cuba? Verdade ou mentira #20",
+      "area": "checagem",
+      "dado": "FALSO",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-24_18h_instagram_tiktok.mp4",
+      "titulo": "Richarlison deixa o Tottenham e vai para o Trabzonspor",
+      "area": "futebol",
+      "dado": "TRABZONSPOR",
+      "cor": "white"
+    }
+  ]
+}
