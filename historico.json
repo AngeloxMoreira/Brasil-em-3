@@ -2066,5 +2066,45 @@
    "instagram_tiktok": "484680510",
    "youtube": "484680560"
   }
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok+instagram(carrossel)",
+  "area": "resumo",
+  "duracao": 76.7,
+  "assunto": "O dia em 3: Richarlison deixa o Tottenham e vai para o Trabzonspor (32 gols em 134 jogos; ao lado de Salah; chega 01/01; o Vasco queria para 2027 e a conversa não avançou) — futebol primeiro; indulto de Natal 2026 (pena até 8 anos, crime sem violência; 8 de janeiro, trama golpista e chefe de facção de fora; não é automático, juiz da execução caso a caso); prévia da inflação/IPCA-15 de dezembro (5,08% em 12 meses, acima do teto de 4,5%; R$ 100 → ~R$ 105; tomate +16,5%, cebola +15,8%, batata +11,8% no mês); amanhã: Natal, agência bancária fechada, Pix funciona, conta de consumo que vence em 25/12 pode ser paga no dia útil seguinte sem acréscimo (Febraban via Agência Brasil/O Povo 22/12 e Seu Dinheiro 15/12); poll com 3 opções; fim: 'manda pra quem tem conta pra pagar no Natal'",
+  "spec": "specs/2026-12-24_21h.json",
+  "carrossel": "specs/2026-12-24_carrossel.json",
+  "video": "videos/2026-12-24_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 484939003,
+   "instagram_carrossel": 484939024
+  },
+  "metricool_uuid": {
+   "tiktok": "-1309858484162641467",
+   "instagram_carrossel": "-552422511934486571"
+  },
+  "agendado": "2026-12-24T21:00:00-03:00",
+  "obs": "1ª versão 86,5 s (acima de 80): enxugadas as falas do big_fact do Richarlison, a 2ª do split (hediondo saiu; a voz dizia 'de ondo'), o big_fact da inflação (teto foi para o sub_text), a 2ª do 'amanhã' e o poll ('vencendo' saía 'vincendo'); 76,7 s. Textos do split e do versus encostavam no círculo do X: linhas encurtadas. Pronúncias Trabzonspor/Tottenham/Salah copiadas do motor v3 para o engine/textnorm.py. A 1ª regeração foi morta por falta de memória ao rodar voice.py e semana.py juntos: rodar um de cada vez. HF_HUB_OFFLINE=1 evita o 429 do Hugging Face. Avisos de cena longa como nos dia_em_3 anteriores. Carrossel: fonte do slide 3 encurtada (encostava no arco verde)."
+ },
+ {
+  "data": "2026-12-24",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 215.9,
+  "assunto": "Edição do dia 24/12: indulto de Natal 2026 (06h), prévia da inflação e ceia (11h), verdade ou mentira #20 Força Delta em Cuba é falso (13h), Richarlison no Trabzonspor (18h, v3); intro: 'Na véspera de Natal: quem fica de fora do indulto, a ceia mais cara e o novo time do Richarlison.'; outro: 'Se inscreve, tá? Todo dia às nove e meia tem a edição completa. Feliz Natal.'",
+  "spec": "specs/2026-12-24_edicao.json",
+  "video": "videos/semana/2026-12-24_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 484939043
+  },
+  "metricool_uuid": {
+   "youtube": "-5516849996971553931"
+  },
+  "agendado": "2026-12-24T21:30:00-03:00"
  }
 ]
