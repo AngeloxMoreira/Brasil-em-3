@@ -2158,5 +2158,29 @@
   "assunto": "Verdade ou mentira #21: é falso o áudio de suposta 'bióloga' dizendo que a Ômicron está em todo o litoral e não tem vacina — áudio de 2021 voltou a circular nas redes (Boatos.org, 24/12; já checado por Lupa 10/11/2023 e Aos Fatos 08/12/2021); quote de Paola Cristina Resende (virologista, Fiocruz, IOC 23/12): '…temos as vacinas, que são disponibilizadas pelo SUS e reduzem muito a chance de agravamento…'; o real: linhagem PJ.2.1 em 66% das amostras (273 de 411, 15/11 a 12/12), nas 5 regiões, sem evidência de mais gravidade (Fiocruz); casos em alta em 23 UFs e ~95% dos idosos e gestantes com a vacina atrasada (Ministério da Saúde via Agência Brasil, 24/12); foto Tânia Rêgo/Agência Brasil; dica: desconfiar de áudio sem nome e sem instituição, buscar antes de repassar.",
   "metricool_id": 485639459,
   "video": "videos/2026-12-25_13h_instagram_tiktok.mp4"
+ },
+ {
+  "data": "2026-12-25",
+  "horario": "18h",
+  "assunto_n": 3,
+  "formato": "reel60",
+  "modelo": "v3",
+  "area": "clima",
+  "duracao": 60.1,
+  "ranking": 1,
+  "nota": 20,
+  "assunto": "Onda de calor no Natal: Inmet mantém alerta vermelho (grande perigo) em área com ~106 milhões de pessoas (NC News e Metrópoles), até 5 °C acima da média, válido pelo menos até segunda (28) e pode ser prorrogado; 820 cidades em MG (O Tempo, NC News); Rio no nível 5 de calor (foto Fernando Frazão/Agência Brasil, 24/12); Cuiabá e Teresina 39 °C (Agência Brasil, Olhar Digital); quote de Larissa Campos, meteorologista do Inmet, à Rádio Nacional: 'Pode ser que nós tenhamos, em algumas localidades, o Natal mais quente da história.'; prints NC News, CNN Brasil via Itatiaia, O Tempo (25/12); pergunta 'na sua cidade tá quanto?'; fim: 'manda pro grupo da família, principalmente pra quem cuida de idoso'",
+  "spec": "v3/producao/2026-12-25/18h/roteiro.json",
+  "video": "videos/2026-12-25_18h_instagram_tiktok.mp4",
+  "obs": "Sem pauta do dia (07h do v3 não rodou): pauta curta em v3/pautas/2026-12-25.md. No Natal não houve fato fechado forte de futebol nas últimas 24 h (Danilo: propostas sem acerto, ~32 h; Coutinho: renovação sem anúncio, 23/12; Flamengo mais valioso: estudo de 02/12), então entrou o assunto do momento. Fora por divergência: número de estados (15 + DF x 16 + DF), máxima do Rio (40 x 41 °C), 5 x 7 °C (Climatempo), recorde de SP (36,9 x 36,2 °C). Print da Radioagência não mostrava a manchete e trazia o número de estados em disputa: não usado. Foto recortada para tirar a pessoa de costas em primeiro plano. Modelos da voz não estavam em cache (HF_HUB_OFFLINE=1 falhou; rodou online). Aviso: cena 2 (print) com 9,0 s. Duração 60,1 s (abaixo de 61 s do programa do TikTok).",
+  "posts": {
+   "instagram_tiktok": "485908786",
+   "youtube": "485908812"
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "440247799737565732",
+   "youtube": "3481647129740397708"
+  },
+  "agendado": "2026-12-25T18:00:00-03:00"
  }
 ]
