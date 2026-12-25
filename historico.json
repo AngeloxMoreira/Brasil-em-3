@@ -2126,5 +2126,26 @@
   },
   "spec": "specs/2026-12-25_06h.json",
   "video": "videos/2026-12-25_06h_instagram_tiktok.mp4"
+ },
+ {
+  "data": "2026-12-25",
+  "horario": "11h",
+  "assunto_n": 2,
+  "formato": "numero",
+  "area": "bolso/benefício",
+  "duracao": 39.2,
+  "assunto": "Bolsa Família 2027: calendário novo divulgado pelo MDS em 24/12 — janeiro começa em 18/01 (final 1), 19/01 (final 2), 20/01 (final 3), 21/01 (finais 4 a 0); fevereiro 15 a 18/02; a partir de março, pagamentos em 4 dias úteis (hoje 10), da terceira semana do mês (março 16 a 19/03); parcela de dezembro saiu em 10/12, então 39 a 42 dias até a de janeiro (conta do canal); quiz do intervalo; manchetes Agência Brasil, Metrópoles, Gazeta Brasil (24/12) + headline da Agência Gov/MDS com url; fim: 'manda pra quem recebe o benefício e ainda não viu a data'",
+  "spec": "specs/2026-12-25_11h.json",
+  "video": "videos/2026-12-25_11h_instagram_tiktok.mp4",
+  "metricool": {
+   "instagram_tiktok": 485469959,
+   "youtube": 485469973
+  },
+  "metricool_uuid": {
+   "instagram_tiktok": "-1269991687595406512",
+   "youtube": "2124006009102289883"
+  },
+  "agendado": "2026-12-25T11:00:00-03:00",
+  "obs": "Natal (feriado), mas a grade rodou como o 06h de hoje. Rodízio: 11h anterior foi entenda, então numero (hook_number → repercussao → cards → headline com url → quiz → big_fact com text2). Fora por divergência: número e data da portaria (Metrópoles: nº 1.243 de 22/12; Agência Brasil: anunciada em 23/12, edição extra); valor do benefício em 2027 (R$ 691 só em sites menores, reajuste não confirmado). Nenhuma fonte trouxe fala literal entre aspas de ministro ou beneficiário; o objetivo do MDS ficou só na descrição do YouTube (texto do comunicado via Agência Gov) e não houve cena quote. Sem cena photo (não fazia falta). Voz: 'Quantos dias' saía 'pontos dias' e 'Bolsa Família' na última fala saía 'bolso da família': falas trocadas ('são quantos dias?', 'recebe o benefício'). Agência Brasil lida por curl (WebFetch com limite de visitas). Avisos de cena longa: cards 6,5 s, quiz 8,9 s, big_fact 7,9 s com voice2 (animados)."
  }
 ]
