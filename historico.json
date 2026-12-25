@@ -2147,5 +2147,16 @@
   },
   "agendado": "2026-12-25T11:00:00-03:00",
   "obs": "Natal (feriado), mas a grade rodou como o 06h de hoje. Rodízio: 11h anterior foi entenda, então numero (hook_number → repercussao → cards → headline com url → quiz → big_fact com text2). Fora por divergência: número e data da portaria (Metrópoles: nº 1.243 de 22/12; Agência Brasil: anunciada em 23/12, edição extra); valor do benefício em 2027 (R$ 691 só em sites menores, reajuste não confirmado). Nenhuma fonte trouxe fala literal entre aspas de ministro ou beneficiário; o objetivo do MDS ficou só na descrição do YouTube (texto do comunicado via Agência Gov) e não houve cena quote. Sem cena photo (não fazia falta). Voz: 'Quantos dias' saía 'pontos dias' e 'Bolsa Família' na última fala saía 'bolso da família': falas trocadas ('são quantos dias?', 'recebe o benefício'). Agência Brasil lida por curl (WebFetch com limite de visitas). Avisos de cena longa: cards 6,5 s, quiz 8,9 s, big_fact 7,9 s com voice2 (animados)."
+ },
+ {
+  "data": "2026-12-25",
+  "horario": "13h",
+  "formato": "verdade",
+  "area": "saúde/checagem",
+  "duracao": 73.7,
+  "redes": "tiktok",
+  "assunto": "Verdade ou mentira #21: é falso o áudio de suposta 'bióloga' dizendo que a Ômicron está em todo o litoral e não tem vacina — áudio de 2021 voltou a circular nas redes (Boatos.org, 24/12; já checado por Lupa 10/11/2023 e Aos Fatos 08/12/2021); quote de Paola Cristina Resende (virologista, Fiocruz, IOC 23/12): '…temos as vacinas, que são disponibilizadas pelo SUS e reduzem muito a chance de agravamento…'; o real: linhagem PJ.2.1 em 66% das amostras (273 de 411, 15/11 a 12/12), nas 5 regiões, sem evidência de mais gravidade (Fiocruz); casos em alta em 23 UFs e ~95% dos idosos e gestantes com a vacina atrasada (Ministério da Saúde via Agência Brasil, 24/12); foto Tânia Rêgo/Agência Brasil; dica: desconfiar de áudio sem nome e sem instituição, buscar antes de repassar.",
+  "metricool_id": 485639459,
+  "video": "videos/2026-12-25_13h_instagram_tiktok.mp4"
  }
 ]
