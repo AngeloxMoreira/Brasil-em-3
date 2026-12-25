@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-25_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (24/12) · Fiocruz (23/12) · Agência Brasil (24/12)",
+ "keywords": [
+  "Mentira",
+  "Ômicron",
+  "litoral",
+  "vacina",
+  "2021",
+  "95%",
+  "PJ.2.1",
+  "66%",
+  "SUS",
+  "desconfia"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Boatos ponto org": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "pê jota ponto dois ponto um": "PJ.2.1",
+  "Pê jota ponto dois ponto um": "PJ.2.1",
+  "Omicron": "Ômicron",
+  "omicron": "Ômicron",
+  "Ômicrom": "Ômicron",
+  "covid": "Covid",
+  "Avelho": "é velho",
+  "buates": "Boatos",
+  "Buates": "Boatos",
+  "natural": "litoral"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Uma variante da Covid se espalhou pelo litoral... e não tem vacina?",
+   "params": {
+    "lines": [
+     "*Ômicron* no litoral",
+     "e *sem vacina*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse áudio de uma suposta bióloga voltou a rodar nas redes. Verdade ou mentira?",
+   "voice2": "Mentira. Esse áudio é de 2021.",
+   "params": {
+    "claim": "Áudio de \"bióloga\": Ômicron já está em todo o litoral e não tem vacina",
+    "who": "áudio que viralizou nas redes",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O Boatos ponto org fez a checagem de novo na véspera de Natal. A Lupa já tinha derrubado em 2023... e o Aos Fatos, em 2021.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "24/12/2026",
+      "text": "Áudio atribuído à bióloga … volta a circular com informações falsas…",
+      "cue": "checou"
+     },
+     {
+      "source": "Lupa",
+      "domain": "agencialupa.org",
+      "date": "10/11/2023",
+      "text": "Áudio de 'bióloga' mente ao alegar que variante ômicron não tem vacina",
+      "cue": "Lupa"
+     },
+     {
+      "source": "Aos Fatos",
+      "domain": "aosfatos.org",
+      "date": "08/12/2021",
+      "text": "Áudio traz alegações falsas sobre riscos e transmissão no Brasil da variante ômicron",
+      "cue": "Fatos"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Detalhe: vacina existe, sim. A pesquisadora da Fiocruz lembra: tá no SUS e reduz muito o risco de caso grave.",
+   "params": {
+    "name": "Paola Cristina Resende",
+    "role": "virologista · Fiocruz",
+    "initials": "PR",
+    "color": "yellow",
+    "quote": "…temos as vacinas, que são disponibilizadas pelo SUS e reduzem muito a chance de agravamento…",
+    "source": "via Instituto Oswaldo Cruz · 23/12/2026"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Aí que tá: uns 95% dos idosos e gestantes estão com a vacina atrasada, diz o Ministério da Saúde.",
+   "params": {
+    "src": "assets/fotos/covid_vacina_uerj.jpg",
+    "credit": "Tânia Rêgo/Agência Brasil",
+    "text": "95% dos idosos e gestantes: vacina atrasada",
+    "cue": "95%"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "E o que é real? Uma linhagem nova, a pê jota ponto dois ponto um. Ela apareceu em 66% das amostras da Fiocruz.",
+   "params": {
+    "title": "O que é real",
+    "big_text": "PJ.2.1",
+    "sub_text": "66% DAS AMOSTRAS · FIOCRUZ",
+    "color": "yellow",
+    "icon": "chart_up",
+    "icon_color": "yellow",
+    "cue": "linhagem",
+    "sub_cue": "66%"
+   },
+   "legenda": false
+  },
+  {
+   "type": "headline",
+   "voice": "Já chegou às cinco regiões, e os casos sobem em quase todo o país. Mas não há evidência de doença mais grave.",
+   "params": {
+    "source": "Fiocruz",
+    "text": "Nova linhagem do coronavírus se espalha para todas as regiões do Brasil",
+    "url": "ioc.fiocruz.br/noticias/nova-linhagem-do-coronavirus-se-espalha-para-todas-regioes-do-brasil",
+    "date": "21/12/2026",
+    "mark": "todas as regiões",
+    "cue": "regiões"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desconfia de áudio sem nome, sem instituição e com tom de pânico. Busca antes de repassar.",
+   "voice2": "Esse áudio caiu no grupo da família? Manda esse vídeo lá, tá?",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "DESCONFIA",
+    "sub_text": "ÁUDIO SEM NOME E SEM FONTE",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "desconfia",
+    "sub_cue": "Busca",
+    "text2": [
+     "Caiu no",
+     "grupo da família?",
+     "*Manda esse vídeo*",
+     "*lá*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Ômicron no litoral sem vacina? Verdade ou mentira #21",
+  "tiktok": "Ômicron no litoral e sem vacina? É mentira: o áudio da suposta bióloga que voltou a circular é de 2021 e já foi desmentido pelo Boatos.org (24/12), Lupa e Aos Fatos. O real: a linhagem PJ.2.1 está em 66% das amostras da Fiocruz, sem evidência de casos mais graves, e 95% dos idosos e gestantes estão com a vacina atrasada (Ministério da Saúde). Fonte: Boatos.org, Fiocruz, Agência Brasil. #covid #verdadeoumentira #fakenews #vacina #brasilem3"
+ }
+}
