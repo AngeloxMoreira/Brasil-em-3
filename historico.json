@@ -2115,10 +2115,16 @@
   "area": "política",
   "duracao": 36.6,
   "assunto": "Pronunciamento de Natal de Lula (24/12, rádio e TV): 'o custo de vida ainda está alto'; citou IR zero até R$ 5 mil e fim das bets e da 6x1; promessas para 2027: cesta básica sem imposto e tarifa zero no fim de semana. Outro lado: Datafolha 16-17/12, 38% ruim/péssimo x 36% ótimo/bom (empate técnico; 39% acham o Brasil pior que em 2022). Manchetes: CNN Brasil, Band, Agência Brasil. Foto Agência Brasil (feira, sem pessoas).",
-  "metricool_ids": {
+  "agendado": "2026-12-25T06:00:00-03:00",
+  "metricool": {
    "instagram_tiktok": 485238474,
    "youtube": 485238487
   },
-  "titulo": "Lula admite custo de vida alto no pronunciamento de Natal"
+  "metricool_uuid": {
+   "instagram_tiktok": "-4960351483857976751",
+   "youtube": "7049167277362662689"
+  },
+  "spec": "specs/2026-12-25_06h.json",
+  "video": "videos/2026-12-25_06h_instagram_tiktok.mp4"
  }
 ]
