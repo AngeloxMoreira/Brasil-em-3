@@ -2182,5 +2182,45 @@
    "youtube": "3481647129740397708"
   },
   "agendado": "2026-12-25T18:00:00-03:00"
+ },
+ {
+  "data": "2026-12-25",
+  "horario": "21h",
+  "formato": "dia_em_3",
+  "redes": "tiktok + instagram (carrossel)",
+  "area": "resumo",
+  "duracao": 77.9,
+  "assunto": "O dia em 3 de 25/12 (ordem: mais forte primeiro): onda de calor no Natal (alerta vermelho do Inmet, ~106 milhões, até 5 °C acima da média, cuidados: água, sol do meio-dia, idosos); Bolsa Família 2027 (janeiro de 18 a 21/01 por final do NIS, ~40 dias desde 10/12); pronunciamento de Natal de Lula (quote 'Sei que o custo de vida ainda está alto…'; promessas 2027 × Datafolha 38% ruim/péssimo, 36% ótimo/bom, empate técnico); 'O que vem amanhã': sábado (26) segue quente, alerta do Inmet vale pelo menos até segunda (28) (CNN Brasil 23/12; Inmet); poll 'Qual desses te afetou mais?'; fim: 'manda pra quem vai passar o fim de semana no calorão'. Carrossel: calor (106 MI), Bolsa Família (18/01), Lula (2027).",
+  "spec": "specs/2026-12-25_21h.json",
+  "spec_carrossel": "specs/2026-12-25_carrossel.json",
+  "video": "videos/2026-12-25_21h_instagram_tiktok.mp4",
+  "metricool": {
+   "tiktok": 486143817,
+   "instagram_carrossel": 486143829
+  },
+  "metricool_uuid": {
+   "tiktok": "-7022050675621346895",
+   "instagram_carrossel": "-2281361844937407338"
+  },
+  "agendado": "2026-12-25T21:00:00-03:00",
+  "obs": "Sem futebol forte no dia (teste encerrado em 20/12). 1ª versão 96,0 s (acima de 80): saíram a cena big_fact do 106 milhões (já estava no recap3), a 2ª fala do Bolsa Família (março em 4 dias; ficou no carrossel) e a 2ª do 'amanhã' (RS esfria; ficou na legenda); 77,9 s reaproveitando a voz em cache (arquivos renomeados porque as chaves seguem o índice da cena). 'Natal mais quente' trocado por 'Natal de calorão' (o Inmet disse 'pode ser'). Versus só mostra 3 linhas e linhas longas encostam no ×: 'Cesta isenta' e '38% ruim ou / péssimo'. voice.py foi morto por falta de memória uma vez (rodando sozinho) e semana.py foi morto quando rodou junto com render.py: rodar um de cada vez. Fonte dos slides 2 e 4 do carrossel encurtada (encostava no arco verde). Avisos de cena longa como nos dia_em_3 anteriores."
+ },
+ {
+  "data": "2026-12-25",
+  "horario": "21h30",
+  "formato": "edicao",
+  "redes": "youtube",
+  "area": "compilação",
+  "duracao": 211.2,
+  "assunto": "Edição do dia 25/12: pronunciamento de Natal de Lula (06h), Bolsa Família 2027 (11h), verdade ou mentira #21 áudio da Ômicron é falso (13h), onda de calor no Natal (18h, v3); intro: 'No Natal de calorão: o alerta vermelho, a data do Bolsa Família e o recado do Lula na TV.'; outro: 'Se inscreve, tá? Todo dia às nove e meia tem o resumo completo do Brasil. Amanhã tem mais.'",
+  "spec": "specs/2026-12-25_edicao.json",
+  "video": "videos/semana/2026-12-25_edicao_youtube.mp4",
+  "metricool": {
+   "youtube": 486148362
+  },
+  "metricool_uuid": {
+   "youtube": "4103092810445636725"
+  },
+  "agendado": "2026-12-25T21:30:00-03:00"
  }
 ]
