@@ -1,0 +1,184 @@
+{
+ "id": "2026-12-25_06h",
+ "formato": "entenda",
+ "assunto": 1,
+ "fonte": "CNN Brasil · Band · Agência Brasil (24/12) · Datafolha (16 e 17/12)",
+ "keywords": [
+  "Lula",
+  "custo",
+  "vida",
+  "alto",
+  "Natal",
+  "manchete",
+  "imposto",
+  "bets",
+  "cesta",
+  "sem",
+  "ônibus",
+  "grátis",
+  "Datafolha",
+  "ruim",
+  "péssimo",
+  "ótimo",
+  "bom",
+  "pior",
+  "sábado"
+ ],
+ "caption_fix": {
+  "Bets": "bets",
+  "bet": "bets",
+  "Datafolia": "Datafolha",
+  "DataFolha": "Datafolha",
+  "Cesta": "cesta",
+  "Data Fôlha": "Datafolha",
+  "Fôlha": "Folha",
+  "Nula": "Lula"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Ontem na TV, o presidente Lula admitiu: o custo de vida... ainda está alto.",
+   "params": {
+    "lines": [
+     "*Lula* na TV:",
+     "custo de vida",
+     "*ainda está alto*"
+    ],
+    "icon": "cart",
+    "icon_color": "yellow"
+   },
+   "legenda": false
+  },
+  {
+   "type": "repercussao",
+   "voice": "Era a mensagem de Natal... e virou manchete.",
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "CNN Brasil",
+      "domain": "cnnbrasil.com.br",
+      "date": "24/12",
+      "text": "Em pronunciamento, Lula admite custo de vida \"alto\" e comemora fim das bets…",
+      "cue": "Era"
+     },
+     {
+      "source": "Band",
+      "domain": "band.com.br",
+      "date": "24/12",
+      "text": "Lula admite custo de vida alto, exalta fim da 6x1 e proibição de bets",
+      "cue": "Natal"
+     },
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "24/12",
+      "text": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+      "cue": "manchete"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Ele citou o imposto de renda zero até cinco mil... e o fim das bets.",
+   "params": {
+    "name": "Lula",
+    "role": "presidente da República",
+    "initials": "L",
+    "color": "red",
+    "quote": "Sei que o custo de vida ainda está alto, mas já adotamos medidas importantes…",
+    "source": "pronunciamento de Natal · 24/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "photo",
+   "voice": "Pra 2027, promete imposto zero na cesta básica e ônibus grátis no fim de semana.",
+   "params": {
+    "src": "assets/fotos/elnino_precos.jpg",
+    "credit": "Fabio Rodrigues-Pozzebom/ Agência Brasil",
+    "text": "Promessa: cesta sem imposto",
+    "cue": "promete"
+   },
+   "legenda": false
+  },
+  {
+   "type": "bars",
+   "voice": "Do outro lado, o Datafolha: 38% ruim ou péssimo, 36% ótimo ou bom.",
+   "params": {
+    "header": "Datafolha · 16 e 17/12",
+    "items": [
+     {
+      "label": "Ruim/péssimo",
+      "value": 38,
+      "display": "38%",
+      "color": "red",
+      "cue": "ruim"
+     },
+     {
+      "label": "Regular",
+      "value": 25,
+      "display": "25%",
+      "color": "grey",
+      "cue": "ruim"
+     },
+     {
+      "label": "Ótimo/bom",
+      "value": 36,
+      "display": "36%",
+      "color": "green",
+      "cue": "ótimo"
+     }
+    ],
+    "max": 50,
+    "decimals": 0
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Empate técnico.",
+   "voice2": "Pega ônibus no sábado? Manda pra quem também pega.",
+   "params": {
+    "title": "Datafolha",
+    "big_text": "EMPATE TÉCNICO",
+    "sub_text": "MARGEM DE 2 PONTOS",
+    "color": "yellow",
+    "icon": "ballot",
+    "icon_color": "yellow",
+    "cue": "Empate",
+    "sub_cue": "técnico",
+    "text2": [
+     "Pega ônibus",
+     "no fim de semana?",
+     "*Manda pra quem*",
+     "*também pega*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Cesta básica sem imposto e ônibus grátis no fim de semana em 2027: as promessas do pronunciamento de Natal.\nNa TV, na quinta (24/12), Lula disse que \"o custo de vida ainda está alto\", citou o IR zero para quem ganha até R$ 5 mil e comemorou o fim das bets e da escala 6x1.\nDo outro lado, o Datafolha feito em 16 e 17/12: 38% avaliam o governo como ruim ou péssimo, 36% como ótimo ou bom e 25% como regular (empate técnico, margem de 2 pontos). Para 39%, o Brasil está pior do que em 2022; 36% dizem que está melhor.\nPega ônibus no fim de semana? Manda pra quem também pega.\nFonte: CNN Brasil, Band, Agência Brasil, Datafolha (via O Povo/Estadão Conteúdo)\n#brasilem3 #noticias #custodevida #cestabasica #tarifazero",
+  "instagram_first_comment": "Pra você, o custo de vida melhorou ou piorou em 2026?",
+  "tiktok_title": "Lula admite custo de vida alto: as promessas para 2027",
+  "tiktok": "Lula no pronunciamento de Natal (24/12): \"o custo de vida ainda está alto\". Citou o IR zero até R$ 5 mil e o fim das bets e da 6x1, e prometeu cesta básica sem imposto e tarifa zero no fim de semana em 2027. Datafolha (16 e 17/12): 38% ruim ou péssimo, 36% ótimo ou bom; 39% acham o Brasil pior que em 2022. Fonte: CNN Brasil, Band, Agência Brasil, Datafolha. #brasilem3 #noticias #lula #custodevida #cestabasica",
+  "youtube_title": "Lula admite custo de vida alto no pronunciamento de Natal #shorts",
+  "youtube_desc": "Lula admite custo de vida alto: no pronunciamento de Natal em rádio e TV, na noite de quinta-feira (24/12), o presidente fez um balanço do terceiro mandato.\n\nO que ele disse: \"Sei que o custo de vida ainda está alto, mas já adotamos medidas importantes para aliviar o orçamento das famílias\", citando o Imposto de Renda zero para quem ganha até R$ 5 mil, luz e gás sem custo para quem mais precisa e remédios de graça na Farmácia Popular. Comemorou o fim da escala 6x1 e a proibição das bets e citou mais de 10 milhões de vagas de trabalho em quatro anos.\n\nPromessas para 2027: fim do imposto sobre a cesta básica (\"os alimentos vão ficar mais baratos\", segundo ele) e tarifa zero nos fins de semana em todo o transporte público do país, incluindo o metrô.\n\nO outro lado: pesquisa Datafolha feita em 16 e 17/12 (2.002 entrevistas, margem de 2 pontos) mostra 38% de ruim ou péssimo, 36% de ótimo ou bom e 25% de regular para o governo, empate técnico. Para 39%, o Brasil está pior do que o país recebido no fim de 2022; 36% dizem que está melhor e 24% que está igual.\n\nFontes: CNN Brasil (24/12), Band (24/12), Agência Brasil (24/12), Agência Gov (íntegra do pronunciamento), Datafolha via O Povo e Band (23/12). Foto: Fabio Rodrigues-Pozzebom/Agência Brasil.\n\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #lula #custodevida #shorts",
+  "youtube_tags": [
+   "Lula",
+   "pronunciamento de Natal",
+   "custo de vida",
+   "cesta básica",
+   "tarifa zero",
+   "Datafolha",
+   "bets",
+   "escala 6x1",
+   "notícias",
+   "Brasil em 3"
+  ]
+ }
+}
