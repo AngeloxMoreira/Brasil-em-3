@@ -1,0 +1,238 @@
+{
+ "id": "2026-12-25_21h",
+ "formato": "dia_em_3",
+ "min_dur": 61,
+ "fonte": "Inmet · CNN Brasil · Metrópoles · MDS · Agência Brasil · Datafolha",
+ "keywords": [
+  "alerta vermelho",
+  "cento e seis milhões",
+  "cinco graus",
+  "idoso",
+  "Bolsa Família",
+  "dezoito",
+  "vinte e um",
+  "quarenta dias",
+  "quatro dias",
+  "custo de vida",
+  "cesta básica",
+  "ônibus",
+  "empate técnico",
+  "segunda",
+  "Rio Grande do Sul"
+ ],
+ "caption_fix": {
+  "Inmeti": "Inmet",
+  "Inmé": "Inmet",
+  "Datafolia": "Datafolha",
+  "DataFolha": "Datafolha",
+  "Nula": "Lula",
+  "bolso da família": "Bolsa Família"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "legenda": false,
+   "voice": "Os três assuntos que você precisa saber hoje.",
+   "params": {
+    "lines": [
+     "Os *3 assuntos*",
+     "que você precisa",
+     "saber *hoje*"
+    ]
+   }
+  },
+  {
+   "type": "recap3",
+   "voice": "Primeiro: o Natal de calorão, com alerta vermelho pra metade do país.",
+   "voice2": "Segundo: saiu o calendário do Bolsa Família de dois mil e vinte e sete. E o terceiro: o recado de Natal do Lula.",
+   "params": {
+    "items": [
+     {
+      "title": "Onda de calor no Natal",
+      "big": "106 MI",
+      "line": "Em alerta vermelho do Inmet",
+      "color": "red",
+      "cue": "Primeiro"
+     },
+     {
+      "title": "Bolsa Família 2027",
+      "big": "18/01",
+      "line": "Janeiro começa só no dia 18",
+      "color": "yellow",
+      "cue": "Segundo"
+     },
+     {
+      "title": "Pronunciamento de Natal",
+      "big": "CUSTO DE VIDA",
+      "line": "Lula admite que ainda está alto",
+      "color": "blue",
+      "cue": "terceiro"
+     }
+    ],
+    "pausa": 0.3
+   }
+  },
+  {
+   "type": "icons",
+   "legenda": false,
+   "voice": "Na prática: água por perto, nada de sol forte no meio do dia... e olho em quem é idoso, tá?",
+   "params": {
+    "card_text": "NO CALOR EXTREMO",
+    "items": [
+     {
+      "icon": "check",
+      "label": "Água por perto",
+      "color": "yellow",
+      "cue": "água"
+     },
+     {
+      "icon": "clock",
+      "label": "Sol do meio-dia, não",
+      "color": "yellow",
+      "cue": "sol"
+     },
+     {
+      "icon": "people",
+      "label": "Olho nos idosos",
+      "color": "yellow",
+      "cue": "idoso"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "legenda": false,
+   "voice": "Agora, o Bolsa Família de janeiro: final um no dia dezoito, final dois no dezenove, final três no vinte. Do quatro ao zero, dia vinte e um.",
+   "params": {
+    "title": "BOLSA FAMÍLIA · JANEIRO",
+    "cards": [
+     {
+      "big": "18/01",
+      "small": "FINAL 1",
+      "color": "yellow",
+      "cue": "dezoito"
+     },
+     {
+      "big": "19 e 20/01",
+      "small": "FINAIS 2 E 3",
+      "color": "yellow",
+      "cue": "dezenove"
+     },
+     {
+      "big": "21/01",
+      "small": "FINAIS 4 A 0",
+      "color": "yellow",
+      "cue": "zero"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "Aí que tá: o de dezembro caiu dia dez. Ou seja, quase quarenta dias até o próximo.",
+   "params": {
+    "title": "ATÉ O PRÓXIMO DEPÓSITO",
+    "big_text": "~40 DIAS",
+    "sub_text": "DE 10/12 ATÉ 18 A 21/01",
+    "sub_cue": "próximo",
+    "color": "yellow",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "dez"
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "E no pronunciamento de Natal, o Lula admitiu que o custo de vida ainda pesa.",
+   "params": {
+    "name": "Lula",
+    "role": "presidente da República",
+    "initials": "L",
+    "color": "blue",
+    "quote": "Sei que o custo de vida ainda está alto, mas já adotamos medidas importantes…",
+    "source": "pronunciamento de Natal · 24/12"
+   },
+   "fundo": "grafite"
+  },
+  {
+   "type": "versus",
+   "legenda": false,
+   "voice": "Pra dois mil e vinte e sete, prometeu cesta básica sem imposto... e ônibus grátis no fim de semana.",
+   "voice2": "Do outro lado, o Datafolha: trinta e oito por cento acham o governo ruim ou péssimo, trinta e seis, ótimo ou bom. Empate técnico.",
+   "params": {
+    "header": "O QUE FOI DITO × A PESQUISA",
+    "vs_text": "×",
+    "left": {
+     "label": "PROMESSAS",
+     "lines": [
+      "Cesta isenta",
+      "Ônibus grátis",
+      "no fim de semana"
+     ],
+     "color": "blue",
+     "icon": "cart",
+     "cue": "prometeu"
+    },
+    "right": {
+     "label": "DATAFOLHA",
+     "lines": [
+      "38% ruim ou",
+      "péssimo",
+      "36% ótimo/bom"
+     ],
+     "color": "white",
+     "icon": "ballot",
+     "cue": "Datafolha"
+    }
+   }
+  },
+  {
+   "type": "big_fact",
+   "legenda": false,
+   "voice": "E amanhã? O sábado segue quente, tá? O alerta do Inmet vale pelo menos até segunda.",
+   "params": {
+    "title": "O QUE VEM AMANHÃ",
+    "big_text": "CALOR SEGUE",
+    "sub_text": "SÁBADO, 26/12 · ALERTA ATÉ SEGUNDA (28)",
+    "sub_cue": "alerta",
+    "color": "red",
+    "icon": "clock",
+    "icon_color": "white",
+    "cue": "amanhã"
+   }
+  },
+  {
+   "type": "poll",
+   "legenda": false,
+   "voice": "Qual desses te afetou mais? Responde com o número... e manda pra quem vai passar o fim de semana no calorão.",
+   "params": {
+    "line1": "QUAL DESSES",
+    "line2": "TE AFETOU MAIS?",
+    "comment_cue": "número",
+    "comment_text": "RESPONDE COM O NÚMERO",
+    "options": [
+     {
+      "label": "Calor no Natal",
+      "color": "red"
+     },
+     {
+      "label": "Bolsa Família 2027",
+      "color": "yellow"
+     },
+     {
+      "label": "Custo de vida",
+      "color": "blue"
+     }
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "O dia em 3: calor, Bolsa Família e Lula",
+  "tiktok": "Os 3 assuntos de 25/12: o Inmet mantém alerta vermelho (grande perigo) de onda de calor numa área com cerca de 106 milhões de pessoas, com até 5 °C acima da média, válido pelo menos até segunda (28) (Inmet, CNN Brasil, Metrópoles); o MDS divulgou o calendário do Bolsa Família de 2027 — janeiro começa em 18/01 (final 1), 19/01 (final 2), 20/01 (final 3) e 21/01 (finais 4 a 0), e a partir de março tudo em 4 dias úteis (Agência Brasil, MDS); e no pronunciamento de Natal Lula disse que \"o custo de vida ainda está alto\" e prometeu cesta básica sem imposto e tarifa zero no fim de semana em 2027, enquanto o Datafolha de 16 e 17/12 mostra 38% ruim ou péssimo e 36% ótimo ou bom, empate técnico. Amanhã (26/12): calor segue no sábado e a temperatura cai no RS (Inmet). #brasilem3 #noticias #resumododia #ondadecalor #bolsafamilia #natal"
+ }
+}

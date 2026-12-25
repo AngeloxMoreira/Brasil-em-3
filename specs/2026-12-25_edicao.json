@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-25_edicao",
+  "periodo": "sex · 25/12/2026",
+  "marca": {
+    "sub": "Edição do dia",
+    "t1": "EDIÇÃO",
+    "t2": "DO DIA"
+  },
+  "intro": "No Natal de calorão: o alerta vermelho, a data do Bolsa Família e o recado do Lula na TV.",
+  "outro": "Se inscreve, tá? Todo dia às nove e meia tem o resumo completo do Brasil. Amanhã tem mais.",
+  "capitulos": [
+    {
+      "video": "videos/2026-12-25_06h_instagram_tiktok.mp4",
+      "titulo": "Lula admite custo de vida alto no pronunciamento de Natal",
+      "area": "política",
+      "dado": "2027",
+      "cor": "blue"
+    },
+    {
+      "video": "videos/2026-12-25_11h_instagram_tiktok.mp4",
+      "titulo": "Bolsa Família de janeiro começa dia 18: o calendário de 2027",
+      "area": "bolso",
+      "dado": "18/01",
+      "cor": "yellow"
+    },
+    {
+      "video": "videos/2026-12-25_13h_instagram_tiktok.mp4",
+      "titulo": "Áudio da Ômicron no litoral? Verdade ou mentira #21",
+      "area": "checagem",
+      "dado": "FALSO",
+      "cor": "red"
+    },
+    {
+      "video": "videos/2026-12-25_18h_instagram_tiktok.mp4",
+      "titulo": "Onda de calor: alerta vermelho para 106 milhões no Natal",
+      "area": "clima",
+      "dado": "106 MI",
+      "cor": "red"
+    }
+  ]
+}
