@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-25_11h",
+ "formato": "numero",
+ "assunto": 2,
+ "fonte": "MDS via Agência Gov · Agência Brasil · Metrópoles · Gazeta Brasil",
+ "keywords": [
+  "18",
+  "21",
+  "quatro",
+  "dez",
+  "quarenta",
+  "Bolsa Família"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_number",
+   "voice": "Bolsa Família de janeiro só começa a cair dia 18.",
+   "legenda": false,
+   "params": {
+    "top_text": "BOLSA FAMÍLIA DE JANEIRO",
+    "big_text": "18/01",
+    "bottom_text": "É QUANDO COMEÇA A CAIR",
+    "color": "yellow",
+    "icon": "clock",
+    "icon_color": "white"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "Saiu ontem o calendário de 2027, tá?",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "Agência Brasil",
+      "domain": "agenciabrasil.ebc.com.br",
+      "date": "24/12",
+      "text": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "cue": "Saiu"
+     },
+     {
+      "source": "Metrópoles",
+      "domain": "metropoles.com",
+      "date": "24/12",
+      "text": "Bolsa Família: governo divulga calendário de pagamentos em 2027. Veja datas",
+      "cue": "ontem"
+     },
+     {
+      "source": "Gazeta Brasil",
+      "domain": "gazetabrasil.com.br",
+      "date": "24/12",
+      "text": "Bolsa Família terá novo calendário de pagamentos em 2027; veja o que muda",
+      "cue": "calendário"
+     }
+    ]
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Final 1 no dia 18... o 2 no 19, o 3 no 20. Do 4 ao zero, dia 21.",
+   "legenda": false,
+   "params": {
+    "title": "JANEIRO · FINAL DO NIS",
+    "cards": [
+     {
+      "big": "18/01",
+      "small": "final 1",
+      "color": "green",
+      "cue": "Final"
+     },
+     {
+      "big": "19 E 20",
+      "small": "finais 2 e 3",
+      "color": "yellow",
+      "cue": "19"
+     },
+     {
+      "big": "21/01",
+      "small": "finais 4 a 0",
+      "color": "blue",
+      "cue": "Do"
+     }
+    ]
+   }
+  },
+  {
+   "type": "headline",
+   "voice": "A partir de março, tudo em quatro dias. Hoje são dez.",
+   "params": {
+    "source": "Agência Gov · MDS",
+    "text": "Bolsa Família terá calendário de pagamentos concentrado em quatro dias a partir de 2027. Confira",
+    "url": "agenciagov.ebc.com.br",
+    "date": "24/12/2026",
+    "mark": "concentrado em quatro dias",
+    "cue": "partir"
+   }
+  },
+  {
+   "type": "quiz",
+   "voice": "Detalhe: dezembro caiu dia 10. Até o próximo... são quantos dias?",
+   "voice2": "Quase quarenta.",
+   "legenda": false,
+   "params": {
+    "title": "DE 10/12 ATÉ A PARCELA DE JANEIRO",
+    "options": [
+     "UNS 20 DIAS",
+     "UNS 40 DIAS",
+     "UNS 60 DIAS"
+    ],
+    "correct": 1,
+    "reveal_stamp": "39 A 42 DIAS"
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Ou seja, o de dezembro tem que durar até lá.",
+   "voice2": "Manda pra quem recebe o benefício e ainda não viu a data.",
+   "legenda": false,
+   "params": {
+    "title": "Na prática",
+    "big_text": "PLANEJA JANEIRO",
+    "sub_text": "PRÓXIMO DEPÓSITO: 18 A 21/01",
+    "sub_cue": "durar",
+    "color": "green",
+    "icon": "coin",
+    "icon_color": "white",
+    "cue": "seja",
+    "text2": [
+     "Recebe o Bolsa Família?",
+     "*Janeiro: 18 a 21/01*",
+     "manda pra quem não viu"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "instagram": "Bolsa Família de janeiro só começa a cair no dia 18.\nO governo divulgou em 24/12 o calendário de 2027: em janeiro, final do NIS 1 recebe em 18/01, final 2 em 19/01, final 3 em 20/01 e finais 4 a 0 em 21/01. Fevereiro: 15, 16, 17 e 18/02. A partir de março, os pagamentos de cada mês cabem em 4 dias úteis (hoje são 10), sempre a partir da terceira semana.\nComo a parcela de dezembro saiu em 10/12, são de 39 a 42 dias até o próximo depósito (conta do canal): vale planejar o dinheiro de janeiro.\nManda pra quem recebe o Bolsa Família e ainda não viu a data.\nFonte: MDS via Agência Gov (24/12), Agência Brasil, Metrópoles, Gazeta Brasil\n#brasilem3 #noticias #bolsafamilia #calendario2027 #beneficios",
+  "tiktok_title": "Bolsa Família de janeiro: começa dia 18/01",
+  "tiktok": "Bolsa Família 2027: governo divulgou o calendário. Janeiro: final 1 em 18/01, final 2 em 19/01, final 3 em 20/01, finais 4 a 0 em 21/01. A partir de março, tudo em 4 dias úteis. Fonte: MDS, Agência Brasil. #brasilem3 #noticias #bolsafamilia #calendario2027",
+  "youtube_title": "Bolsa Família de janeiro começa dia 18: veja a data do seu NIS em 2027 #shorts",
+  "youtube_desc": "Bolsa Família 2027: o Ministério do Desenvolvimento e Assistência Social (MDS) divulgou em 24/12 o novo calendário de pagamentos. Hoje os repasses de cada mês se espalham por 10 dias úteis; a partir de março de 2027, ficam concentrados em 4 dias úteis consecutivos, a partir da terceira semana do mês, ainda pelo final do NIS do responsável familiar.\nJaneiro (transição): final 1 em 18/01, final 2 em 19/01, final 3 em 20/01, finais 4 a 0 em 21/01.\nFevereiro (transição): final 1 em 15/02, final 2 em 16/02, final 3 em 17/02, finais 4 a 0 em 18/02.\nMarço a dezembro (novo modelo): finais 1 e 2 no 1º dia, finais 3, 4 e 5 no 2º, finais 6, 7 e 8 no 3º e finais 9 e 0 no 4º. Março: 16, 17, 18 e 19/03.\nSegundo o MDS, o objetivo é agilizar a disponibilização dos recursos, permitindo que as famílias tenham acesso ao benefício em um intervalo menor de tempo.\nComo a parcela de dezembro foi paga para todos em 10/12, o intervalo até o depósito de janeiro é de 39 a 42 dias (conta do canal).\nFontes: MDS via Agência Gov (24/12), Agência Brasil (24/12), Metrópoles (24/12), Gazeta Brasil (24/12).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #bolsafamilia #calendario2027 #shorts",
+  "youtube_tags": [
+   "bolsa família",
+   "calendário bolsa família 2027",
+   "bolsa família janeiro",
+   "NIS",
+   "MDS",
+   "benefícios",
+   "notícias"
+  ],
+  "first_comment": "Qual é o final do seu NIS? Já anotou a data de janeiro? 👇"
+ }
+}
