@@ -2222,5 +2222,19 @@
    "youtube": "4103092810445636725"
   },
   "agendado": "2026-12-25T21:30:00-03:00"
+ },
+ {
+  "data": "2026-12-26",
+  "horario": "12h",
+  "assunto_n": 2,
+  "formato": "entenda",
+  "area": "bolso/consumidor",
+  "duracao": 36.3,
+  "assunto": "Troca de presentes de Natal (alerta dos Procons no pós-Natal): loja física não é obrigada a trocar sem defeito (vale a política da loja; se anunciou, tem que cumprir); com defeito, 30 dias para não durável e 90 para durável, loja tem até 30 dias para resolver; compra online ou por telefone, 7 dias para desistir (art. 49 do CDC). Fala de Michele Alves, diretora do Procon/SC; manchetes TV Sim Brasil, Tribuna Hoje, Radar 364",
+  "ids": {
+   "instagram_tiktok": 486746230,
+   "youtube": 486746252
+  },
+  "spec": "specs/2026-12-26_12h.json"
  }
 ]
