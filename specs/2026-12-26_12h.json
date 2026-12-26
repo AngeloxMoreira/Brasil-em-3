@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-26_12h",
+ "formato": "entenda",
+ "assunto": 2,
+ "fonte": "Procons (SC, MT, Maceió) · Código de Defesa do Consumidor",
+ "keywords": [
+  "obrigada",
+  "cortesia",
+  "defeito",
+  "sete",
+  "noventa",
+  "trinta",
+  "escrito"
+ ],
+ "caption_fix": {},
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Presente não serviu? A loja não é obrigada a trocar.",
+   "legenda": false,
+   "params": {
+    "lines": [
+     "Presente não serviu?",
+     "A loja *não é obrigada*",
+     "a trocar"
+    ],
+    "icon": "cart",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "É o alerta do Procon pra hoje, tá?",
+   "legenda": false,
+   "params": {
+    "header": "Quem noticiou",
+    "items": [
+     {
+      "source": "TV Sim Brasil",
+      "domain": "tvsimbrasil.com.br",
+      "date": "26/12",
+      "text": "Troca de presente de Natal: quando a loja é obrigada por lei",
+      "cue": "alerta"
+     },
+     {
+      "source": "Tribuna Hoje",
+      "domain": "tribunahoje.com",
+      "date": "25/12",
+      "text": "Procon orienta consumidores sobre regras para trocar presentes recebidos no Natal",
+      "cue": "Procons"
+     },
+     {
+      "source": "Radar 364",
+      "domain": "radar364.com.br",
+      "date": "17/12",
+      "text": "Procon esclarece: lojista não é obrigado a trocar presente por preferência",
+      "cue": "hoje"
+     }
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "voice": "Na loja física, vale a regra da loja. Tamanho e cor é cortesia.",
+   "legenda": false,
+   "params": {
+    "name": "Michele Alves",
+    "role": "diretora do Procon de Santa Catarina",
+    "initials": "MA",
+    "color": "blue",
+    "quote": "Cada estabelecimento pode adotar sua própria política de troca.",
+    "source": "via Sulinfoco · 18/12"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "E com defeito? A loja pode dizer não?",
+   "voice2": "Não pode.",
+   "legenda": false,
+   "params": {
+    "label": "SERÁ QUE PODE?",
+    "claim": "Com defeito, a loja pode recusar sua reclamação",
+    "who": "Código de Defesa do Consumidor",
+    "verdict": "MENTIRA",
+    "cue": "Não",
+    "pausa": 1.5
+   }
+  },
+  {
+   "type": "cards",
+   "voice": "Trinta dias pra comida... noventa pra roupa e celular. Comprou online? Sete dias pra desistir.",
+   "legenda": false,
+   "params": {
+    "title": "OS PRAZOS DA LEI",
+    "cards": [
+     {
+      "big": "30 DIAS",
+      "small": "defeito: comida, cosmético",
+      "color": "yellow",
+      "cue": "Trinta"
+     },
+     {
+      "big": "90 DIAS",
+      "small": "defeito: roupa, celular",
+      "color": "green",
+      "cue": "noventa"
+     },
+     {
+      "big": "7 DIAS",
+      "small": "desistir da compra online",
+      "color": "blue",
+      "cue": "Sete"
+     }
+    ]
+   }
+  },
+  {
+   "type": "big_fact",
+   "voice": "Na prática: pede a regra de troca por escrito.",
+   "voice2": "Manda pra quem ganhou roupa no tamanho errado.",
+   "legenda": false,
+   "params": {
+    "title": "Na prática",
+    "big_text": "REGRA POR ESCRITO",
+    "color": "green",
+    "icon": "check",
+    "icon_color": "white",
+    "cue": "escrito",
+    "text2": [
+     "Ganhou roupa",
+     "*no tamanho errado?*",
+     "Manda esse vídeo"
+    ]
+   }
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Boa troca.",
+ "cta_yt": "Esse foi o Brasil em três. Boa troca.",
+ "post": {
+  "instagram": "Presente não serviu? Em loja física, a loja não é obrigada a trocar por tamanho, cor ou gosto.\nÉ o alerta dos Procons para o pós-Natal: sem defeito, vale a política de troca de cada loja (se ela anunciou a troca, tem que cumprir). Com defeito, você tem 30 dias para reclamar de produto não durável (comida, cosmético) e 90 dias para durável (roupa, celular, eletrodoméstico); a loja tem até 30 dias para resolver. Comprou pela internet ou por telefone? São 7 dias para desistir, sem precisar de motivo, com o dinheiro de volta (frete incluído).\nVai trocar algum presente este ano?\nFonte: Procon/SC, Procon-MT, Procon de Maceió, Código de Defesa do Consumidor (arts. 18, 26 e 49)\n#brasilem3 #noticias #direitodoconsumidor #procon #trocadepresentes #natal",
+  "tiktok_title": "Troca de presente: loja não é obrigada (sem defeito)",
+  "tiktok": "Troca de presente de Natal: sem defeito, a loja física segue a própria política de troca. Com defeito, 30 dias (não durável) ou 90 dias (durável). Comprou online? 7 dias para desistir. Fonte: Procons e Código de Defesa do Consumidor. #brasilem3 #noticias #direitodoconsumidor #procon #trocadepresentes",
+  "youtube_title": "Troca de presente de Natal: a loja não é obrigada a trocar? #shorts",
+  "youtube_desc": "Troca de presentes de Natal: o que diz a lei. Em loja física, o Código de Defesa do Consumidor não obriga a troca de produto sem defeito por tamanho, cor ou gosto — vale a política de troca da loja, e se ela anunciou a troca no momento da compra, tem que cumprir. Com defeito: 30 dias para reclamar de produto não durável (alimentos, cosméticos) e 90 dias para durável (roupas, calçados, celulares, eletrodomésticos); o fornecedor tem até 30 dias para resolver e, se não resolver, você escolhe entre troca, dinheiro de volta corrigido ou abatimento. Compra pela internet ou por telefone: 7 dias para desistir, contados do recebimento, com devolução de todo o valor, inclusive o frete (art. 49 do CDC).\nMichele Alves, diretora do Procon de Santa Catarina (via Sulinfoco, 18/12): \"Cada estabelecimento pode adotar sua própria política de troca.\"\nFontes: TV Sim Brasil (26/12), Tribuna Hoje (25/12), Radar 364 (17/12), Sulinfoco (18/12), Código de Defesa do Consumidor (planalto.gov.br).\nEdição completa do dia no canal, às 21h30.\n#brasilem3 #noticias #direitodoconsumidor #procon #shorts",
+  "youtube_tags": [
+   "troca de presentes",
+   "direito do consumidor",
+   "Procon",
+   "Código de Defesa do Consumidor",
+   "Natal",
+   "direito de arrependimento",
+   "notícias"
+  ],
+  "first_comment": "Vai trocar algum presente este ano? Conta qual 👇"
+ }
+}
