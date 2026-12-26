@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-26_teste",
+  "slot": "teste",
+  "ordem": "1 DE 3",
+  "editoria": "ECONOMIA",
+  "data": "26/12",
+  "destaques": [
+    "quatro milhões",
+    "MEI",
+    "primeiro de janeiro",
+    "treze de outubro",
+    "doze bilhões",
+    "Regularize",
+    "mil quinhentos e setenta e três",
+    "dez de janeiro",
+    "janeiro a junho",
+    "taxa"
+  ],
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "fala": "Quatro milhões de MEI vão ter a dívida com o INSS perdoada.",
+      "titulo": "Dívida do MEI|com o INSS|*perdoada*",
+      "imagem": "foto_comercio.jpg",
+      "credito": "Tomaz Silva/Agência Brasil"
+    },
+    {
+      "tipo": "print",
+      "fala": "E é automático, tá? Começa dia primeiro de janeiro. Ninguém precisa pedir nada, nem pagar nada.",
+      "imagem": "print_metropoles_corte.png",
+      "veiculo": "Metrópoles *•* 23/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Entra a contribuição do INSS que venceu até treze de outubro deste ano. E os juros e a multa caem junto.",
+      "numero": "*13* de outubro",
+      "rotulo": "dívidas vencidas|até essa data"
+    },
+    {
+      "tipo": "print",
+      "fala": "Vale pra quem já tá na dívida ativa da União e também pra dívida que ainda tá só na Receita Federal.",
+      "imagem": "print_agbr_corte.png",
+      "veiculo": "Agência Brasil *•* 25/12"
+    },
+    {
+      "tipo": "foto",
+      "fala": "Olha o tamanho disso: só na Procuradoria da Fazenda, as dívidas de MEI somam mais de doze bilhões de reais.",
+      "imagem": "foto_dinheiro.jpg",
+      "credito": "Marcello Casal Jr/Agência Brasil"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Pra conferir, entra no portal Regularize e procura no extrato o código mil quinhentos e setenta e três.",
+      "numero": "código *1573*",
+      "rotulo": "no extrato|do Regularize"
+    },
+    {
+      "tipo": "citacao",
+      "fala": "Detalhe: espera até dia dez de janeiro pra ver a dívida zerada. E cuidado com golpe, porque o procurador foi bem claro.",
+      "citacao": "…não é preciso pagar nenhuma taxa, nem contratar advogado ou contador.",
+      "autor": "Theo Lucas Borges",
+      "cargo": "procurador-geral adjunto da PGFN",
+      "fonte": "via Agência Brasil · 25/12"
+    },
+    {
+      "tipo": "numero",
+      "fala": "Aí que tá: quem segue com o MEI aberto precisa pagar o boleto de janeiro a junho em dia. Atrasou, a dívida volta.",
+      "numero": "*6* meses",
+      "rotulo": "de boleto em dia|jan. a jun. de 2027"
+    },
+    {
+      "tipo": "final",
+      "fala": "Conhece alguém que é MEI e tá devendo o INSS? Manda pra essa pessoa, e avisa que não precisa pagar ninguém.",
+      "texto": "Manda pra quem|é *MEI*"
+    }
+  ],
+  "capa": {
+    "titulo": "Dívida do MEI|com o INSS|*perdoada*",
+    "chamada": "Automático a partir de 1º/01. Veja como conferir ➜",
+    "imagem": "foto_comercio.jpg",
+    "credito": "Tomaz Silva/Agência Brasil"
+  }
+}

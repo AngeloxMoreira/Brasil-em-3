@@ -1,0 +1,53 @@
+{
+ "duracao": 61.57,
+ "sincronia": "voz_clonada",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "ini": 0.0,
+   "fim": 4.376
+  },
+  {
+   "tipo": "print",
+   "ini": 4.376,
+   "fim": 10.868
+  },
+  {
+   "tipo": "numero",
+   "ini": 10.868,
+   "fim": 18.638
+  },
+  {
+   "tipo": "print",
+   "ini": 18.638,
+   "fim": 25.358
+  },
+  {
+   "tipo": "foto",
+   "ini": 25.358,
+   "fim": 32.138
+  },
+  {
+   "tipo": "numero",
+   "ini": 32.138,
+   "fim": 38.058
+  },
+  {
+   "tipo": "citacao",
+   "ini": 38.058,
+   "fim": 46.466
+  },
+  {
+   "tipo": "numero",
+   "ini": 46.466,
+   "fim": 53.886
+  },
+  {
+   "tipo": "final",
+   "ini": 53.886,
+   "fim": 61.57
+  }
+ ],
+ "avisos": [],
+ "transcrito": null
+}
