@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-26_13h",
+ "formato": "verdade",
+ "min_dur": 61,
+ "fonte": "Boatos.org (25/12) · Receita Federal · Comitê Gestor do IBS (23/12)",
+ "keywords": [
+  "Mentira",
+  "1.000",
+  "750",
+  "25%",
+  "Pix",
+  "venda",
+  "inteiro",
+  "empresas",
+  "março",
+  "desconfia"
+ ],
+ "caption_fix": {
+  "BRASIL EM TRÊS": "BRASIL EM 3",
+  "Boatos ponto org": "Boatos.org",
+  "boatos ponto org": "Boatos.org",
+  "pix": "Pix",
+  "PIX": "Pix",
+  "Pics": "Pix",
+  "pics": "Pix",
+  "Split Payment": "split payment",
+  "splitpayment": "split payment",
+  "desci": "DCI",
+  "Desci": "DCI"
+ },
+ "scenes": [
+  {
+   "type": "hook_text",
+   "voice": "Recebeu mil reais no Pix... e caíram só setecentos e cinquenta?",
+   "params": {
+    "lines": [
+     "Recebeu *R$ 1.000*",
+     "no Pix e caiu",
+     "só *R$ 750*?"
+    ],
+    "icon": "alert",
+    "icon_color": "yellow"
+   }
+  },
+  {
+   "type": "true_false",
+   "voice": "Olha... esse post rodou no Natal: desconto automático de imposto em todo Pix, a partir de 2027. Verdade ou mentira?",
+   "voice2": "Mentira. Não existe desconto de 25% no Pix.",
+   "params": {
+    "claim": "A partir de 2027, todo Pix terá desconto automático de imposto: recebeu R$ 1.000, cai R$ 750",
+    "who": "post que viralizou no Facebook",
+    "verdict": "MENTIRA",
+    "cue": "Mentira",
+    "pausa": 2.4
+   }
+  },
+  {
+   "type": "repercussao",
+   "voice": "O Boatos ponto org checou no dia de Natal. Terra e DCI já tinham desmentido antes.",
+   "params": {
+    "header": "Quem checou",
+    "items": [
+     {
+      "source": "Boatos.org",
+      "domain": "boatos.org",
+      "date": "25/12/2026",
+      "text": "É falso que o governo vai descontar imposto de todos os pagamentos feitos pelo Pix…",
+      "cue": "checou"
+     },
+     {
+      "source": "Terra",
+      "domain": "terra.com.br",
+      "date": "18/12/2026",
+      "text": "É verdade que o Pix vai ser taxado em 2027? Entenda o que muda…",
+      "cue": "Terra"
+     },
+     {
+      "source": "DCI",
+      "domain": "dci.com.br",
+      "date": "18/12/2026",
+      "text": "Não é verdade que o Pix vai ser taxado em 2027; entenda o boato",
+      "cue": "desmentiram"
+     }
+    ]
+   },
+   "legenda": false
+  },
+  {
+   "type": "quote",
+   "voice": "A Receita Federal já tinha explicado numa cartilha: o imposto novo é sobre venda... não sobre mandar dinheiro.",
+   "params": {
+    "name": "Receita Federal",
+    "role": "cartilha sobre a CBS · 18/12/2026",
+    "initials": "RF",
+    "color": "yellow",
+    "quote": "Ela incide sobre a venda de bens e serviços, não sobre transferências de dinheiro.",
+    "source": "via Ministério da Fazenda"
+   },
+   "legenda": false
+  },
+  {
+   "type": "photo",
+   "voice": "Na prática: mandou mil reais pra sua mãe? Chegam mil reais. Pix entre pessoas chega inteiro.",
+   "params": {
+    "src": "assets/fotos/pix_pagamento.jpg",
+    "credit": "Marcello Casal Jr/Agência Brasil",
+    "text": "Pix entre pessoas: chega inteiro",
+    "cue": "inteiro"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "E de onde vem a confusão? Do tal split payment. Na venda de uma empresa, o imposto é separado na hora do pagamento.",
+   "params": {
+    "title": "De onde vem a confusão",
+    "big_text": "NA VENDA",
+    "sub_text": "COMEÇA OPCIONAL · ENTRE EMPRESAS",
+    "color": "yellow",
+    "icon": "building",
+    "icon_color": "yellow",
+    "cue": "venda",
+    "sub_cue": "separado"
+   },
+   "legenda": false
+  },
+  {
+   "type": "headline",
+   "voice": "E nem o imposto novo começa em janeiro. Nesta semana, a Receita confirmou: a cobrança fica pra março.",
+   "params": {
+    "source": "Plural",
+    "text": "Reforma tributária: CBS e IBS só começam a ser cobrados em 1º de março…",
+    "url": "plural.jor.br/reforma-tributaria-cbs-ibs-adiada-1-de-marco-2027",
+    "date": "24/12/2026",
+    "mark": "1º de março",
+    "cue": "março"
+   },
+   "legenda": false
+  },
+  {
+   "type": "big_fact",
+   "voice": "Como não cair nessa? Desconfia de conta pronta, com porcentagem redonda e sem dizer qual lei. Confere no site da Receita.",
+   "voice2": "Conhece quem vende pelo Pix e se assustou? Manda esse vídeo pra essa pessoa.",
+   "params": {
+    "title": "Como não cair nessa",
+    "big_text": "DESCONFIA",
+    "sub_text": "CONTA PRONTA E SEM LEI",
+    "color": "yellow",
+    "icon": "check",
+    "icon_color": "yellow",
+    "cue": "desconfia",
+    "sub_cue": "Confere",
+    "text2": [
+     "Vende pelo Pix",
+     "e se assustou?",
+     "*Manda esse vídeo*",
+     "*pra essa pessoa*"
+    ]
+   },
+   "legenda": false
+  }
+ ],
+ "cta_ig": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "cta_yt": "Esse foi o Brasil em três. Amanhã tem mais.",
+ "post": {
+  "tiktok_title": "Pix com desconto de 25% em 2027? Verdade ou mentira #22",
+  "tiktok": "Pix com desconto automático de imposto em 2027, recebeu R$ 1.000 e cai R$ 750? É mentira, checou o Boatos.org (25/12). A Receita Federal explica que a CBS incide sobre a venda de bens e serviços, não sobre transferências de dinheiro: Pix entre pessoas chega inteiro. O split payment vale para vendas de empresas, começa opcional, e a cobrança de CBS e IBS só começa em 1º de março de 2027 (comunicado da Receita e do Comitê Gestor do IBS, 23/12). Fonte: Boatos.org, Receita Federal, Terra, DCI, Plural. #pix #verdadeoumentira #fakenews #reformatributaria #brasilem3"
+ }
+}
